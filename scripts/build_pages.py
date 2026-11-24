@@ -17,8 +17,8 @@ UPDATED_HUMAN = '19 October 2026'
 FACTS = {
     'folio': dict(name='Folio', price='6,500', unit='per property per year', version='3.15.2',
                   status='Live in production', os='Windows 10/11 · Linux'),
-    'pass':  dict(name='Pass', price='7,500', unit='per billing computer per year', version='1.0.12',
-                  status='In trials', os='Windows 10/11 · Linux'),
+    'pass':  dict(name='Pass', price='7,500', unit='per billing computer per year', version='1.1.1',
+                  status='In trials', os='Windows 10/11 · Linux · Android'),
     'slate': dict(name='Slate', price='12,000', unit='per property per year', version='0.5.9',
                   status='In trials', os='Windows 10/11 · Linux · Android'),
 }
@@ -124,8 +124,9 @@ def download_page():
       {p_win}
       {p_deb}
       {p_app}
+      {p_apk}
     </div>
-    <p class="dl__trial"><strong>Trial key on WhatsApp.</strong> Install, then <a href="{p_wa}" target="_blank" rel="noopener">message us</a> for your 15-day key — usually within minutes in working hours. <a href="/pass/">About Pass</a></p>
+    <p class="dl__trial"><strong>Trial starts in the app.</strong> On first launch choose <em>Try Pass free for 15 days</em> and enter your restaurant's name and phone. Needs internet for that one step. No computer? The Android app runs the whole restaurant on one phone or tablet, with a Bluetooth printer. <a href="/pass/">About Pass</a></p>
   </div>
   <div class="dl" id="slate">
     <div class="dl__top"><span class="dl__name">Slate</span><span class="dl__status">In trials</span></div>
@@ -148,11 +149,12 @@ def download_page():
         p_win=btn(DL['pass_win'], 'Windows installer', 'btn--primary', WIN_ICON),
         p_deb=btn(DL['pass_deb'], 'Linux .deb (Ubuntu, Debian, Mint)', 'btn--ghost', LINUX_ICON),
         p_app=btn(DL['pass_appimg'], 'Linux AppImage', 'btn--ghost', LINUX_ICON),
+        p_apk=btn(DL['pass_apk'], 'Android app (APK)', 'btn--ghost', ANDROID_ICON),
         s_win=btn(DL['slate_win'], 'Windows installer', 'btn--primary', WIN_ICON),
         s_deb=btn(DL['slate_deb'], 'Linux .deb (Ubuntu, Debian, Mint)', 'btn--ghost', LINUX_ICON),
         s_app=btn(DL['slate_appimg'], 'Linux AppImage', 'btn--ghost', LINUX_ICON),
         s_apk=btn(DL['slate_apk'], 'Android app (APK)', 'btn--ghost', ANDROID_ICON),
-        p_wa=wa_link("Hi, I've downloaded Pass. Please send my 15-day trial key."),
+        p_wa=wa_link("Hi, I've downloaded Pass and would like help getting started."),
         s_wa=wa_link("Hi, I've downloaded Slate. Please send my 15-day trial key."))
 
     faqs = [
@@ -180,7 +182,7 @@ def download_page():
   <ol class="steps">
     <li><strong>Download the Windows installer</strong> for your product above.</li>
     <li><strong>Open it.</strong> If Windows shows "Windows protected your PC", click <strong>More info</strong> and then <strong>Run anyway</strong> — this appears because the installer is not code-signed yet.</li>
-    <li><strong>Start the trial.</strong> Folio offers the 15-day trial on its first screen. For Pass and Slate, message us on WhatsApp and we send a 15-day key.</li>
+    <li><strong>Start the trial.</strong> Folio and Pass offer the 15-day trial on their first screen. For Slate, message us on WhatsApp and we send a 15-day key.</li>
     <li><strong>Run the setup wizard</strong> — business details, GSTIN, rooms or tables, and printer. Most properties are done in a few minutes.</li>
   </ol>
 </div></section>
@@ -199,7 +201,7 @@ def download_page():
     apps = []
     for key, cat, osys, durls, extra in [
         ('folio', 'BusinessApplication', 'Windows 10, Windows 11, Linux', [DL['folio_win'], DL['folio_linux']], 'Hotel room-service ordering and billing software.'),
-        ('pass', 'BusinessApplication', 'Windows 10, Windows 11, Linux', [DL['pass_win'], DL['pass_deb'], DL['pass_appimg']], 'Restaurant POS and management software.'),
+        ('pass', 'BusinessApplication', 'Windows 10, Windows 11, Linux, Android', [DL['pass_win'], DL['pass_deb'], DL['pass_appimg'], DL['pass_apk']], 'Restaurant POS and management software.'),
         ('slate', 'BusinessApplication', 'Windows 10, Windows 11, Linux, Android', [DL['slate_win'], DL['slate_deb'], DL['slate_appimg'], DL['slate_apk']], 'Hotel management system (PMS).'),
     ]:
         fx = FACTS[key]

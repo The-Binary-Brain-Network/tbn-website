@@ -19,6 +19,7 @@ DL = {
     'pass_win':    'https://github.com/The-Binary-Brain-Network/pass-releases/releases/latest/download/Pass-Setup.exe',
     'pass_deb':    'https://github.com/The-Binary-Brain-Network/pass-releases/releases/latest/download/Pass-amd64.deb',
     'pass_appimg': 'https://github.com/The-Binary-Brain-Network/pass-releases/releases/latest/download/Pass-x86_64.AppImage',
+    'pass_apk':    'https://github.com/The-Binary-Brain-Network/pass-releases/releases/latest/download/Pass.apk',
     'slate_win':   'https://github.com/The-Binary-Brain-Network/slate-releases/releases/latest/download/Slate-Setup.exe',
     'slate_deb':   'https://github.com/The-Binary-Brain-Network/slate-releases/releases/latest/download/Slate-Linux.deb',
     'slate_appimg':'https://github.com/The-Binary-Brain-Network/slate-releases/releases/latest/download/Slate-Linux.AppImage',

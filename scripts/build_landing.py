@@ -71,8 +71,8 @@ def main():
         lede='Pass is a complete restaurant POS for Windows and Linux: GST bills, KOT by kitchen station, a kitchen display, UPI QR, split bills, inventory and staff — and it keeps billing when the internet drops.',
         answer='You can download Pass, a restaurant billing software for Windows 10/11 and Linux, free from this page. It runs as the complete product for 15 days with no card. After the trial it costs ₹7,500 per billing computer per year — no monthly fees.',
         product='pass',
-        buttons=btn(DL['pass_win'], 'Download for Windows', 'btn--primary', WIN_ICON) + btn('/pass/#linux', 'Linux (.deb / AppImage)', 'btn--ghost', LINUX_ICON),
-        trial_note='After installing, message us on WhatsApp for your 15-day trial key — it is issued straight away in working hours. Full product, nothing locked.',
+        buttons=btn(DL['pass_win'], 'Download for Windows', 'btn--primary', WIN_ICON) + btn('/pass/#linux', 'Linux (.deb / AppImage)', 'btn--ghost', LINUX_ICON) + btn(DL['pass_apk'], 'Android app', 'btn--ghost', ANDROID_ICON),
+        trial_note='On first launch, choose "Try Pass free for 15 days" and enter your restaurant\'s name and phone — the trial starts straight away. Full product, nothing locked. No computer? The Android app runs on a phone or tablet with a Bluetooth printer.',
         bullets=['GST-compliant bills — flat, per-item or composition-scheme Bill of Supply, with GSTIN and FSSAI',
                  'Dine-in, takeaway and delivery; table floor plan; merge tables',
                  'KOT printed by kitchen station, plus a kitchen display screen at no extra cost',
@@ -85,7 +85,7 @@ def main():
         who='restaurants, cafés, QSRs, bars, bakeries and small groups that want predictable cost and offline billing. Not yet a fit if Swiggy/Zomato orders are most of your business, or you need several counters on one shared database today.',
         faqs=[('What is the best free billing software for a restaurant?', 'Truly free software usually lacks GST-correct bills, kitchen routing or support. Pass gives you the complete product free for 15 days to test on real service, then ₹7,500 a year per billing computer — less than most monthly cloud POS plans.'),
               ('Does it print KOT and bills on a thermal printer?', 'Yes — on 80mm thermal printers over USB or network, with separate printers for each kitchen station and for bills. 58mm is not supported yet.')],
-        wa_text="Hi, I'd like to download Pass restaurant billing software. Please send my 15-day trial key.",
+        wa_text="Hi, I'd like to download Pass restaurant billing software. Please help me get started.",
         crumb='Restaurant billing software free download')
 
     landing(
