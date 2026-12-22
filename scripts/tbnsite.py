@@ -8,10 +8,10 @@ import json, html
 
 SITE = 'https://tbn.tbbn.in'
 GTM = 'GTM-TFBHC2VR'
-PHONE_DISPLAY = '+91 88790 70732'
-PHONE_TEL = '+918879070732'
-WA = '918879070732'
-EMAIL = 'tbn@tbbn.in'
+PHONE_DISPLAY = '+91 8369446985'
+PHONE_TEL = '+918369446985'
+WA = '918369446985'
+EMAIL = 'tech@tbbn.in'
 
 DL = {
     'folio_win':   'https://github.com/The-Binary-Brain-Network/folio-releases/releases/latest/download/Folio-Setup.exe',

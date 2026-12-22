@@ -28,7 +28,7 @@ require `ad_storage` consent and do not fire until Accept.
 
 ## 1. Create the accounts (under The Binary Brain Network, not TBBN)
 
-Use **tbn@tbbn.in** (or a dedicated Google account for TBN) as the owner of
+Use **tech@tbbn.in** (or a dedicated Google account for TBN) as the owner of
 each. Do **not** add these to The Big Brand Network's existing Business
 Manager, MCC or GA account — create new, separate ones.
 

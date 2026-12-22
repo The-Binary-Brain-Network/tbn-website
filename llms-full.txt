@@ -106,7 +106,7 @@ Excel, PDF and CSV exports. Leaving never means losing your records.
 05
 
 ### Direct WhatsApp support
-A real person on +91 88790 70732, not a ticket queue.
+A real person on +91 8369446985, not a ticket queue.
 
 06
 
@@ -1645,4 +1645,4 @@ The software helps you produce correct bills, tax documents and compliance recor
 
 ## 7. Contact and jurisdiction
 
-Questions: tbn@tbbn.in or +91 88790 70732. These terms are governed by the laws of India, with courts at Mumbai having jurisdiction.
+Questions: tech@tbbn.in or +91 8369446985. These terms are governed by the laws of India, with courts at Mumbai having jurisdiction.

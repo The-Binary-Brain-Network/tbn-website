@@ -15,7 +15,7 @@ COMMON_FAQ = [
     ('Is it safe to install? Windows shows a warning.', 'Yes. The installer is not code-signed yet, so Windows SmartScreen shows "Windows protected your PC" for any new publisher. Click <strong>More info</strong>, then <strong>Run anyway</strong>. Files come straight from our official GitHub release page.'),
     ('Which Windows versions does it run on?', 'Windows 10 and Windows 11, 64-bit. Linux (64-bit) is supported too. Windows 7 and 8 are not.'),
     ('Does it need internet?', 'Only to start the trial and get updates. Billing, printing, reports and backups all work offline.'),
-    ('Will someone help me set it up?', 'Yes. Message us on WhatsApp at +91 88790 70732 and we will install it with you over a call. Installation and staff training are included when you buy.'),
+    ('Will someone help me set it up?', 'Yes. Message us on WhatsApp at +91 8369446985 and we will install it with you over a call. Installation and staff training are included when you buy.'),
 ]
 
 def landing(*, path, title, description, eyebrow, h1, lede, answer, product, buttons, trial_note, bullets, who, faqs, wa_text, crumb):

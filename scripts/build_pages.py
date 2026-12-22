@@ -303,7 +303,7 @@ def pricing_page():
     <div class="card"><div class="card__num">02</div><h3 class="card__title">Works offline</h3><p class="card__desc">Billing, printing, reports and backups run with the internet unplugged. Your data lives on your own machine.</p></div>
     <div class="card"><div class="card__num">03</div><h3 class="card__title">Updates for the year</h3><p class="card__desc">New releases download in the background and install on restart — never mid-shift.</p></div>
     <div class="card"><div class="card__num">04</div><h3 class="card__title">Your data, exportable</h3><p class="card__desc">Excel, PDF and CSV exports. Leaving never means losing your records.</p></div>
-    <div class="card"><div class="card__num">05</div><h3 class="card__title">Direct WhatsApp support</h3><p class="card__desc">A real person on +91 88790 70732, not a ticket queue.</p></div>
+    <div class="card"><div class="card__num">05</div><h3 class="card__title">Direct WhatsApp support</h3><p class="card__desc">A real person on +91 8369446985, not a ticket queue.</p></div>
     <div class="card"><div class="card__num">06</div><h3 class="card__title">₹1,500 per referral</h3><p class="card__desc">Credited immediately when a business you refer buys a licence. Stacks across referrals.</p></div>
   </div>
 </div></section>
@@ -404,7 +404,7 @@ def privacy_page():
 </div></section>
 <section class="section"><div class="container container--narrow legal">
 <h2>Who we are</h2>
-<p>This website, tbn.tbbn.in, is run by <strong>The Binary Brain Network</strong> ("TBN", "we"), the software division of The Big Brand Network, Mumbai, Maharashtra, India. For anything in this policy, write to <a href="mailto:tbn@tbbn.in">tbn@tbbn.in</a> or WhatsApp <a href="tel:+918879070732">+91 88790 70732</a>. We act as the data fiduciary for the personal data described here, under India's Digital Personal Data Protection Act, 2023.</p>
+<p>This website, tbn.tbbn.in, is run by <strong>The Binary Brain Network</strong> ("TBN", "we"), the software division of The Big Brand Network, Mumbai, Maharashtra, India. For anything in this policy, write to <a href="mailto:tech@tbbn.in">tech@tbbn.in</a> or WhatsApp <a href="tel:+918369446985">+91 8369446985</a>. We act as the data fiduciary for the personal data described here, under India's Digital Personal Data Protection Act, 2023.</p>
 
 <h2>What this website collects</h2>
 <h3>When you contact us</h3>
@@ -430,17 +430,18 @@ def privacy_page():
 <li><strong>Features you switch on.</strong> Some optional features use the internet on your instruction — sending a bill or alert on WhatsApp, emailing a report from your own email account, or confirming a UPI payment with Razorpay or PhonePe. That data goes to the service you chose, not to us.</li>
 </ul>
 <p><strong>Pass for Android permissions.</strong> <em>Nearby devices (Bluetooth)</em> — only to print to a Bluetooth receipt printer you have paired; Pass never scans for or tracks other devices. <em>Internet</em> — for the licence, updates and the optional features above. On Android 7–9, <em>storage</em> — only when you save a report to Downloads. Pass does not use your location, contacts, camera, microphone or advertising ID, and shows no ads.</p>
-<p><strong>Deleting your data.</strong> Your business data lives only on your device: uninstalling the app or clearing its storage deletes it. To delete the licence and trial details we hold (business name, phone number, device identifier), write to tbn@tbbn.in or WhatsApp us and we will delete them within 30 days, except what the law requires us to keep, such as invoices.</p>
+<p><strong>Slate for Android permissions.</strong> <em>Camera</em> — only to scan your front desk's pairing code and to photograph guest IDs and rooms when you tap to do so. Pictures go to your own hotel's computer, not to us. <em>Internet and local network</em> — to reach your hotel's computer. Slate does not use your location, contacts, microphone or advertising ID, and shows no ads.</p>
+<p><strong>Deleting your data.</strong> Your business data lives only on your device: uninstalling the app or clearing its storage deletes it. To delete the licence and trial details we hold (business name, phone number, device identifier), write to tech@tbbn.in or WhatsApp us and we will delete them within 30 days, except what the law requires us to keep, such as invoices.</p>
 <p>Each product also includes its own privacy notice inside the app.</p>
 
 <h2>How long we keep it</h2>
 <p>Conversations and customer records are kept while we have a business relationship with you and for as long afterwards as tax and accounting law requires. Licence and trial records are kept for the life of the licence plus that period. Analytics data is kept for the retention period set in each tool, at most 14 months for Google Analytics.</p>
 
 <h2>Your rights</h2>
-<p>You may ask us to tell you what personal data we hold about you, correct it, or erase it where we are not required to keep it; withdraw consent at any time; and nominate someone to exercise these rights on your behalf. Write to <a href="mailto:tbn@tbbn.in">tbn@tbbn.in</a>; we reply within 30 days. If you are not satisfied, you may approach the Data Protection Board of India.</p>
+<p>You may ask us to tell you what personal data we hold about you, correct it, or erase it where we are not required to keep it; withdraw consent at any time; and nominate someone to exercise these rights on your behalf. Write to <a href="mailto:tech@tbbn.in">tech@tbbn.in</a>; we reply within 30 days. If you are not satisfied, you may approach the Data Protection Board of India.</p>
 
 <h2>Grievance officer</h2>
-<p>The Binary Brain Network, Mumbai, Maharashtra — <a href="mailto:tbn@tbbn.in">tbn@tbbn.in</a>, +91 88790 70732.</p>
+<p>The Binary Brain Network, Mumbai, Maharashtra — <a href="mailto:tech@tbbn.in">tech@tbbn.in</a>, +91 8369446985.</p>
 
 <h2>Children</h2>
 <p>This website and our software are meant for businesses and are not directed at children.</p>
@@ -499,7 +500,7 @@ def terms_page():
 <p>The software helps you produce correct bills, tax documents and compliance records, but you remain responsible for the information you enter, the GST rates and registrations you configure, and your filings. Keep backups — each product makes them automatically — and keep copies off the machine for anything you cannot afford to lose. Our liability is limited as set out in each product's licence agreement.</p>
 
 <h2>7. Contact and jurisdiction</h2>
-<p>Questions: <a href="mailto:tbn@tbbn.in">tbn@tbbn.in</a> or +91 88790 70732. These terms are governed by the laws of India, with courts at Mumbai having jurisdiction.</p>
+<p>Questions: <a href="mailto:tech@tbbn.in">tech@tbbn.in</a> or +91 8369446985. These terms are governed by the laws of India, with courts at Mumbai having jurisdiction.</p>
 </div></section>'''.format(upd=UPDATED_HUMAN)
     schema = [{'@context': 'https://schema.org', '@type': 'WebPage', 'url': SITE + '/terms/', 'name': 'Terms',
                'inLanguage': 'en-IN', 'dateModified': UPDATED, 'isPartOf': {'@id': SITE + '/#website'},
