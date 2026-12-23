@@ -24,7 +24,7 @@ PRIORITY = [
     (r'^/tools/', '0.7', 'monthly'),
     (r'^/about/$', '0.6', 'monthly'),
     (r'^/glossary/', '0.55', 'monthly'),
-    (r'^/(careers|privacy|terms)/$', '0.4', 'yearly'),
+    (r'^/(careers|privacy|terms|pass/terms)/$', '0.4', 'yearly'),
 ]
 IMAGES = {'/folio/': '/og-folio.svg', '/pass/': '/og-pass.svg', '/slate/': '/og-slate.svg'}
 

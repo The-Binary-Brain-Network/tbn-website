@@ -113,7 +113,7 @@ a{color:inherit;text-decoration:none;}
  "name": "Pass — Complete Feature List & Technical Specification | TBN",
  "description": "Every feature in Pass, the restaurant management and billing system — orders, kitchen display, billing, multi-outlet, inventory, staff, reports — plus the full technical specification.",
  "inLanguage": "en-IN",
- "dateModified": "2026-10-19",
+ "dateModified": "2026-12-23",
  "isPartOf": {
   "@id": "https://tbn.tbbn.in/#website"
  },
@@ -161,7 +161,7 @@ a{color:inherit;text-decoration:none;}
 <main>
 
   <section class="hero"><div class="container">
-    <span class="hero__eyebrow">In Restaurant Trials · India</span>
+    <span class="hero__eyebrow">Available Now · Windows, Linux and Android</span>
     <h1 class="hero__title">Pass — the complete feature list.</h1>
     <p class="hero__desc">Everything Pass does, grouped by where you'd use it, plus the full technical specification. Nothing below is an add-on tier or a paid module — the Kitchen Display System, multi-outlet and the full reporting suite are all in the flat ₹7,500 annual licence per billing computer.</p>
     <div class="hero__actions">
@@ -169,6 +169,7 @@ a{color:inherit;text-decoration:none;}
       <a href="/pass/#linux" class="btn btn--ghost">Download for Linux</a>
       <a href="/pass/" class="btn btn--ghost">Back to Pass</a>
     </div>
+    <div class="store-badges"><a href="https://apps.microsoft.com/detail/9PFW7Z1NQVXX" target="_blank" rel="noopener"><img class="store-badges__ms" src="/assets/badges/microsoft-store.svg" width="161" height="44" alt="Download Pass from the Microsoft Store"></a><a href="https://play.google.com/store/apps/details?id=in.tbbn.pass" target="_blank" rel="noopener"><img class="store-badges__gp" src="/assets/badges/google-play.png" width="170" height="66" alt="Get Pass on Google Play"></a></div>
   </div></section>
 
   <section class="section"><div class="container container--narrow">
@@ -182,10 +183,12 @@ a{color:inherit;text-decoration:none;}
       <table class="ftable"><tbody>
         <tr><td>Order types</td><td>Dine-in, takeaway and delivery, all from one screen with no mode-switching ceremony.</td></tr>
         <tr><td>Table floor plan</td><td>Visual layout with sections — AC Room, Garden, Rooftop — and colour-coded status: available, occupied, reserved, cleaning.</td></tr>
-        <tr><td>Quick Order Entry</td><td>Keyboard-driven type-ahead search for punching orders fast at a busy counter.</td></tr>
-        <tr><td>Merge tables</td><td>Combine several tables onto one bill when a group pushes tables together.</td></tr>
-        
-        
+        <tr><td>Quick Bill</td><td>Make a whole bill from the keyboard — search by item name or type an item code.</td></tr>
+        <tr><td>Park a bill</td><td>Hold a half-made bill, serve the next customer, then pick it up again.</td></tr>
+        <tr><td>Waiter view</td><td>A simpler screen for waiters, with tables assigned to one or more of them.</td></tr>
+        <tr><td>Move or merge tables</td><td>Move a whole table or only chosen items, or combine several tables onto one bill.</td></tr>
+        <tr><td>Table bookings</td><td>Take reservations and send the confirmation on WhatsApp. Optional — switch it on in Settings.</td></tr>
+        <tr><td>Own delivery</td><td>Assign your own riders and track cash on delivery. Optional — switch it on in Settings.</td></tr>
         <tr><td>Cancel with reason</td><td>Cancellations are recorded with a reason, not silently deleted.</td></tr>
         <tr><td>Order status</td><td>Placed → KOT sent → preparing → ready → served → billed.</td></tr>
         <tr><td>Order numbering</td><td>Auto-generated and dated, so every order is traceable.</td></tr>
@@ -203,7 +206,7 @@ a{color:inherit;text-decoration:none;}
         <tr><td>Age colouring</td><td>Tickets warm at 8 minutes and go red at 15, so nothing sits forgotten at the pass.</td></tr>
         <tr><td>Kitchen stations</td><td>Define your stations and map menu categories to them.</td></tr>
         <tr><td>Station-wise KOT routing</td><td>A category's tickets print at that station's own printer automatically. Unmapped categories fall back to the default.</td></tr>
-        <tr><td>KOT printing</td><td>Auto-numbered per order, printed silently to any 80mm thermal printer.</td></tr>
+        <tr><td>KOT printing</td><td>Auto-numbered per order, printed silently to any 80mm or 58mm thermal printer.</td></tr>
         <tr><td>Separate printers</td><td>Different printers for kitchen tickets and customer bills, configured once.</td></tr>
       </tbody></table>
     </div>
@@ -219,10 +222,12 @@ a{color:inherit;text-decoration:none;}
         <tr><td>Razorpay QR</td><td>Single-use QR per bill with the amount pre-filled, and automatic payment confirmation so the counter isn't waiting on the customer to say "done".</td></tr>
         <tr><td>PhonePe QR</td><td>Dynamic QR with the payment status checked automatically.</td></tr>
         <tr><td>Cash change calculator</td><td>Colour-coded so the cashier reads it at a glance.</td></tr>
-        <tr><td>Bill adjustments</td><td>Refunds and corrections recorded properly rather than overwriting history.</td></tr>
-        <tr><td>Discounts</td><td>Flat or percentage, applied before the bill is generated.</td></tr>
-        <tr><td>Bill numbering</td><td>Sequential with a configurable prefix, per outlet, audit-safe.</td></tr>
+        <tr><td>Void and correct</td><td>Void a paid bill with a reason and a manager's PIN, or correct it with the original kept. Reprint any bill.</td></tr>
+        <tr><td>No-charge items</td><td>Mark complimentary dishes as NC so they reach the kitchen but not the total.</td></tr>
+        <tr><td>Discounts</td><td>Flat or percentage. Set a limit per role; above it, Pass asks for a manager's PIN.</td></tr>
+        <tr><td>Bill numbering</td><td>Year, month and a running serial that restarts each month (for example 26120001), with a separate series per outlet.</td></tr>
         <tr><td>Auto-print on payment</td><td>Optional — the bill prints itself the moment payment lands.</td></tr>
+        <tr><td>Bill design</td><td>Your logo, up to three phone numbers and adjustable margins.</td></tr>
       </tbody></table>
     </div>
 
@@ -235,7 +240,8 @@ a{color:inherit;text-decoration:none;}
         <tr><td>Veg / non-veg / egg</td><td>Marked with the standard colour dots your customers expect.</td></tr>
         <tr><td>Cost price tracking</td><td>Stored per item, so margin is real rather than estimated.</td></tr>
         <tr><td>Per-item tax rate</td><td>0%, 5%, 12% or 18% set per item where the slabs differ.</td></tr>
-        <tr><td>Availability toggle</td><td>Mark an item sold out in one tap; it greys out at the counter instantly.</td></tr>
+        <tr><td>Specials and open prices</td><td>Mark today's special, or let the cashier type the price for items that vary.</td></tr>
+        <tr><td>Availability toggle</td><td>Mark an item sold out in one tap. It returns to available the next day.</td></tr>
         <tr><td>Excel import</td><td>Bulk-import your menu from a spreadsheet, with a downloadable template.</td></tr>
         <tr><td>Import from a photo</td><td>Read a photo of your printed menu (JPG, PNG, WebP) entirely on the machine — no internet, no API key, no per-use cost. Every item lands on a review screen to correct before anything is saved.</td></tr>
       </tbody></table>
@@ -271,8 +277,8 @@ a{color:inherit;text-decoration:none;}
     <div class="fgroup">
       <div class="fgroup__head"><span class="fgroup__num">07</span><h3 class="fgroup__title">Staff &amp; Payroll</h3></div>
       <table class="ftable"><tbody>
-        <tr><td>Roles</td><td>Owner, manager, cashier, waiter and kitchen — each sees only the screens their job needs.</td></tr>
-        <tr><td>PIN login</td><td>A short PIN per staff member — no passwords to manage or forget.</td></tr>
+        <tr><td>Roles</td><td>Owner, Manager, Cashier and Waiter. Choose what each role can see and do, including which actions need a manager's PIN.</td></tr>
+        <tr><td>PIN login</td><td>A short PIN, no passwords to forget. Waiters can share one button or each have their own PIN.</td></tr>
         <tr><td>Attendance</td><td>Monthly grid with keyboard shortcuts for present, absent, half day and leave, plus check-in tracking.</td></tr>
         <tr><td>Salary sheets</td><td>Computed monthly from attendance, salary type and advances — gross, deductions, net. Exports to Excel.</td></tr>
         <tr><td>Salary advances</td><td>Recorded and deducted automatically at payroll.</td></tr>
@@ -286,6 +292,8 @@ a{color:inherit;text-decoration:none;}
       <table class="ftable"><tbody>
         <tr><td>Phone-keyed database</td><td>One record per customer, found instantly by number.</td></tr>
         <tr><td>Visit tracking</td><td>Visit count, total spend and average per visit.</td></tr>
+        <tr><td>Loyalty points</td><td>Earn on each bill and spend on a later one, at rates you set.</td></tr>
+        <tr><td>Customer credit</td><td>A khata per customer, with a credit limit and part payments.</td></tr>
         <tr><td>Order history</td><td>Everything that customer has ordered, on their record.</td></tr>
         <tr><td>Profiles</td><td>Name, address, area, city, birthday, email and notes — so a regular gets treated like one.</td></tr>
         <tr><td>WhatsApp notifications</td><td>Tell a delivery customer their order is ready, pre-formatted, in one click.</td></tr>
@@ -304,8 +312,9 @@ a{color:inherit;text-decoration:none;}
         <tr><td>Expense tracker</td><td>Ten categories seeded on setup — rent, electricity, raw materials, salaries and more.</td></tr>
         <tr><td>Daily email report</td><td>The day's summary sent from your own email account, so the owner sees it without opening the app.</td></tr>
         <tr><td>Outlet comparison</td><td>Outlets side by side once you run more than one.</td></tr>
-        
-        
+        <tr><td>Day Close</td><td>Count the cash, compare it with the system, print the totals and lock the day. Only the owner or a manager can reopen it.</td></tr>
+        <tr><td>Sales per waiter</td><td>What each waiter sold over any period.</td></tr>
+        <tr><td>Print</td><td>Every report prints from the app.</td></tr>
         <tr><td>Export</td><td>Sales, items, GST, P&amp;L, expenses and salary to Excel; sales, items, GST and P&amp;L to PDF.</td></tr>
         <tr><td>Role-gated</td><td>Restrict reports to the staff who should see them.</td></tr>
       </tbody></table>
@@ -315,11 +324,12 @@ a{color:inherit;text-decoration:none;}
       <div class="fgroup__head"><span class="fgroup__num">10</span><h3 class="fgroup__title">Infrastructure</h3></div>
       <table class="ftable"><tbody>
         <tr><td>Offline-first</td><td>Every core operation runs with the internet unplugged. Nothing waits on a server.</td></tr>
-        
-        
-        <tr><td>Local backups</td><td>At startup and every hour, the last 48 kept. A damaged database is recovered from the newest good backup automatically.</td></tr>
+        <tr><td>Several computers</td><td>One main computer; others join over your own network with a 6-digit code and share one menu and one set of bills.</td></tr>
+        <tr><td>Database encryption</td><td>Desktop app. Off until the owner sets a recovery passphrase in Settings.</td></tr>
+        <tr><td>Activity log</td><td>Voids, discounts, price changes and other sensitive actions, with who and when.</td></tr>
+        <tr><td>Local backups</td><td>At startup and every hour, the last 48 kept. A damaged database is recovered from the newest good backup automatically. You can also back up on demand, choose the folder and restore from Settings.</td></tr>
         <tr><td>Payment secrets</td><td>Gateway keys and the email password stored encrypted, never displayed in the app.</td></tr>
-        <tr><td>Auto-updates</td><td>Downloaded in the background, installed on quit — never mid-service.</td></tr>
+        <tr><td>Auto-updates</td><td>Downloaded in the background, installed on quit — never mid-service. Store versions update through the store.</td></tr>
         <tr><td>Licensing</td><td>Signed licence key bound to the computer, verified offline, with revocations checked when online.</td></tr>
         <tr><td>Themes</td><td>Dark and light, switched instantly.</td></tr>
         <tr><td>Guided tour</td><td>An in-app walkthrough on first run, plus a built-in FAQ.</td></tr>
@@ -352,24 +362,8 @@ a{color:inherit;text-decoration:none;}
           <h3 class="roadmap__item-title">Head-office dashboard</h3>
           <p class="roadmap__item-desc">One view across every outlet — revenue, top items and margins side by side.</p>
         </div>
-        <div class="roadmap__item">
-          <h3 class="roadmap__item-title">Several billing computers, one database</h3>
-          <p class="roadmap__item-desc">A second counter, kitchen screen or waiter station pairing with the main computer over your own WiFi with a 6-digit code, plus day close with cash reconciliation, an activity log and stricter per-role permissions. Built and in final testing.</p>
-        </div>
-        <div class="roadmap__item">
-          <h3 class="roadmap__item-title">Void, table transfer, hold, complimentary and loyalty points</h3>
-          <p class="roadmap__item-desc">The groundwork is in the database; the screens are being finished.</p>
-        </div>
-        <div class="roadmap__item">
-          <h3 class="roadmap__item-title">Database encryption</h3>
-          <p class="roadmap__item-desc">The whole database encrypted at rest, with a recovery passphrase. In final testing.</p>
-        </div>
-        <div class="roadmap__item">
-          <h3 class="roadmap__item-title">Android app, 58mm printers, logo and UPI QR on the printed bill</h3>
-          <p class="roadmap__item-desc">Planned, in that rough order of demand.</p>
-        </div>
       </div>
-      <p class="roadmap__foot">One thing worth knowing up front: the Windows installer isn't code-signed yet, so Windows may show a "publisher unknown" warning the first time you run it. It's safe to proceed — we're sorting the certificate.</p>
+      <p class="roadmap__foot">One thing worth knowing up front: the Windows installer isn't code-signed yet, so Windows may show a "publisher unknown" warning the first time you run it. It's safe to proceed — we're sorting the certificate. The <a href="https://apps.microsoft.com/detail/9PFW7Z1NQVXX" target="_blank" rel="noopener">Microsoft Store version</a> installs without that warning.</p>
     </div>
   </div></section>
 
@@ -379,16 +373,16 @@ a{color:inherit;text-decoration:none;}
       <h2 class="section-title">What it needs, and what it runs on.</h2>
     </div>
     <table class="spec"><tbody>
-      <tr><td>Version</td><td>1.1.1</td></tr>
-      <tr><td>Platform</td><td>Windows 10 or 11 (64-bit) — per-user install, no admin rights required. Linux x86_64 as a .deb (Ubuntu, Debian, Mint) or a portable AppImage.</td></tr>
-      <tr><td>Hardware</td><td>Any Windows or Linux PC the restaurant already owns. No server to buy.</td></tr>
-      <tr><td>Printing</td><td>80mm thermal printers over USB, network or the system default (58mm rolls are not supported). Silent printing with no dialog. Separate printers for kitchen tickets, bills and each kitchen station.</td></tr>
+      <tr><td>Version</td><td>1.1.3 (December 2026)</td></tr>
+      <tr><td>Platform</td><td>Windows 10 or 11 (64-bit) — per-user install, no admin rights required. Linux x86_64 as a .deb (Ubuntu, Debian, Mint) or a portable AppImage. Android 7.0 or newer, where one phone or tablet runs the whole restaurant. Also on the Microsoft Store and Google Play.</td></tr>
+      <tr><td>Hardware</td><td>Any Windows or Linux PC, or an Android phone or tablet, the restaurant already owns. No server to buy.</td></tr>
+      <tr><td>Printing</td><td>80mm and 58mm thermal printers over USB, network or the system default; Bluetooth or Wi-Fi from Android. Silent printing with no dialog. Separate printers for kitchen tickets, bills and each kitchen station.</td></tr>
       <tr><td>Internet</td><td>Not required. Core billing, ordering, kitchen display and reporting all run fully offline.</td></tr>
-      <tr><td>Database</td><td>Embedded local database on your own machine.</td></tr>
+      <tr><td>Database</td><td>Embedded local database on your own machine, with optional encryption on the desktop app.</td></tr>
       <tr><td>Backups</td><td>Hourly local backups, 48 kept, with automatic recovery on startup.</td></tr>
-      <tr><td>Multi-computer</td><td>One installation per billing computer today. Pairing several computers onto one database is in final testing.</td></tr>
+      <tr><td>Multi-computer</td><td>One main computer, others joined over your own network with a 6-digit code. Each computer needs its own licence. An Android device runs on its own and cannot join a computer yet.</td></tr>
       <tr><td>Outlets</td><td>As many as you need in one installation, each with its own GSTIN, FSSAI and bill numbering.</td></tr>
-      <tr><td>Security</td><td>PIN login per staff member, role-based screens, encrypted payment secrets, and a signed licence verified offline.</td></tr>
+      <tr><td>Security</td><td>PIN login, configurable permissions per role, an activity log, encrypted payment secrets, and a signed licence verified offline.</td></tr>
       <tr><td>Payments</td><td>Static UPI QR with no gateway account needed, plus Razorpay and PhonePe. Card and cash recorded with references.</td></tr>
       <tr><td>GST</td><td>Flat, per-item (0, 5, 12 or 18 percent) or composition scheme, with CGST/SGST/IGST computed and printed.</td></tr>
       <tr><td>Licence</td><td>₹7,500 per billing computer per year. Free trial: 15 days, full product, no card.</td></tr>
@@ -398,6 +392,7 @@ a{color:inherit;text-decoration:none;}
     </tbody></table>
   </div></section>
 
+<div class="container"><p class="store-legal">Google Play and the Google Play logo are trademarks of Google LLC. Microsoft and Microsoft Store are trademarks of the Microsoft group of companies.</p></div>
 </main>
 <div class="parent-strip"><div class="container parent-strip__inner">
   <p class="parent-strip__text">Pass is built by <strong>The Binary Brain Network</strong>, the software division of <strong>The Big Brand Network</strong>.</p>

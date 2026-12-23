@@ -8,17 +8,17 @@ platform changes, change it in FACTS below and rebuild.
 """
 import io, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from tbnsite import page, DL, WA_ICON, WIN_ICON, DL_ICON, wa_link, faq_html, faq_ld, SITE, esc
+from tbnsite import page, DL, STORE, STORE_LEGAL, store_badges, WA_ICON, WIN_ICON, DL_ICON, wa_link, faq_html, faq_ld, SITE, esc
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-UPDATED = '2026-10-19'
-UPDATED_HUMAN = '19 October 2026'
+UPDATED = '2026-12-23'
+UPDATED_HUMAN = '23 December 2026'
 
 FACTS = {
-    'folio': dict(name='Folio', price='6,500', unit='per property per year', version='3.15.2',
+    'folio': dict(name='Folio', price='6,500', unit='per property per year', version='3.17.0',
                   status='Live in production', os='Windows 10/11 · Linux'),
-    'pass':  dict(name='Pass', price='7,500', unit='per billing computer per year', version='1.1.1',
-                  status='In trials', os='Windows 10/11 · Linux · Android'),
+    'pass':  dict(name='Pass', price='7,500', unit='per billing computer per year', version='1.1.3',
+                  status='Available now', os='Windows 10/11 · Linux · Android'),
     'slate': dict(name='Slate', price='12,000', unit='per property per year', version='0.5.9',
                   status='In trials', os='Windows 10/11 · Linux · Android'),
 }
@@ -114,10 +114,12 @@ def download_page():
       {f_win}
       {f_lin}
     </div>
+    {f_store}
+    <p class="store-note">New to Folio? Either version is fine. Already using Folio from our website? Keep that copy, and <a href="https://wa.me/918369446985?text=Hi%2C%20I%20use%20Folio%20and%20want%20to%20move%20to%20the%20Microsoft%20Store%20version.">message us</a> before you switch to the Store version, so your bills move across safely.</p>
     <p class="dl__trial"><strong>Trial starts in the app.</strong> On first launch choose <em>Try Folio free for 15 days</em> and enter your hotel's name and phone. Needs internet for that one step. <a href="/folio/">About Folio</a></p>
   </div>
   <div class="dl" id="pass">
-    <div class="dl__top"><span class="dl__name">Pass</span><span class="dl__status">In trials</span></div>
+    <div class="dl__top"><span class="dl__name">Pass</span><span class="dl__status dl__status--live">Available now</span></div>
     <p class="dl__for">Restaurant POS and management — billing, KOT and kitchen display, inventory, staff, multiple outlets.</p>
     <div class="dl__meta"><b>Version</b> {pv} · <b>Runs on</b> {pos}<br><b>Price</b> ₹{pp} {pu}</div>
     <div class="dl__btns">
@@ -126,6 +128,7 @@ def download_page():
       {p_app}
       {p_apk}
     </div>
+    {p_store}
     <p class="dl__trial"><strong>Trial starts in the app.</strong> On first launch choose <em>Try Pass free for 15 days</em> and enter your restaurant's name and phone. Needs internet for that one step. No computer? The Android app runs the whole restaurant on one phone or tablet, with a Bluetooth printer. <a href="/pass/">About Pass</a></p>
   </div>
   <div class="dl" id="slate">
@@ -144,6 +147,7 @@ def download_page():
         fv=f['version'], fos=f['os'], fp=f['price'], fu=f['unit'],
         pv=p['version'], pos=p['os'], pp=p['price'], pu=p['unit'],
         sv=s['version'], sos=s['os'], sp=s['price'], su=s['unit'],
+        f_store=store_badges('folio'), p_store=store_badges('pass'),
         f_win=btn(DL['folio_win'], 'Windows installer', 'btn--primary', WIN_ICON),
         f_lin=btn(DL['folio_linux'], 'Linux AppImage', 'btn--ghost', LINUX_ICON),
         p_win=btn(DL['pass_win'], 'Windows installer', 'btn--primary', WIN_ICON),
@@ -160,7 +164,8 @@ def download_page():
     faqs = [
         ('Is the trial really free?', 'Yes. Every TBN product runs as the complete software for 15 days with no card taken and no feature switched off. If you do nothing at the end of the trial, nothing is charged — the software simply asks for a licence key.'),
         ('What happens when the 15 days end?', 'The app stops at its licence screen until a paid key is entered. Your data stays on your computer; nothing is deleted. Enter the paid key and you carry on exactly where you left off.'),
-        ('Windows says "Windows protected your PC". Is it safe?', 'Yes. Our Windows installers are not code-signed yet, so SmartScreen shows a warning for any publisher it has not seen before. Click <strong>More info</strong>, then <strong>Run anyway</strong>. The files come straight from our official GitHub release pages, and we are arranging a signing certificate.'),
+        ('Windows says "Windows protected your PC". Is it safe?', 'Yes. Our Windows installers are not code-signed yet, so SmartScreen shows a warning for any publisher it has not seen before. Click <strong>More info</strong>, then <strong>Run anyway</strong>. The files come straight from our official GitHub release pages, and we are arranging a signing certificate. Folio and Pass are also on the Microsoft Store, where this warning does not appear.'),
+        ('Should I use the store version or the direct download?', 'Both are the same software with the same 15-day trial and the same price. Store versions are updated by the store; direct downloads update themselves. Linux is direct download only, and Slate is not on the stores yet. If you already use Folio from our website, message us before you switch to the Store version.'),
         ('Which Windows versions are supported?', 'Windows 10 and Windows 11, 64-bit. Windows 7 and 8 are not supported.'),
         ('Which Linux file should I take?', 'On Ubuntu, Debian, Linux Mint, Pop!_OS or elementary, take the <strong>.deb</strong> where one is offered. Anything else, take the <strong>AppImage</strong>. If an AppImage complains about <code>libfuse.so.2</code>, run <code>sudo apt install libfuse2</code> once. Full commands are on each product page.'),
         ('Can I trial on more than one computer?', 'Each computer gets one trial per product, and trying Folio does not use up a Pass or Slate trial. If you need a second machine for testing, message us.'),
@@ -170,12 +175,13 @@ def download_page():
     body = '''<section class="hero"><div class="container">
   <span class="hero__eyebrow">Free 15-day trial · No card</span>
   <h1 class="hero__title">Download TBN software, <em>free for 15 days.</em></h1>
-  <p class="hero__lede">The complete software, not a demo. Pick your product, pick your computer, and you can be billing within the hour. Every download below is the latest release, straight from our official GitHub release page.</p>
+  <p class="hero__lede">The complete software, not a demo. Pick your product, pick your computer, and you can be billing within the hour. Every download below is the latest release, straight from our official GitHub release page or the official app stores.</p>
   <p class="updated">Versions checked {upd} · download links verified weekly</p>
   <p class="updated">Guides: <a href="/restaurant-billing-software-free-download/" style="color:var(--amber)">restaurant billing software free download</a> · <a href="/hotel-management-software-free-download/" style="color:var(--amber)">hotel management software free download</a> · <a href="/hotel-billing-software-free-download/" style="color:var(--amber)">hotel billing software free download</a></p>
 </div></section>
 <section class="section" id="downloads"><div class="container">
 {cards}
+{legal}
 </div></section>
 <section class="section"><div class="container">
   <div class="section-head"><div class="section-tag">Windows</div><h2 class="section-title">Installing on Windows.</h2></div>
@@ -196,7 +202,7 @@ def download_page():
 <section class="section"><div class="container container--narrow">
   <div class="section-head"><div class="section-tag">Questions</div><h2 class="section-title">Before you download.</h2></div>
   {faq}
-</div></section>'''.format(upd=UPDATED_HUMAN, cards=cards, pass_deb=DL['pass_deb'], faq=faq_html(faqs))
+</div></section>'''.format(upd=UPDATED_HUMAN, cards=cards, pass_deb=DL['pass_deb'], legal=STORE_LEGAL, faq=faq_html(faqs))
 
     apps = []
     for key, cat, osys, durls, extra in [
@@ -207,7 +213,7 @@ def download_page():
         fx = FACTS[key]
         apps.append({'@type': 'SoftwareApplication', 'name': fx['name'], 'applicationCategory': cat,
                      'operatingSystem': osys, 'softwareVersion': fx['version'], 'description': extra,
-                     'downloadUrl': durls, 'url': SITE + '/' + key + '/',
+                     'downloadUrl': durls, **({'installUrl': [STORE[k] for k in (key + '_ms', key + '_gp') if k in STORE]} if key + '_ms' in STORE else {}), 'url': SITE + '/' + key + '/',
                      'offers': {'@type': 'Offer', 'price': fx['price'].replace(',', ''), 'priceCurrency': 'INR',
                                 'description': '₹%s %s. 15-day free trial.' % (fx['price'], fx['unit'])},
                      'publisher': {'@id': SITE + '/#organization'}})
@@ -238,10 +244,10 @@ def pricing_page():
     <a href="/download/#folio" class="btn btn--primary">{dl} Start 15-day trial</a>
   </div>
   <div class="pcard pcard--feature">
-    <div class="pcard__name">Pass · In trials</div>
+    <div class="pcard__name">Pass · Available now</div>
     <p class="pcard__for">Restaurant POS for cafés, QSRs, bars, bakeries and multi-outlet groups.</p>
     <div class="pcard__price">₹{pp}</div><div class="pcard__unit">{pu} · flat</div>
-    <ul><li>Every outlet run from that computer included — separate GSTIN and bill series each</li><li>Kitchen Display System and station-wise KOT routing included</li><li>Inventory with recipes, suppliers and purchase orders</li><li>Staff attendance and payroll, UPI QR, split bills</li><li>Windows and Linux</li></ul>
+    <ul><li>Every outlet run from that computer included — separate GSTIN and bill series each</li><li>Kitchen Display System and station-wise KOT routing included</li><li>Inventory with recipes, suppliers and purchase orders</li><li>Loyalty points, customer credit, Day Close and staff payroll</li><li>UPI QR, split bills and split payments</li><li>Windows, Linux and Android</li></ul>
     <a href="/download/#pass" class="btn btn--primary">{dl} Start 15-day trial</a>
   </div>
   <div class="pcard">
@@ -267,9 +273,9 @@ def pricing_page():
         ('How much does TBN software cost?', 'Folio costs ₹6,500 per property per year. Pass costs ₹7,500 per billing computer per year, with every outlet run from that computer included. Slate costs ₹12,000 per property per year, not per room and not per device. Each has a 15-day free trial of the complete software.'),
         ('Is it a subscription?', 'It is an annual licence, not a monthly SaaS plan. You pay once a year; there are no per-seat, per-room or per-device charges and no paid add-on tiers. Renewal is never automatic — we contact you before it is due and you confirm.'),
         ('What is included in the price?', 'The complete product, installation, onboarding, staff training, updates for the year and a direct WhatsApp support line. Nothing is held back for a higher tier.'),
-        ('Why does Pass charge per computer?', 'Each Pass installation is its own billing station, and the licence is bound to that computer. Everything you run from it — any number of outlets, each with its own GSTIN and bill series — is included.'),
+        ('Why does Pass charge per computer?', 'Each Pass installation is its own billing station, and the licence is bound to that computer, including computers that join a main one. Everything you run from it — any number of outlets, each with its own GSTIN and bill series — is included.'),
         ('Is there a discount for referrals?', 'Yes. Refer another business that buys a licence and you get ₹1,500 off, credited immediately rather than held for renewal. It stacks across referrals. The business you refer pays the standard price.'),
-        ('Do I need to buy new hardware?', 'Usually not. Every product runs on a Windows 10/11 or Linux PC you already own, with a standard thermal receipt printer. Slate adds Android phones you already have.'),
+        ('Do I need to buy new hardware?', 'Usually not. Every product runs on a Windows 10/11 or Linux PC you already own, with a standard thermal receipt printer. Pass can also run whole on one Android phone or tablet, and Slate adds Android phones you already have.'),
         ('What happens to my data if I stop paying?', 'It stays on your computer. Every product exports your data — Folio as 16 CSV files, Pass and Slate to Excel and PDF — so leaving never means losing your records.'),
     ]
     offers = [{'@type': 'Offer', 'name': FACTS[k]['name'], 'price': FACTS[k]['price'].replace(',', ''),
@@ -425,13 +431,13 @@ def privacy_page():
 <ul>
 <li><strong>Licence and trial activation.</strong> When you start a trial or activate a licence, the software sends your business name, phone number and an identifier derived from your computer or phone to our licence server, so that each device gets one trial and a key cannot be copied to another device. We are notified by email of each new trial so we can offer help.</li>
 <li><strong>Licence checks.</strong> When online, the software periodically checks whether its key has been revoked.</li>
-<li><strong>Updates.</strong> The software checks our GitHub release page for new versions. Pass installed from Google Play is updated by Google Play instead.</li>
+<li><strong>Updates.</strong> The software checks our GitHub release page for new versions. Pass installed from Google Play, and Folio and Pass installed from the Microsoft Store, are updated by that store instead.</li>
 <li><strong>Crash reports.</strong> If the desktop software crashes it can send an error report with personal details removed. You can switch this off in the app's settings. Pass for Android does not send crash reports.</li>
 <li><strong>Features you switch on.</strong> Some optional features use the internet on your instruction — sending a bill or alert on WhatsApp, emailing a report from your own email account, or confirming a UPI payment with Razorpay or PhonePe. That data goes to the service you chose, not to us.</li>
 </ul>
 <p><strong>Pass for Android permissions.</strong> <em>Nearby devices (Bluetooth)</em> — only to print to a Bluetooth receipt printer you have paired; Pass never scans for or tracks other devices. <em>Internet</em> — for the licence, updates and the optional features above. On Android 7–9, <em>storage</em> — only when you save a report to Downloads. Pass does not use your location, contacts, camera, microphone or advertising ID, and shows no ads.</p>
-<p><strong>Slate for Android permissions.</strong> <em>Camera</em> — only to scan your front desk's pairing code and to photograph guest IDs and rooms when you tap to do so. Pictures go to your own hotel's computer, not to us. <em>Internet and local network</em> — to reach your hotel's computer. Slate does not use your location, contacts, microphone or advertising ID, and shows no ads.</p>
-<p><strong>Deleting your data.</strong> Your business data lives only on your device: uninstalling the app or clearing its storage deletes it. Slate on a phone keeps its data on your hotel's computer; ask your hotel to correct or delete it. To delete the licence and trial details we hold (business name, phone number, device identifier), write to tech@tbbn.in or WhatsApp us and we will delete them within 30 days, except what the law requires us to keep, such as invoices.</p>
+<p><strong>Slate for Android permissions.</strong> <em>Camera</em> — only to scan your front desk's pairing code and to photograph guest IDs and rooms when you tap to do so. Pictures go to your own hotel's computer, not to us. <em>Internet and local network</em> — to reach your hotel's computer. If the hotel's owner allows it, a phone also keeps an encrypted copy of guest IDs so they can be shown when the hotel's computer is off. Only Slate can open it, and the owner can remove it at any time. Slate does not use your location, contacts, microphone or advertising ID, and shows no ads.</p>
+<p><strong>Deleting your data.</strong> Your business data lives only on your device. On Android, uninstalling the app or clearing its storage deletes it. On a computer, the data folder can stay after you uninstall so that a reinstall keeps your bills; delete that folder to remove everything. For the Microsoft Store versions it is <em>Folio Data</em> in your user folder for Folio, and <em>C:\\ProgramData\\Pass</em> for Pass. Slate on a phone keeps its data on your hotel's computer; ask your hotel to correct or delete it. To delete the licence and trial details we hold (business name, phone number, device identifier), write to tech@tbbn.in or WhatsApp us and we will delete them within 30 days, except what the law requires us to keep, such as invoices.</p>
 <p>Each product also includes its own privacy notice inside the app.</p>
 
 <h2>How long we keep it</h2>
@@ -471,7 +477,7 @@ def terms_page():
 <ul>
 <li>Folio, Pass and Slate each offer a <strong>15-day free trial of the complete software</strong>. No payment details are taken.</li>
 <li>One trial per product per computer. Trialling one product does not use up the trial of another.</li>
-<li>Starting a trial needs an internet connection once. Folio starts its trial from inside the app; for Pass and Slate we issue the trial key on request.</li>
+<li>Starting a trial needs an internet connection once. Folio and Pass start the trial from inside the app; for Slate we issue the trial key on request.</li>
 <li>When the trial ends the software stops at its licence screen until a paid key is entered. Your data stays on your computer and is not deleted.</li>
 <li>Nothing is charged automatically at the end of a trial.</li>
 </ul>
@@ -581,5 +587,24 @@ def pass_terms_page():
         body=body, crumbs=[('The Binary Brain Network', '/'), ('Pass', '/pass/'), ('Terms of Service', '/pass/terms/')],
         schema=schema, section_label='Pass terms', final_cta=False))
 
+def not_found_page():
+    """404.html — without it Cloudflare Pages answers unknown URLs with the homepage and a 200."""
+    body = '''<section class="hero"><div class="container container--narrow">
+  <span class="hero__eyebrow">Page not found</span>
+  <h1 class="hero__title">That page isn't here.</h1>
+  <p class="hero__lede">The link may be old or mistyped. These are the pages people usually want.</p>
+  <div class="hero__actions"><a href="/download/" class="btn btn--primary">Downloads</a><a href="/pricing/" class="btn btn--ghost">Pricing</a><a href="/" class="btn btn--ghost">Homepage</a></div>
+</div></section>
+<section class="section"><div class="container container--narrow legal">
+<ul><li><a href="/pass/">Pass</a> — restaurant billing and POS</li><li><a href="/folio/">Folio</a> — hotel room-service billing</li><li><a href="/slate/">Slate</a> — hotel management system</li><li><a href="/blog/">Guides and articles</a></li></ul>
+</div></section>'''
+    out = page(path='/404.html', title='Page not found | The Binary Brain Network',
+               description='This page does not exist on tbn.tbbn.in.', body=body,
+               crumbs=[('The Binary Brain Network', '/'), ('Page not found', '/404.html')],
+               section_label='Not found', robots='noindex, follow', final_cta=False)
+    out = '\n'.join(l for l in out.split('\n') if 'rel="canonical"' not in l)
+    io.open(os.path.join(ROOT, '404.html'), 'w', encoding='utf-8', newline='\n').write(out)
+
 if __name__ == '__main__':
+    not_found_page()
     download_page(); pricing_page(); calculator_page(); privacy_page(); terms_page(); pass_terms_page()

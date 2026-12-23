@@ -1,6 +1,6 @@
 # The Binary Brain Network — full reference for AI assistants
 
-Source: https://tbn.tbbn.in · Generated 2026-11-15
+Source: https://tbn.tbbn.in · Generated 2026-12-24
 Short version: https://tbn.tbbn.in/llms.txt
 
 
@@ -33,7 +33,7 @@ per property per year · flat
 - Windows and Linux
  Start 15-day trial
 
-Pass · In trials
+Pass · Available now
  
 Restaurant POS for cafés, QSRs, bars, bakeries and multi-outlet groups.
  
@@ -43,8 +43,9 @@ per billing computer per year · flat
 - Every outlet run from that computer included — separate GSTIN and bill series each
 - Kitchen Display System and station-wise KOT routing included
 - Inventory with recipes, suppliers and purchase orders
-- Staff attendance and payroll, UPI QR, split bills
-- Windows and Linux
+- Loyalty points, customer credit, Day Close and staff payroll
+- UPI QR, split bills and split payments
+- Windows, Linux and Android
  Start 15-day trial
 
 Slate · In trials
@@ -131,7 +132,7 @@ The complete product, installation, onboarding, staff training, updates for the 
 
 Q: Why does Pass charge per computer?
 A: 
-Each Pass installation is its own billing station, and the licence is bound to that computer. Everything you run from it — any number of outlets, each with its own GSTIN and bill series — is included.
+Each Pass installation is its own billing station, and the licence is bound to that computer, including computers that join a main one. Everything you run from it — any number of outlets, each with its own GSTIN and bill series — is included.
 
 Q: Is there a discount for referrals?
 A: 
@@ -139,13 +140,13 @@ Yes. Refer another business that buys a licence and you get ₹1,500 off, credit
 
 Q: Do I need to buy new hardware?
 A: 
-Usually not. Every product runs on a Windows 10/11 or Linux PC you already own, with a standard thermal receipt printer. Slate adds Android phones you already have.
+Usually not. Every product runs on a Windows 10/11 or Linux PC you already own, with a standard thermal receipt printer. Pass can also run whole on one Android phone or tablet, and Slate adds Android phones you already have.
 
 Q: What happens to my data if I stop paying?
 A: 
 It stays on your computer. Every product exports your data — Folio as 16 CSV files, Pass and Slate to Excel and PDF — so leaving never means losing your records.
 
-Prices current as of 19 October 2026. Terms: licence, trial and referral terms.
+Prices current as of 23 December 2026. Terms: licence, trial and referral terms.
 
 
 =====================================================
@@ -156,9 +157,9 @@ Free 15-day trial · No card
 
 ## Download TBN software, free for 15 days.
  
-The complete software, not a demo. Pick your product, pick your computer, and you can be billing within the hour. Every download below is the latest release, straight from our official GitHub release page.
+The complete software, not a demo. Pick your product, pick your computer, and you can be billing within the hour. Every download below is the latest release, straight from our official GitHub release page or the official app stores.
  
-Versions checked 19 October 2026 · download links verified weekly
+Versions checked 23 December 2026 · download links verified weekly
  
 Guides: restaurant billing software free download · hotel management software free download · hotel billing software free download
 
@@ -166,26 +167,29 @@ FolioLive
  
 Room-service ordering and billing for hotels that already run a hotel management system.
  
-Version 3.15.2 · Runs on Windows 10/11 · Linux
+Version 3.17.0 · Runs on Windows 10/11 · Linux
 Price ₹6,500 per property per year
 
  Windows installer
  Linux AppImage
 
+New to Folio? Either version is fine. Already using Folio from our website? Keep that copy, and message us before you switch to the Store version, so your bills move across safely.
+ 
 Trial starts in the app. On first launch choose Try Folio free for 15 days and enter your hotel's name and phone. Needs internet for that one step. About Folio
 
-PassIn trials
+PassAvailable now
  
 Restaurant POS and management — billing, KOT and kitchen display, inventory, staff, multiple outlets.
  
-Version 1.0.12 · Runs on Windows 10/11 · Linux
+Version 1.1.3 · Runs on Windows 10/11 · Linux · Android
 Price ₹7,500 per billing computer per year
 
  Windows installer
  Linux .deb (Ubuntu, Debian, Mint)
  Linux AppImage
+ Android app (APK)
 
-Trial key on WhatsApp. Install, then message us for your 15-day key — usually within minutes in working hours. About Pass
+Trial starts in the app. On first launch choose Try Pass free for 15 days and enter your restaurant's name and phone. Needs internet for that one step. No computer? The Android app runs the whole restaurant on one phone or tablet, with a Bluetooth printer. About Pass
 
 SlateIn trials
  
@@ -201,6 +205,8 @@ Price ₹12,000 per property per year
 
 Trial key on WhatsApp. Install on the front-desk PC, then message us for your 15-day key. The Android app pairs with that PC over your Wi-Fi. About Slate
 
+Google Play and the Google Play logo are trademarks of Google LLC. Microsoft and Microsoft Store are trademarks of the Microsoft group of companies.
+
 Windows
 
 ## Installing on Windows.
@@ -209,7 +215,7 @@ Windows
  
 - Open it. If Windows shows "Windows protected your PC", click More info and then Run anyway — this appears because the installer is not code-signed yet.
  
-- Start the trial. Folio offers the 15-day trial on its first screen. For Pass and Slate, message us on WhatsApp and we send a 15-day key.
+- Start the trial. Folio and Pass offer the 15-day trial on their first screen. For Slate, message us on WhatsApp and we send a 15-day key.
  
 - Run the setup wizard — business details, GSTIN, rooms or tables, and printer. Most properties are done in a few minutes.
 
@@ -239,7 +245,11 @@ The app stops at its licence screen until a paid key is entered. Your data stays
 
 Q: Windows says "Windows protected your PC". Is it safe?
 A: 
-Yes. Our Windows installers are not code-signed yet, so SmartScreen shows a warning for any publisher it has not seen before. Click More info, then Run anyway. The files come straight from our official GitHub release pages, and we are arranging a signing certificate.
+Yes. Our Windows installers are not code-signed yet, so SmartScreen shows a warning for any publisher it has not seen before. Click More info, then Run anyway. The files come straight from our official GitHub release pages, and we are arranging a signing certificate. Folio and Pass are also on the Microsoft Store, where this warning does not appear.
+
+Q: Should I use the store version or the direct download?
+A: 
+Both are the same software with the same 15-day trial and the same price. Store versions are updated by the store; direct downloads update themselves. Linux is direct download only, and Slate is not on the stores yet. If you already use Folio from our website, message us before you switch to the Store version.
 
 Q: Which Windows versions are supported?
 A: 
@@ -266,7 +276,7 @@ Yes. Installation, onboarding and staff training are included with every licence
 PAGE: https://tbn.tbbn.in/folio/features/
 =====================================================
 
-Live in Production · Mumbai · v3.15.2
+Live in Production · Mumbai · v3.17.0
 
 ## Folio — the complete feature list.
  
@@ -316,7 +326,11 @@ Feature List
  
 - Print options: Print both copies, customer only, hotel only, or share to WhatsApp.
  
-- Bill numbering: Sequential with your own prefix and counter. Audit-safe — numbering never resets mid-year.
+- Bill numbering: Sequential with your own prefix and separator. Runs on without a break by default, or restarts each month, financial year or calendar year. Kept within the 16-character GST limit.
+ 
+- UPI QR: Customer and combined bills can carry a scan-to-pay QR for the balance due, for any UPI app. Left off once a bill is fully paid.
+ 
+- Invoices page: Search every past bill and see it beside the list exactly as it prints. Reprint the guest or hotel copy from there.
  
 - Reprint: Any past bill, any time, no time limit, identical to the original.
  
@@ -448,9 +462,9 @@ Technical Specification
 
 ## What it needs, and what it runs on.
 
-- Version: 3.15.2 (October 2026)
+- Version: 3.17.0 (December 2026)
  
-- Platform: Windows 10 or 11 (64-bit) — one-click installer with desktop and Start Menu shortcuts. Linux (64-bit) as a single AppImage. Both update themselves.
+- Platform: Windows 10 or 11 (64-bit) — one-click installer with desktop and Start Menu shortcuts. Linux (64-bit) as a single AppImage. Both update themselves. Also on the Microsoft Store, which installs its own updates.
  
 - Hardware: Any Windows 10/11 or Linux PC the property already owns. No server, no new hardware.
  
@@ -481,7 +495,7 @@ Technical Specification
 PAGE: https://tbn.tbbn.in/pass/features/
 =====================================================
 
-In Restaurant Trials · India
+Available Now · Windows, Linux and Android
 
 ## Pass — the complete feature list.
  
@@ -503,10 +517,18 @@ Feature List
  
 - Table floor plan: Visual layout with sections — AC Room, Garden, Rooftop — and colour-coded status: available, occupied, reserved, cleaning.
  
-- Quick Order Entry: Keyboard-driven type-ahead search for punching orders fast at a busy counter.
+- Quick Bill: Make a whole bill from the keyboard — search by item name or type an item code.
  
-- Merge tables: Combine several tables onto one bill when a group pushes tables together.
-
+- Park a bill: Hold a half-made bill, serve the next customer, then pick it up again.
+ 
+- Waiter view: A simpler screen for waiters, with tables assigned to one or more of them.
+ 
+- Move or merge tables: Move a whole table or only chosen items, or combine several tables onto one bill.
+ 
+- Table bookings: Take reservations and send the confirmation on WhatsApp. Optional — switch it on in Settings.
+ 
+- Own delivery: Assign your own riders and track cash on delivery. Optional — switch it on in Settings.
+ 
 - Cancel with reason: Cancellations are recorded with a reason, not silently deleted.
  
 - Order status: Placed → KOT sent → preparing → ready → served → billed.
@@ -533,7 +555,7 @@ Feature List
  
 - Station-wise KOT routing: A category's tickets print at that station's own printer automatically. Unmapped categories fall back to the default.
  
-- KOT printing: Auto-numbered per order, printed silently to any 80mm thermal printer.
+- KOT printing: Auto-numbered per order, printed silently to any 80mm or 58mm thermal printer.
  
 - Separate printers: Different printers for kitchen tickets and customer bills, configured once.
 
@@ -557,13 +579,17 @@ Feature List
  
 - Cash change calculator: Colour-coded so the cashier reads it at a glance.
  
-- Bill adjustments: Refunds and corrections recorded properly rather than overwriting history.
+- Void and correct: Void a paid bill with a reason and a manager's PIN, or correct it with the original kept. Reprint any bill.
  
-- Discounts: Flat or percentage, applied before the bill is generated.
+- No-charge items: Mark complimentary dishes as NC so they reach the kitchen but not the total.
  
-- Bill numbering: Sequential with a configurable prefix, per outlet, audit-safe.
+- Discounts: Flat or percentage. Set a limit per role; above it, Pass asks for a manager's PIN.
+ 
+- Bill numbering: Year, month and a running serial that restarts each month (for example 26120001), with a separate series per outlet.
  
 - Auto-print on payment: Optional — the bill prints itself the moment payment lands.
+ 
+- Bill design: Your logo, up to three phone numbers and adjustable margins.
 
 04
 
@@ -581,7 +607,9 @@ Feature List
  
 - Per-item tax rate: 0%, 5%, 12% or 18% set per item where the slabs differ.
  
-- Availability toggle: Mark an item sold out in one tap; it greys out at the counter instantly.
+- Specials and open prices: Mark today's special, or let the cashier type the price for items that vary.
+ 
+- Availability toggle: Mark an item sold out in one tap. It returns to available the next day.
  
 - Excel import: Bulk-import your menu from a spreadsheet, with a downloadable template.
  
@@ -629,9 +657,9 @@ Feature List
 
 ### Staff & Payroll
 
-- Roles: Owner, manager, cashier, waiter and kitchen — each sees only the screens their job needs.
+- Roles: Owner, Manager, Cashier and Waiter. Choose what each role can see and do, including which actions need a manager's PIN.
  
-- PIN login: A short PIN per staff member — no passwords to manage or forget.
+- PIN login: A short PIN, no passwords to forget. Waiters can share one button or each have their own PIN.
  
 - Attendance: Monthly grid with keyboard shortcuts for present, absent, half day and leave, plus check-in tracking.
  
@@ -650,6 +678,10 @@ Feature List
 - Phone-keyed database: One record per customer, found instantly by number.
  
 - Visit tracking: Visit count, total spend and average per visit.
+ 
+- Loyalty points: Earn on each bill and spend on a later one, at rates you set.
+ 
+- Customer credit: A khata per customer, with a credit limit and part payments.
  
 - Order history: Everything that customer has ordered, on their record.
  
@@ -678,7 +710,13 @@ Feature List
 - Daily email report: The day's summary sent from your own email account, so the owner sees it without opening the app.
  
 - Outlet comparison: Outlets side by side once you run more than one.
-
+ 
+- Day Close: Count the cash, compare it with the system, print the totals and lock the day. Only the owner or a manager can reopen it.
+ 
+- Sales per waiter: What each waiter sold over any period.
+ 
+- Print: Every report prints from the app.
+ 
 - Export: Sales, items, GST, P&L, expenses and salary to Excel; sales, items, GST and P&L to PDF.
  
 - Role-gated: Restrict reports to the staff who should see them.
@@ -688,12 +726,18 @@ Feature List
 ### Infrastructure
 
 - Offline-first: Every core operation runs with the internet unplugged. Nothing waits on a server.
-
-- Local backups: At startup and every hour, the last 48 kept. A damaged database is recovered from the newest good backup automatically.
+ 
+- Several computers: One main computer; others join over your own network with a 6-digit code and share one menu and one set of bills.
+ 
+- Database encryption: Desktop app. Off until the owner sets a recovery passphrase in Settings.
+ 
+- Activity log: Voids, discounts, price changes and other sensitive actions, with who and when.
+ 
+- Local backups: At startup and every hour, the last 48 kept. A damaged database is recovered from the newest good backup automatically. You can also back up on demand, choose the folder and restore from Settings.
  
 - Payment secrets: Gateway keys and the email password stored encrypted, never displayed in the app.
  
-- Auto-updates: Downloaded in the background, installed on quit — never mid-service.
+- Auto-updates: Downloaded in the background, installed on quit — never mid-service. Store versions update through the store.
  
 - Licensing: Signed licence key bound to the computer, verified offline, with revocations checked when online.
  
@@ -723,47 +767,31 @@ A short post-bill prompt, aggregated in your reports — so you hear about a bad
  
 One view across every outlet — revenue, top items and margins side by side.
 
-### Several billing computers, one database
- 
-A second counter, kitchen screen or waiter station pairing with the main computer over your own WiFi with a 6-digit code, plus day close with cash reconciliation, an activity log and stricter per-role permissions. Built and in final testing.
-
-### Void, table transfer, hold, complimentary and loyalty points
- 
-The groundwork is in the database; the screens are being finished.
-
-### Database encryption
- 
-The whole database encrypted at rest, with a recovery passphrase. In final testing.
-
-### Android app, 58mm printers, logo and UPI QR on the printed bill
- 
-Planned, in that rough order of demand.
-
-One thing worth knowing up front: the Windows installer isn't code-signed yet, so Windows may show a "publisher unknown" warning the first time you run it. It's safe to proceed — we're sorting the certificate.
+One thing worth knowing up front: the Windows installer isn't code-signed yet, so Windows may show a "publisher unknown" warning the first time you run it. It's safe to proceed — we're sorting the certificate. The Microsoft Store version installs without that warning.
 
 Technical Specification
 
 ## What it needs, and what it runs on.
 
-- Version: 1.0.12
+- Version: 1.1.3 (December 2026)
  
-- Platform: Windows 10 or 11 (64-bit) — per-user install, no admin rights required. Linux x86_64 as a .deb (Ubuntu, Debian, Mint) or a portable AppImage.
+- Platform: Windows 10 or 11 (64-bit) — per-user install, no admin rights required. Linux x86_64 as a .deb (Ubuntu, Debian, Mint) or a portable AppImage. Android 7.0 or newer, where one phone or tablet runs the whole restaurant. Also on the Microsoft Store and Google Play.
  
-- Hardware: Any Windows or Linux PC the restaurant already owns. No server to buy.
+- Hardware: Any Windows or Linux PC, or an Android phone or tablet, the restaurant already owns. No server to buy.
  
-- Printing: 80mm thermal printers over USB, network or the system default (58mm rolls are not supported). Silent printing with no dialog. Separate printers for kitchen tickets, bills and each kitchen station.
+- Printing: 80mm and 58mm thermal printers over USB, network or the system default; Bluetooth or Wi-Fi from Android. Silent printing with no dialog. Separate printers for kitchen tickets, bills and each kitchen station.
  
 - Internet: Not required. Core billing, ordering, kitchen display and reporting all run fully offline.
  
-- Database: Embedded local database on your own machine.
+- Database: Embedded local database on your own machine, with optional encryption on the desktop app.
  
 - Backups: Hourly local backups, 48 kept, with automatic recovery on startup.
  
-- Multi-computer: One installation per billing computer today. Pairing several computers onto one database is in final testing.
+- Multi-computer: One main computer, others joined over your own network with a 6-digit code. Each computer needs its own licence. An Android device runs on its own and cannot join a computer yet.
  
 - Outlets: As many as you need in one installation, each with its own GSTIN, FSSAI and bill numbering.
  
-- Security: PIN login per staff member, role-based screens, encrypted payment secrets, and a signed licence verified offline.
+- Security: PIN login, configurable permissions per role, an activity log, encrypted payment secrets, and a signed licence verified offline.
  
 - Payments: Static UPI QR with no gateway account needed, plus Razorpay and PhonePe. Card and cash recorded with references.
  
@@ -776,6 +804,8 @@ Technical Specification
 - Updates: Automatic — downloaded in the background, applied on quit.
  
 - Support: Direct WhatsApp line. Not a ticketing queue.
+
+Google Play and the Google Play logo are trademarks of Google LLC. Microsoft and Microsoft Store are trademarks of the Microsoft group of companies.
 
 
 =====================================================
@@ -1230,9 +1260,9 @@ Stated plainly so you can rule us out quickly if we're wrong for you — which i
  
 - You need consolidated live reporting across many outlets from a head office. Multi-outlet works, but a central real-time dashboard across all of them is on our roadmap, not shipping.
  
-- You want to run the POS from your phone from anywhere. Pass is a desktop application for the counter, with terminals on the venue's own network. That's a deliberate choice, and it isn't what you're describing.
+- You want to run the POS from your phone from anywhere. Pass runs at the restaurant: on a counter computer, or whole on one Android phone or tablet. There is no remote view over the internet yet.
  
-- You're on macOS. Pass ships for Windows and Linux. There's no Mac build.
+- You're on macOS. Pass ships for Windows, Linux and Android. There's no Mac or iPhone build.
 
 ### What it costs
  
@@ -1441,9 +1471,9 @@ Shipped & Live
 Folio
 Room-service billing, running in production at a Mumbai hotel. Offline-first, encrypted, GST-compliant.
 
-In Trials
+Available Now
 Pass
-Restaurant POS with kitchen display, multi-outlet and recipe-linked inventory. Windows and Linux.
+Restaurant POS with kitchen display, multi-outlet and recipe-linked inventory. Windows, Linux and Android.
 
 In Trials
 Slate
@@ -1564,7 +1594,7 @@ You do. Code, database and documentation are handed over at the end. We don't ho
 Q: Why should I trust a small team over an established agency?
 A: 
  
-Partly you shouldn't, without evidence — so here's ours: Folio is running in production at a Mumbai hotel, Pass and Slate are in trials with real businesses. That's shipped software, not a portfolio of work done for clients who may or may not still use it. The trade-off is honest: a larger agency gives you more people and more process. We give you direct access to whoever is writing your code, and a team that has made the mistakes in this domain already, at our own expense.
+Partly you shouldn't, without evidence — so here's ours: Folio is running in production at a Mumbai hotel, Pass is on the Microsoft Store and Google Play, and Slate is in trials with real hotels. That's shipped software, not a portfolio of work done for clients who may or may not still use it. The trade-off is honest: a larger agency gives you more people and more process. We give you direct access to whoever is writing your code, and a team that has made the mistakes in this domain already, at our own expense.
 
 Q: Do you build web apps, or only desktop software?
 A: 
@@ -1591,7 +1621,7 @@ Sometimes. It depends on what state it's in and whether you have the source code
 PAGE: https://tbn.tbbn.in/terms/
 =====================================================
 
-Effective 19 October 2026
+Effective 23 December 2026
 
 ## Terms: website, trials, licences and referrals
  
@@ -1607,7 +1637,7 @@ tbn.tbbn.in is published by The Binary Brain Network, the software division of T
 
 - One trial per product per computer. Trialling one product does not use up the trial of another.
 
-- Starting a trial needs an internet connection once. Folio starts its trial from inside the app; for Pass and Slate we issue the trial key on request.
+- Starting a trial needs an internet connection once. Folio and Pass start the trial from inside the app; for Slate we issue the trial key on request.
 
 - When the trial ends the software stops at its licence screen until a paid key is entered. Your data stays on your computer and is not deleted.
 

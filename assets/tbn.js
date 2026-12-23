@@ -357,6 +357,9 @@
       if (/\/releases\/(latest\/)?download\//.test(href)) {
         var file = href.split('/').pop();
         track('trial_download', { product: productFrom(file), os: osFromFile(file), file: file, cta_location: where });
+      } else if (/apps\.microsoft\.com\/|play\.google\.com\/store\//.test(href)) {
+        var ms = href.indexOf('apps.microsoft.com') !== -1;
+        track('trial_download', { product: productFrom((a.querySelector('img') || {}).alt || a.textContent + ' ' + location.pathname), os: ms ? 'windows' : 'android', file: ms ? 'microsoft-store' : 'google-play', cta_location: where });
       } else if (href.indexOf('wa.me/') !== -1) {
         var txt = '';
         try { txt = new URL(a.href).searchParams.get('text') || ''; } catch (err) {}

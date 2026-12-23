@@ -26,6 +26,26 @@ DL = {
     'slate_apk':   'https://github.com/The-Binary-Brain-Network/slate-releases/releases/latest/download/slate.apk',
 }
 
+STORE = {
+    'pass_ms':  'https://apps.microsoft.com/detail/9PFW7Z1NQVXX',
+    'pass_gp':  'https://play.google.com/store/apps/details?id=in.tbbn.pass',
+    'folio_ms': 'https://apps.microsoft.com/detail/9PKSZ0CXLFZG',
+}
+
+def store_badges(product):
+    """Official store badges, only for apps that are public in that store."""
+    name = product.capitalize()
+    out = ''
+    if product + '_ms' in STORE:
+        out += ('<a href="%s" target="_blank" rel="noopener"><img class="store-badges__ms" src="/assets/badges/microsoft-store.svg" '
+                'width="161" height="44" alt="Download %s from the Microsoft Store"></a>' % (STORE[product + '_ms'], name))
+    if product + '_gp' in STORE:
+        out += ('<a href="%s" target="_blank" rel="noopener"><img class="store-badges__gp" src="/assets/badges/google-play.png" '
+                'width="170" height="66" alt="Get %s on Google Play"></a>' % (STORE[product + '_gp'], name))
+    return '<div class="store-badges">%s</div>' % out if out else ''
+
+STORE_LEGAL = '<p class="store-legal">Google Play and the Google Play logo are trademarks of Google LLC. Microsoft and Microsoft Store are trademarks of the Microsoft group of companies.</p>'
+
 WA_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Z"/></svg>'
 WIN_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5 10 4v7H3zM11 3.8 21 2.5V11H11zM3 12h7v7L3 17.5zM11 12h10v8.5L11 19z"/></svg>'
 DL_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>'

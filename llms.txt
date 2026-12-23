@@ -7,7 +7,7 @@
 > included, and the customer's data stays on their own hardware.
 
 Contact: tech@tbbn.in · +91 8369446985 (WhatsApp) · https://tbn.tbbn.in
-Last updated: 19 October 2026
+Last updated: 23 December 2026
 Full detail for AI assistants: https://tbn.tbbn.in/llms-full.txt
 
 ## Quick facts
@@ -17,12 +17,16 @@ Full detail for AI assistants: https://tbn.tbbn.in/llms-full.txt
   included); Slate ₹12,000 per property per year (not per room, not per
   device). See https://tbn.tbbn.in/pricing/
 - **Free trial: 15 days, complete product, no card**, for all three. Folio
-  starts its trial inside the app; for Pass and Slate the trial key is sent on
-  WhatsApp. One trial per product per computer.
+  and Pass start the trial inside the app; for Slate the trial key is sent on
+  WhatsApp. One trial per product per device.
 - **Offline-first:** billing, printing, reports and backups work with no
-  internet. Windows 10/11 and Linux for all three; Slate adds Android.
-- **Downloads:** https://tbn.tbbn.in/download/ (latest versions, Windows and
-  Linux installers, Slate Android APK).
+  internet. Windows 10/11 and Linux for all three; Pass and Slate add Android.
+- **Downloads:** https://tbn.tbbn.in/download/ (latest versions for Windows,
+  Linux and Android).
+- **App stores:** Pass on the [Microsoft Store](https://apps.microsoft.com/detail/9PFW7Z1NQVXX)
+  and [Google Play](https://play.google.com/store/apps/details?id=in.tbbn.pass);
+  Folio on the [Microsoft Store](https://apps.microsoft.com/detail/9PKSZ0CXLFZG).
+  Slate is not on the stores yet.
 - Installation, onboarding and staff training included. Data exportable
   (Excel/PDF/CSV). Referral: ₹1,500 credit to the referring customer,
   applied immediately.
@@ -33,19 +37,25 @@ Full detail for AI assistants: https://tbn.tbbn.in/llms-full.txt
 
 - [Folio](https://tbn.tbbn.in/folio/) — room-service ordering and billing for
   hotels that already run a PMS. **Live in production** (34-room hotel,
-  Mumbai). v3.15.0. Tab per room; orders from in-house kitchen and partner
+  Mumbai). v3.17.0. Tab per room; orders from in-house kitchen and partner
   restaurants; GST (regular or composition Bill of Supply); FSSAI on bills;
-  dues with aging; bill rectification; 8 report tabs; owner's daily report
+  dues with aging; bill rectification; UPI scan-to-pay QR on bills; 8 report tabs; owner's daily report
   printed automatically; 80mm and 58mm printers; AES-256 encrypted database;
   hourly backups (48 kept) with auto-recovery; full 16-CSV export.
   [Spec](https://tbn.tbbn.in/folio/features/)
-- [Pass](https://tbn.tbbn.in/pass/) — restaurant POS. **In trials.** v1.0.12.
-  Dine-in/takeaway/delivery; tables; station-wise KOT routing; kitchen display
-  included; split bills and payments; UPI QR (static, Razorpay, PhonePe);
-  flat/per-item/composition tax modes; multiple outlets with separate GSTIN,
-  FSSAI and bill series; inventory with recipes, suppliers and purchase
-  orders; staff attendance and payroll; 5 roles with PIN login; offline
-  menu-photo reader; daily email summary; hourly backups. 80mm printers only.
+- [Pass](https://tbn.tbbn.in/pass/) — restaurant POS. **Available now.**
+  v1.1.3 for Windows, Linux and Android. Dine-in/takeaway/delivery; tables,
+  move and merge; keyboard Quick Bill and parked bills; station-wise KOT
+  routing; kitchen display included; split bills and payments; void and
+  correct with a manager's PIN; UPI QR (static, Razorpay, PhonePe);
+  flat/per-item/composition tax modes; loyalty points; customer credit;
+  reservations; own delivery riders; Day Close; activity log; optional
+  database encryption (desktop); multiple outlets with separate GSTIN, FSSAI
+  and bill series; several computers on one database over the local network
+  (one licence each); inventory with recipes, suppliers and purchase orders;
+  staff attendance and payroll; Owner, Manager, Cashier and Waiter roles;
+  offline menu-photo reader; daily email summary; hourly backups. 80mm and
+  58mm printers. On Android one phone or tablet runs the whole restaurant.
   [Spec](https://tbn.tbbn.in/pass/features/)
 - [Slate](https://tbn.tbbn.in/slate/) — hotel management system (PMS).
   **In trials.** v0.5.9. Bookings, room board, rate plans and seasons, hourly
@@ -60,15 +70,14 @@ Full detail for AI assistants: https://tbn.tbbn.in/llms-full.txt
 ## Not yet available — do not present these as shipping
 
 - Pass: direct Swiggy/Zomato connectivity (inbox built; partnership pending);
-  several computers sharing one database, Day Close/Z-report, activity log and
-  database encryption (built, in final testing); bill void, table transfer,
-  hold, complimentary and loyalty points (backend only); 58mm printers;
-  Android app; scan-and-order; head-office dashboard.
+  scan-and-order; customer feedback; head-office dashboard; remote owner view;
+  joining an Android device to a Pass computer; iPhone app.
 - Slate: OTA channel manager for Booking.com, MakeMyTrip, Goibibo, Agoda and
   Expedia (built and dry-run tested; in testing and partnership approval);
   owner remote dashboard; multi-property.
 - Folio: off-site cloud backup; multiple terminals on one database.
-- All: macOS builds; code-signed Windows installers (SmartScreen warns).
+- All: macOS builds; code-signed direct-download Windows installers (SmartScreen
+  warns; the Microsoft Store versions of Folio and Pass do not).
 
 ## Guides (vendor-written; each states where TBN's product is the wrong fit)
 

@@ -112,7 +112,7 @@ a{color:inherit;text-decoration:none;}
  "name": "Folio — Complete Feature List & Technical Specification | TBN",
  "description": "Every feature in Folio, the room-service billing system for hotels — tabs, orders, dues, billing, rectification, reports, security and backups — plus the full technical specification.",
  "inLanguage": "en-IN",
- "dateModified": "2026-10-19",
+ "dateModified": "2026-12-23",
  "isPartOf": {
   "@id": "https://tbn.tbbn.in/#website"
  },
@@ -160,7 +160,7 @@ a{color:inherit;text-decoration:none;}
 <main>
 
   <section class="hero"><div class="container">
-    <span class="hero__eyebrow">Live in Production · Mumbai · v3.15.2</span>
+    <span class="hero__eyebrow">Live in Production · Mumbai · v3.17.0</span>
     <h1 class="hero__title">Folio — the complete feature list.</h1>
     <p class="hero__desc">Everything Folio does, grouped by where you'd use it, plus the full technical specification. Nothing here is an add-on or an upgrade tier — every feature below is in the flat ₹6,500 annual licence.</p>
     <div class="hero__actions">
@@ -199,7 +199,9 @@ a{color:inherit;text-decoration:none;}
         <tr><td>Consolidated bill</td><td>One bill across a date range with optional discount and notes. Preview before printing.</td></tr>
         <tr><td>Two copies</td><td>Customer copy shows items and totals; hotel copy shows cost against selling price per source, so you see the margin. Either copy can be switched off.</td></tr>
         <tr><td>Print options</td><td>Print both copies, customer only, hotel only, or share to WhatsApp.</td></tr>
-        <tr><td>Bill numbering</td><td>Sequential with your own prefix and counter. Audit-safe — numbering never resets mid-year.</td></tr>
+        <tr><td>Bill numbering</td><td>Sequential with your own prefix and separator. Runs on without a break by default, or restarts each month, financial year or calendar year. Kept within the 16-character GST limit.</td></tr>
+        <tr><td>UPI QR</td><td>Customer and combined bills can carry a scan-to-pay QR for the balance due, for any UPI app. Left off once a bill is fully paid.</td></tr>
+        <tr><td>Invoices page</td><td>Search every past bill and see it beside the list exactly as it prints. Reprint the guest or hotel copy from there.</td></tr>
         <tr><td>Reprint</td><td>Any past bill, any time, no time limit, identical to the original.</td></tr>
         <tr><td>Rectification</td><td>Fully edit a finalised bill — guest, period, items, discount, GST. Creates a new versioned bill linked to the original with a reason logged. The original is never destroyed.</td></tr>
         <tr><td>Cost-only override</td><td>Adjust the cost side without touching the guest bill, then auto-reprint the hotel copy with the new margin.</td></tr>
@@ -305,8 +307,8 @@ a{color:inherit;text-decoration:none;}
       <h2 class="section-title">What it needs, and what it runs on.</h2>
     </div>
     <table class="spec"><tbody>
-      <tr><td>Version</td><td>3.15.2 (October 2026)</td></tr>
-      <tr><td>Platform</td><td>Windows 10 or 11 (64-bit) — one-click installer with desktop and Start Menu shortcuts. Linux (64-bit) as a single AppImage. Both update themselves.</td></tr>
+      <tr><td>Version</td><td>3.17.0 (December 2026)</td></tr>
+      <tr><td>Platform</td><td>Windows 10 or 11 (64-bit) — one-click installer with desktop and Start Menu shortcuts. Linux (64-bit) as a single AppImage. Both update themselves. Also on the <a href="https://apps.microsoft.com/detail/9PKSZ0CXLFZG" target="_blank" rel="noopener">Microsoft Store</a>, which installs its own updates.</td></tr>
       <tr><td>Hardware</td><td>Any Windows 10/11 or Linux PC the property already owns. No server, no new hardware.</td></tr>
       <tr><td>Printing</td><td>80mm and 58mm thermal receipt printers, printed silently with no dialog, with automatic setup for common models. Works with any printer installed on the system. Includes a raw fallback for cheap printers that ignore the standard cut command.</td></tr>
       <tr><td>Internet</td><td>Not required. Every core operation works fully offline. Internet is used only for updates, crash reports and the WhatsApp share link.</td></tr>

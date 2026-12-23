@@ -1,8 +1,8 @@
-VERSION 2026-06
+VERSION 2026-12
 PASS SOFTWARE — TERMS OF SERVICE
 The Binary Brain Network
 
-Last updated: June 2026
+Last updated: December 2026
 
 PLEASE READ THESE TERMS CAREFULLY BEFORE USING PASS.
 BY COMPLETING THE SETUP PROCESS, YOU AGREE TO BE BOUND BY THESE TERMS.
@@ -20,6 +20,20 @@ BY COMPLETING THE SETUP PROCESS, YOU AGREE TO BE BOUND BY THESE TERMS.
    by your license. This license does not transfer ownership of the
    Software or any intellectual property rights.
 
+   Activation and devices. A licence key is issued for, and locked to,
+   the computer or phone it is activated on. Once activated, Pass works
+   fully offline; it does not need the internet to keep running. To
+   move Pass to a new computer, contact us and we will re-issue your
+   key. Pass checks its own files and the device clock to protect the
+   licence: if it finds that its files were changed or the clock was
+   turned back, it may open in read-only mode (your data can be viewed
+   and exported but no new bills made) until the problem is fixed or
+   you contact us.
+
+   Free trial. A free trial gives full access for 15 days on one device.
+   One trial is allowed per device. When the trial ends, a paid licence
+   key is needed to keep making bills; your data stays on the device.
+
 3. DATA RESPONSIBILITY
    You are solely responsible for:
    (a) The accuracy of all data entered into Pass, including menu items,
@@ -27,8 +41,9 @@ BY COMPLETING THE SETUP PROCESS, YOU AGREE TO BE BOUND BY THESE TERMS.
    (b) Compliance with applicable tax laws, GST regulations, and
        financial reporting requirements. Pass provides billing tools;
        it does not constitute tax advice.
-   (c) Maintaining backups of your data. While Pass includes cloud
-       sync features, we make no guarantee of data preservation.
+   (c) Maintaining backups of your data. Pass includes local backup
+       and optional cloud sync features, but we make no guarantee of
+       data preservation. Keep regular backups on a separate drive.
    (d) The security of your device, network, and staff access credentials.
    (e) Ensuring that your use of Pass complies with all applicable local,
        state, and national laws and regulations.
@@ -61,7 +76,31 @@ BY COMPLETING THE SETUP PROCESS, YOU AGREE TO BE BOUND BY THESE TERMS.
    (f) Use the Software in a manner that could damage, disable, or
        impair our systems or infrastructure
 
-6. FINANCIAL DATA
+6. MENU IMPORT, SCANNING AND ITEM CODES
+   Pass can read a menu from a spreadsheet or from a photo of a menu
+   board. Photo reading happens on your device and can make mistakes
+   (wrong names, prices, codes or categories). Always review the items
+   on the review screen before saving them, and check prices before
+   billing. Items without a price are imported as "open price" items,
+   whose rate is typed at the counter. Item codes are assigned
+   automatically where missing; you are responsible for checking that
+   the codes and prices used at your counter are correct.
+
+7. BILLS, PRINTING AND TAX DETAILS
+   You choose what your bills show, including your logo, address,
+   phone numbers, GSTIN and FSSAI number. Some details (for example
+   your GSTIN on a tax invoice, or your FSSAI licence number) may be
+   required by law; if you hide them, it is your responsibility to
+   meet those requirements another way. Pass may resize and convert a
+   logo you upload so it prints well; keep your own original copy.
+
+8. HELP AND GUIDED TOURS
+   The in-app help and guided tours run entirely on your device. Your
+   questions to the help panel are not sent to us or to anyone else.
+   Help answers are general guidance about using Pass and are not legal,
+   tax or accounting advice.
+
+9. FINANCIAL DATA
    Pass generates bills, invoices, and financial reports for your
    restaurant. You are responsible for verifying the accuracy of all
    financial data before relying on it for tax filings, audits, or
@@ -69,15 +108,19 @@ BY COMPLETING THE SETUP PROCESS, YOU AGREE TO BE BOUND BY THESE TERMS.
    records. Pass is not a substitute for professional accounting or
    tax advisory services.
 
-7. PRIVACY
+10. PRIVACY
    Pass operates primarily on your local device and network. Customer
-   data, staff data, and transaction records are stored locally and,
-   if you enable cloud sync, in your configured cloud storage. We do
+   data, staff data, and transaction records are stored locally, in an
+   encrypted database, and, if you enable cloud sync, in your configured
+   cloud storage. Menu photos you scan and logos you upload are
+   processed on your device and are not sent to us. We do
    not access, sell, or share your restaurant's operational data.
    Error reports may be sent to our monitoring systems to improve
    software quality; these do not contain your business data.
+   Activating a licence key sends the key and a one-way hashed device
+   identifier to our licence server, once, to confirm the key.
 
-   If you start a free trial, Pass sends to TBBN only: the business
+   If you start a free trial, Pass sends to us only: the business
    name and phone number you type on the trial form, a one-way hashed
    identifier for this computer or phone (used solely to enforce one
    trial per device - the underlying device identifier never leaves
@@ -87,40 +130,44 @@ BY COMPLETING THE SETUP PROCESS, YOU AGREE TO BE BOUND BY THESE TERMS.
    happens once, when you start the trial; a trial cannot be started
    without an internet connection.
 
-8. UPDATES
+11. UPDATES
    We may release updates that change features or functionality. Updates
    are delivered automatically where the auto-update feature is enabled.
    We are not obligated to maintain any specific feature indefinitely.
    Continued use of the Software after an update constitutes acceptance
    of any changes.
 
-9. TERMINATION
+12. TERMINATION
    We may terminate your license if you breach these Terms. Upon
    termination, you must cease using the Software. Your data remains
    in your possession on your local device. We are not obligated to
    provide data export assistance after termination.
 
-10. INDEMNIFICATION
+13. INDEMNIFICATION
     You agree to indemnify and hold harmless The Binary Brain Network,
     its officers, directors, and employees from any claims, damages,
     or expenses arising from your use of the Software or violation of
     these Terms.
 
-11. GOVERNING LAW
+14. GOVERNING LAW
     These Terms are governed by the laws of India. Any disputes shall
     be subject to the exclusive jurisdiction of courts in Mumbai,
     Maharashtra.
 
-12. SEVERABILITY
+15. SEVERABILITY
     If any provision of these Terms is found to be unenforceable, the
     remaining provisions shall continue in full force and effect.
 
-13. ENTIRE AGREEMENT
+16. ENTIRE AGREEMENT
     These Terms constitute the entire agreement between you and The
     Binary Brain Network regarding the use of Pass and supersede all
     prior agreements and understandings.
 
-14. CONTACT
+17. CONTACT
     The Binary Brain Network
-    tech@tbbn.in
+    Email: tech@tbbn.in
+    Phone / WhatsApp: +91 8369446985
     tbn.tbbn.in
+
+    Earlier versions of these Terms you may have accepted are replaced
+    by this version from the date you accept it.

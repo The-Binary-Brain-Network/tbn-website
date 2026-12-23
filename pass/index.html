@@ -34,10 +34,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
  "@type": "SoftwareApplication",
  "name": "Pass",
  "applicationCategory": "BusinessApplication",
- "operatingSystem": "Windows, Linux",
- "softwareVersion": "1.1.1",
+ "operatingSystem": "Windows 10, Windows 11, Linux, Android",
+ "softwareVersion": "1.1.3",
  "downloadUrl": "https://tbn.tbbn.in/download/",
- "description": "Offline-first restaurant management and billing software. Orders, tables, KOT, GST billing, UPI QR, inventory with recipes, staff and payroll, Kitchen Display System, multi-outlet with separate GSTIN and bill series, and thermal printing.",
+ "installUrl": ["https://apps.microsoft.com/detail/9PFW7Z1NQVXX", "https://play.google.com/store/apps/details?id=in.tbbn.pass"],
+ "description": "Offline-first restaurant management and billing software. Orders, tables, KOT, GST billing, UPI QR, inventory with recipes, staff and payroll, Kitchen Display System, multi-outlet with separate GSTIN and bill series, loyalty points, customer credit, day close, and thermal printing.",
  "offers": {
   "@type": "Offer",
   "priceCurrency": "INR",
@@ -54,7 +55,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "name": "The Binary Brain Network",
   "url": "https://tbn.tbbn.in/"
  },
- "dateModified": "2026-10-19"
+ "dateModified": "2026-12-23"
 }
 </script>
 <script type="application/ld+json">
@@ -125,9 +126,41 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "@type": "Answer",
     "text": "Pass calculates the CGST, SGST and IGST split automatically, at a single flat rate across the menu or at a rate set per item where the slabs differ — 0%, 5%, 12% or 18%. GSTIN and FSSAI print on every bill, numbering is sequential and audit-safe, corrections are versioned rather than overwritten, and a monthly bill-level GST report exports for your accountant."
    }
+  },
+  {
+   "@type": "Question",
+   "name": "Is Pass available on the Microsoft Store and Google Play?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Pass is on the Microsoft Store for Windows and on Google Play for Android. It is the same app with the same 15-day free trial; the store installs the updates. The Windows, Linux and Android files can also be downloaded directly from tbn.tbbn.in."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I run Pass on an Android phone or tablet?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Pass for Android 7.0 or newer runs the whole restaurant on one phone or tablet and prints to a Bluetooth or Wi-Fi thermal printer, with no computer needed. That device keeps its own data; it cannot join a Pass computer yet."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can several billing computers share one Pass database?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. One computer is set as the main computer; the others join it over your own Wi-Fi or LAN with a 6-digit code and share one menu and one set of bills. Each computer needs its own ₹7,500 licence. The main computer must be on for the others to work. An Android phone or tablet runs its own restaurant on its own; it cannot join a computer yet."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Which thermal printers does Pass support?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Pass prints on 80mm and 58mm thermal receipt printers over USB, network or the system default, and over Bluetooth or Wi-Fi from Android. You can set different printers for KOT and bills. Silent printing means no print dialog interrupts a busy counter."
+   }
   }
  ],
- "dateModified": "2026-10-19"
+ "dateModified": "2026-12-23"
 }
 </script>
 <script type="application/ld+json">
@@ -501,8 +534,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <section class="hero">
     <div class="container hero__grid">
       <div>
-        <div class="hero__badge">In Trials · Restaurants Across India</div>
-        <h1 class="hero__title">Your restaurant.<br>Your data. <em>Your rules.</em></h1>
+        <div class="hero__badge">Available Now · Restaurants Across India</div>
+        <h1 class="hero__title">Your restaurant. <br>Your data. <em>Your rules.</em></h1>
         <p class="hero__desc">Pass is offline-first restaurant management and billing software that runs on your own hardware. Orders, GST bills, UPI QR, KOTs and a kitchen display, inventory with recipes, staff and payroll, and multiple outlets — no cloud lock-in, no monthly SaaS fees.</p>
         <div class="hero__actions">
           <a href="https://wa.me/918369446985?text=Hi%2C%20I%27d%20like%20a%20Pass%20demo%20for%20my%20restaurant." target="_blank" rel="noopener" class="btn btn--whatsapp">
@@ -518,9 +551,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             Download for Linux
           </a>
         </div>
-        <p class="hero__dl-note">Windows and Linux both run the full system. Linux ships as a <strong>.deb</strong> for Ubuntu, Debian and Mint, or an <strong>AppImage</strong> that runs anywhere without installing. <a href="#linux">Install instructions and commands</a>.</p>
+        <div class="store-badges"><a href="https://apps.microsoft.com/detail/9PFW7Z1NQVXX" target="_blank" rel="noopener"><img class="store-badges__ms" src="/assets/badges/microsoft-store.svg" width="161" height="44" alt="Download Pass from the Microsoft Store"></a><a href="https://play.google.com/store/apps/details?id=in.tbbn.pass" target="_blank" rel="noopener"><img class="store-badges__gp" src="/assets/badges/google-play.png" width="170" height="66" alt="Get Pass on Google Play"></a></div>
+        <p class="hero__dl-note">Runs on Windows, Linux and Android. The Android app runs a whole restaurant on one phone or tablet, with no computer. Linux ships as a <strong>.deb</strong> for Ubuntu, Debian and Mint, or an <strong>AppImage</strong> that runs anywhere without installing. <a href="#linux">Install instructions and commands</a>.</p>
         <div class="hero__meta">
-          <div class="hero__meta-item"><span class="hero__meta-label">Platform</span><span class="hero__meta-value">Windows · Linux</span></div>
+          <div class="hero__meta-item"><span class="hero__meta-label">Platform</span><span class="hero__meta-value">Windows · Linux · Android</span></div>
           <div class="hero__meta-item"><span class="hero__meta-label">Free Trial</span><span class="hero__meta-value">15 Days</span></div>
           <div class="hero__meta-item"><span class="hero__meta-label">Setup + Training</span><span class="hero__meta-value">Included</span></div>
         </div>
@@ -554,8 +588,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="status-strip">
     <div class="container">
       <div class="status-strip__inner">
-        <div class="status-item"><span class="status-item__label">Status</span><span class="status-item__value">In Restaurant Trials</span></div>
-        <div class="status-item"><span class="status-item__label">Platform</span><span class="status-item__value">Windows · Linux</span></div>
+        <div class="status-item"><span class="status-item__label">Status</span><span class="status-item__value">Available Now</span></div>
+        <div class="status-item"><span class="status-item__label">Platform</span><span class="status-item__value">Windows · Linux · Android</span></div>
         <div class="status-item"><span class="status-item__label">Free Trial</span><span class="status-item__value">15 Days · No Card</span></div>
         <div class="status-item"><span class="status-item__label">Works Offline</span><span class="status-item__value">100% of Core Features</span></div>
       </div>
@@ -567,11 +601,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="container">
       <div class="section-head">
         <div class="section-tag">The Gap</div>
-        <h2 class="section-title">Restaurant software you rent forever,<br>that dies the moment your internet does.</h2>
+        <h2 class="section-title">Restaurant software you rent forever, <br>that dies the moment your internet does.</h2>
         <p class="section-sub">Most restaurant POS in India is a monthly SaaS bill that runs in the cloud — brittle when the connection drops, expensive over years, and structured around whoever holds your data. Pass is the opposite of all of that.</p>
       </div>
       <div class="deploy-card">
-        <div class="deploy-card__tag">In Restaurant Trials</div>
+        <div class="deploy-card__tag">Available Now</div>
         <p class="deploy-card__text">Pass is currently deployed with a small cohort of Indian restaurants across dine-in, takeaway and delivery formats — processing live orders, printing KOTs to real kitchens, taking UPI QR payments at the counter, and running end-of-day reports the owner actually reads. <strong>One flat annual license. Your database on your machine. Your rules.</strong></p>
       </div>
     </div>
@@ -752,7 +786,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="container">
       <div class="section-head">
         <div class="section-tag">Our Story</div>
-        <h2 class="section-title">Built the way three generations of<br>hospitality would have wanted it.</h2>
+        <h2 class="section-title">Built the way three generations of <br>hospitality would have wanted it.</h2>
       </div>
       <div class="story-grid">
         <div class="story-text">
@@ -775,7 +809,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="container">
       <div class="section-head">
         <div class="section-tag">What It Does</div>
-        <h2 class="section-title">A full restaurant, in one desktop app.</h2>
+        <h2 class="section-title">A full restaurant, in one app.</h2>
         <p class="section-sub">Pass covers every screen a working restaurant actually needs — order to bill, kitchen to counter, staff to statement — and does it whether the internet is up or not.</p>
       </div>
       <div class="cap-grid">
@@ -790,7 +824,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <li><strong>Split payments</strong> — part cash, part UPI, part card on a single bill</li>
             <li><strong>UPI QR at the counter</strong> — static UPI needs only your UPI ID; Razorpay or PhonePe dynamic QR confirms the payment automatically</li>
             <li><strong>Cash change calculator</strong> with colour-coded display</li>
-            <li><strong>Bill adjustments</strong> — corrections after billing, with a trail rather than a silent overwrite</li>
+            <li><strong>Void or correct a bill</strong> — with a reason and a manager's PIN; the original is kept, not overwritten</li>
+            <li><strong>No-charge items</strong> for complimentary dishes, recorded separately from sales</li>
+            <li><strong>Discount limits</strong> per role, with a manager's PIN to go above them</li>
             <li><strong>Composition scheme</strong> — prints a Bill of Supply with the required declaration and no tax lines; flat, per-item or composition tax modes</li>
           </ul>
         </div>
@@ -800,8 +836,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <p class="cap-card__sub">Dine-in, takeaway, delivery — all on one screen, all in one flow.</p>
           <ul class="cap-list">
             <li><strong>Visual table floor plan</strong> — sections (AC Room, Garden, Rooftop) with colour-coded statuses</li>
-            <li><strong>Quick Order Entry</strong> with keyboard type-ahead search</li>
-            <li><strong>Merge tables</strong> onto one bill when a group pushes tables together</li>
+            <li><strong>Quick Bill</strong> — punch a whole bill from the keyboard, by item name or item code</li>
+            <li><strong>Park a bill</strong> and come back to it while the next customer is served</li>
+            <li><strong>Move or merge tables</strong> — shift the whole table or only chosen items, or join tables onto one bill</li>
+            <li><strong>Table bookings</strong> with a WhatsApp confirmation, and <strong>your own delivery riders</strong> with cash on delivery</li>
             <li><strong>Returning customers</strong> — type a phone number and their details fill themselves in</li>
             <li><strong>Online-orders inbox</strong> — one queue to accept or reject delivery orders, with a test-order simulator (platform connectivity is on the roadmap)</li>
             <li><strong>WhatsApp order notifications</strong> — pre-formatted, one click</li>
@@ -819,7 +857,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <li><strong>Tap to advance</strong> an order through preparing and ready</li>
             <li><strong>Age colouring</strong> — tickets warm at 8 minutes and go red at 15, so nothing sits forgotten</li>
             <li><strong>Station-wise KOT routing</strong> — map a menu category to a station, and its tickets print at that station's printer</li>
-            <li><strong>Auto-numbered KOTs</strong> to any 80mm thermal printer, printed silently</li>
+            <li><strong>Auto-numbered KOTs</strong> to any 80mm or 58mm thermal printer, printed silently</li>
             <li><strong>Separate KOT and bill printers</strong>, configured once</li>
           </ul>
         </div>
@@ -856,13 +894,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="cap-card__head"><span class="cap-card__num">06</span><h3 class="cap-card__title">Staff, Payroll &amp; Customers</h3></div>
           <p class="cap-card__sub">Team management on the same machine as the till. No extra tool.</p>
           <ul class="cap-list">
-            <li><strong>Five roles</strong> — Owner, Manager, Cashier, Waiter, Kitchen — each seeing only the screens their job needs</li>
-            <li><strong>PIN login per staff member</strong> — no passwords to remember</li>
+            <li><strong>Owner, Manager, Cashier and Waiter logins</strong> — you choose what each role can see and do</li>
+            <li><strong>PIN login</strong> — no passwords to remember</li>
+            <li><strong>Waiter-wise tables and sales</strong> — assign tables, and see what each waiter sold</li>
             <li><strong>Monthly attendance grid</strong> with P/A/H/L keyboard shortcuts</li>
             <li><strong>Auto-calculated salary sheets</strong> — gross, advances, net pay, Excel export</li>
             <li><strong>Salary advances</strong> with deduction tracking</li>
             <li><strong>Staff Excel import</strong> to set the whole team up in one go</li>
             <li><strong>Customer database</strong> — phone, birthday, anniversary, visit count, total spend and visit history</li>
+            <li><strong>Loyalty points</strong> — customers earn on each bill and spend on the next, at rates you set</li>
+            <li><strong>Customer credit (khata)</strong> with a credit limit and part payments</li>
           </ul>
         </div>
 
@@ -872,11 +913,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <ul class="cap-list">
             <li><strong>Live dashboard</strong> — today's sales, orders and low-stock count at a glance</li>
             <li><strong>Daily summary by email</strong> — sent from your own email account, so the owner sees the day without opening the app</li>
-            <li><strong>Sales and item-wise reports</strong> over any date range</li>
+            <li><strong>Day Close</strong> — count the cash, compare it with the system, print it and lock the day</li>
+            <li><strong>Sales, item-wise and waiter-wise reports</strong> over any date range</li>
             <li><strong>Outlet comparison</strong> when you run more than one</li>
             <li><strong>GST report</strong> — monthly bill-level CGST/SGST/IGST breakdown</li>
             <li><strong>Profit &amp; Loss</strong> — categorised expenses, net margin</li>
-            <li><strong>All reports export</strong> to Excel and PDF</li>
+            <li><strong>Print any report</strong>, or export to Excel and PDF</li>
           </ul>
         </div>
 
@@ -887,6 +929,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <li><strong>Fully offline</strong> — the database lives on your hardware; no internet needed to run the restaurant</li>
             <li><strong>Hourly local backups</strong> — 48 kept, two full days of history</li>
             <li><strong>Automatic recovery</strong> — a damaged database is restored from the newest good backup on startup</li>
+            <li><strong>Database encryption</strong> on the desktop app — switch it on with a recovery passphrase only you know</li>
+            <li><strong>Activity log</strong> — who voided, discounted or changed what, and when</li>
             <li><strong>Payment secrets encrypted</strong> and never shown on screen</li>
             <li><strong>Auto-updates</strong> — download in the background, install on quit, never mid-service</li>
             <li><strong>Hardware-bound licence</strong> with offline verification</li>
@@ -1046,19 +1090,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <p class="roadmap__item-desc">A short post-bill prompt, collected and aggregated in your reports, so you find out about a bad night from the guest rather than from a review site.</p>
           </div>
           <div class="roadmap__item">
-            <h3 class="roadmap__item-title">Several billing computers, one database</h3>
-            <p class="roadmap__item-desc">A second counter, a kitchen screen or a waiter station pairing with the main computer over your own WiFi with a 6-digit code — plus day close with cash reconciliation, an activity log and stricter per-role permissions. Built and in final testing.</p>
-          </div>
-          <div class="roadmap__item">
-            <h3 class="roadmap__item-title">Void, table transfer, hold and loyalty points</h3>
-            <p class="roadmap__item-desc">The groundwork is in the database; the screens to use them are being finished. Until then, corrections go through bill adjustments.</p>
-          </div>
-          <div class="roadmap__item">
             <h3 class="roadmap__item-title">Head-office dashboard</h3>
             <p class="roadmap__item-desc">One view across every outlet — revenue, top items and margins side by side, without switching context outlet by outlet.</p>
           </div>
         </div>
-        <p class="roadmap__foot">One thing worth knowing up front: the Windows installer isn't code-signed yet, so Windows may show a "publisher unknown" warning the first time you run it. It's safe to proceed — we're sorting the certificate.</p>
+        <p class="roadmap__foot">One thing worth knowing up front: the Windows installer isn't code-signed yet, so Windows may show a "publisher unknown" warning the first time you run it. It's safe to proceed — we're sorting the certificate. The <a href="https://apps.microsoft.com/detail/9PFW7Z1NQVXX" target="_blank" rel="noopener">Microsoft Store version</a> installs without that warning.</p>
       </div>
     </div>
   </section>
@@ -1143,7 +1179,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="faq-item__body">Every outlet you manage from one Pass installation is covered by that computer's licence. Each outlet keeps its own GSTIN, FSSAI, address and — importantly — its own bill numbering sequence, because two outlets sharing a counter would issue duplicate invoice numbers and that's a GST problem. Your menu stays central, so a price change lands everywhere at once. Switch between outlets from inside the app.</div>
         </details>
         <details class="faq-item"><summary>Can I run more than one billing computer?</summary>
-          <div class="faq-item__body">Today each Pass installation is its own billing station with its own data, and each billing computer needs its own ₹7,500 licence. Pairing several computers onto one shared database — a second counter, a kitchen screen, a waiter station — is built and in final testing, and arrives in a coming update. The kitchen display and station printers already work from the main computer.</div>
+          <div class="faq-item__body">Yes. One computer is set as the main computer; the others join it over your own Wi-Fi or LAN with a 6-digit code and share one menu and one set of bills. Each computer needs its own ₹7,500 licence. The main computer must be on for the others to work. An Android phone or tablet runs its own restaurant on its own; it cannot join a computer yet.</div>
         </details>
         <details class="faq-item"><summary>How do I install Pass on Linux?</summary>
           <div class="faq-item__body">Two options. On Ubuntu, Debian or Mint, download the <strong>.deb</strong> and run <code>sudo apt install ./Pass-amd64.deb</code> — it installs properly and appears in your applications menu. On any other distribution, download the <strong>AppImage</strong>, run <code>chmod +x Pass-x86_64.AppImage</code> to mark it executable, then <code>./Pass-x86_64.AppImage</code>. Nothing gets installed with the AppImage; it's a single file you can even keep on a USB stick. Full step-by-step commands are in the <a href="#linux">install section above</a>.</div>
@@ -1154,8 +1190,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <details class="faq-item"><summary>Is the Linux version the same as the Windows one?</summary>
           <div class="faq-item__body">Yes — same application, same version number, same features, built from the same source in the same release. Billing, the Kitchen Display System, multi-outlet, inventory, staff and reporting all behave identically. The full test suite runs on Linux as part of every release. The only practical difference is printer setup, since Linux and Windows handle printers differently — we cover that during onboarding.</div>
         </details>
+        <details class="faq-item"><summary>Is Pass on the Microsoft Store and Google Play?</summary>
+          <div class="faq-item__body">Yes. Get it from the <a href="https://apps.microsoft.com/detail/9PFW7Z1NQVXX" target="_blank" rel="noopener">Microsoft Store</a> for Windows or <a href="https://play.google.com/store/apps/details?id=in.tbbn.pass" target="_blank" rel="noopener">Google Play</a> for Android. It is the same app with the same 15-day trial; the only difference is that the store installs the updates. You can also download the installer directly from this page.</div>
+        </details>
+        <details class="faq-item"><summary>Can I run Pass on a phone or tablet?</summary>
+          <div class="faq-item__body">Yes. Pass for Android (7.0 or newer) runs the whole restaurant on one phone or tablet and prints to a Bluetooth or Wi-Fi thermal printer. No computer is needed. That device keeps its own data; it cannot join a Pass computer yet.</div>
+        </details>
         <details class="faq-item"><summary>Can I use my own thermal printer?</summary>
-          <div class="faq-item__body">Yes. Pass supports any 80mm thermal receipt printer — USB, network, or Windows default. You can set different printers for KOT and bills. Silent printing means no print dialog interrupts a busy counter.</div>
+          <div class="faq-item__body">Yes. Pass prints on 80mm and 58mm thermal receipt printers over USB, network or the system default, and over Bluetooth or Wi-Fi from Android. You can set different printers for KOT and bills. Silent printing means no print dialog interrupts a busy counter.</div>
         </details>
         <details class="faq-item"><summary>How is this different from a cloud POS I already pay for?</summary>
           <div class="faq-item__body">Cloud POS is a rental — you pay every month, forever, and the moment your internet drops your restaurant stops taking bills. Pass is a one-time annual license. Your database lives on your machine. Your data is yours. Your restaurant works when the WiFi doesn't.</div>
@@ -1179,6 +1221,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </section>
 
+<div class="container"><p class="store-legal">Google Play and the Google Play logo are trademarks of Google LLC. Microsoft and Microsoft Store are trademarks of the Microsoft group of companies.</p></div>
 </main>
 
 <div class="parent-strip">
@@ -1190,7 +1233,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <section class="cta">
   <div class="container">
-    <h2 class="cta__title">Your restaurant shouldn't rent<br>its POS forever.</h2>
+    <h2 class="cta__title">Your restaurant shouldn't rent <br>its POS forever.</h2>
     <p class="cta__sub">Message us on WhatsApp and we'll have Pass installed, onboarded, and running at your restaurant — free for the first 15 days.</p>
     <div class="cta__actions">
       <a href="https://wa.me/918369446985?text=Hi%2C%20I%27d%20like%20a%20Pass%20demo%20for%20my%20restaurant." target="_blank" rel="noopener" class="btn btn--whatsapp">

@@ -28,7 +28,7 @@
  "url": "https://tbn.tbbn.in/download/",
  "name": "Download TBN software — free 15-day trial",
  "inLanguage": "en-IN",
- "dateModified": "2026-10-19",
+ "dateModified": "2026-12-23",
  "isPartOf": {
   "@id": "https://tbn.tbbn.in/#website"
  },
@@ -43,11 +43,14 @@
      "name": "Folio",
      "applicationCategory": "BusinessApplication",
      "operatingSystem": "Windows 10, Windows 11, Linux",
-     "softwareVersion": "3.15.2",
+     "softwareVersion": "3.17.0",
      "description": "Hotel room-service ordering and billing software.",
      "downloadUrl": [
       "https://github.com/The-Binary-Brain-Network/folio-releases/releases/latest/download/Folio-Setup.exe",
       "https://github.com/The-Binary-Brain-Network/folio-releases/releases/latest/download/Folio-Linux.AppImage"
+     ],
+     "installUrl": [
+      "https://apps.microsoft.com/detail/9PKSZ0CXLFZG"
      ],
      "url": "https://tbn.tbbn.in/folio/",
      "offers": {
@@ -69,13 +72,17 @@
      "name": "Pass",
      "applicationCategory": "BusinessApplication",
      "operatingSystem": "Windows 10, Windows 11, Linux, Android",
-     "softwareVersion": "1.1.1",
+     "softwareVersion": "1.1.3",
      "description": "Restaurant POS and management software.",
      "downloadUrl": [
       "https://github.com/The-Binary-Brain-Network/pass-releases/releases/latest/download/Pass-Setup.exe",
       "https://github.com/The-Binary-Brain-Network/pass-releases/releases/latest/download/Pass-amd64.deb",
       "https://github.com/The-Binary-Brain-Network/pass-releases/releases/latest/download/Pass-x86_64.AppImage",
       "https://github.com/The-Binary-Brain-Network/pass-releases/releases/latest/download/Pass.apk"
+     ],
+     "installUrl": [
+      "https://apps.microsoft.com/detail/9PFW7Z1NQVXX",
+      "https://play.google.com/store/apps/details?id=in.tbbn.pass"
      ],
      "url": "https://tbn.tbbn.in/pass/",
      "offers": {
@@ -147,7 +154,15 @@
    "name": "Windows says \"Windows protected your PC\". Is it safe?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. Our Windows installers are not code-signed yet, so SmartScreen shows a warning for any publisher it has not seen before. Click More info, then Run anyway. The files come straight from our official GitHub release pages, and we are arranging a signing certificate."
+    "text": "Yes. Our Windows installers are not code-signed yet, so SmartScreen shows a warning for any publisher it has not seen before. Click More info, then Run anyway. The files come straight from our official GitHub release pages, and we are arranging a signing certificate. Folio and Pass are also on the Microsoft Store, where this warning does not appear."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Should I use the store version or the direct download?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Both are the same software with the same 15-day trial and the same price. Store versions are updated by the store; direct downloads update themselves. Linux is direct download only, and Slate is not on the stores yet. If you already use Folio from our website, message us before you switch to the Store version."
    }
   },
   {
@@ -294,8 +309,8 @@
 <section class="hero"><div class="container">
   <span class="hero__eyebrow">Free 15-day trial · No card</span>
   <h1 class="hero__title">Download TBN software, <em>free for 15 days.</em></h1>
-  <p class="hero__lede">The complete software, not a demo. Pick your product, pick your computer, and you can be billing within the hour. Every download below is the latest release, straight from our official GitHub release page.</p>
-  <p class="updated">Versions checked 19 October 2026 · download links verified weekly</p>
+  <p class="hero__lede">The complete software, not a demo. Pick your product, pick your computer, and you can be billing within the hour. Every download below is the latest release, straight from our official GitHub release page or the official app stores.</p>
+  <p class="updated">Versions checked 23 December 2026 · download links verified weekly</p>
   <p class="updated">Guides: <a href="/restaurant-billing-software-free-download/" style="color:var(--amber)">restaurant billing software free download</a> · <a href="/hotel-management-software-free-download/" style="color:var(--amber)">hotel management software free download</a> · <a href="/hotel-billing-software-free-download/" style="color:var(--amber)">hotel billing software free download</a></p>
 </div></section>
 <section class="section" id="downloads"><div class="container">
@@ -304,23 +319,26 @@
   <div class="dl" id="folio">
     <div class="dl__top"><span class="dl__name">Folio</span><span class="dl__status dl__status--live">Live</span></div>
     <p class="dl__for">Room-service ordering and billing for hotels that already run a hotel management system.</p>
-    <div class="dl__meta"><b>Version</b> 3.15.2 · <b>Runs on</b> Windows 10/11 · Linux<br><b>Price</b> ₹6,500 per property per year</div>
+    <div class="dl__meta"><b>Version</b> 3.17.0 · <b>Runs on</b> Windows 10/11 · Linux<br><b>Price</b> ₹6,500 per property per year</div>
     <div class="dl__btns">
       <a href="https://github.com/The-Binary-Brain-Network/folio-releases/releases/latest/download/Folio-Setup.exe" class="btn btn--primary"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5 10 4v7H3zM11 3.8 21 2.5V11H11zM3 12h7v7L3 17.5zM11 12h10v8.5L11 19z"/></svg>Windows installer</a>
       <a href="https://github.com/The-Binary-Brain-Network/folio-releases/releases/latest/download/Folio-Linux.AppImage" class="btn btn--ghost"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5c-2 0-3 1.7-3 3.6 0 1.5.2 2.3-.6 3.4C7.2 11.3 6 13.4 6 15.6c0 2.3 1.4 3.6 2.7 4.2.6.3 1 .9 1.1 1.4h4.4c.1-.5.5-1.1 1.1-1.4 1.3-.6 2.7-1.9 2.7-4.2 0-2.2-1.2-4.3-2.4-6.1-.8-1.1-.6-1.9-.6-3.4 0-1.9-1-3.6-3-3.6z"/></svg>Linux AppImage</a>
     </div>
+    <div class="store-badges"><a href="https://apps.microsoft.com/detail/9PKSZ0CXLFZG" target="_blank" rel="noopener"><img class="store-badges__ms" src="/assets/badges/microsoft-store.svg" width="161" height="44" alt="Download Folio from the Microsoft Store"></a></div>
+    <p class="store-note">New to Folio? Either version is fine. Already using Folio from our website? Keep that copy, and <a href="https://wa.me/918369446985?text=Hi%2C%20I%20use%20Folio%20and%20want%20to%20move%20to%20the%20Microsoft%20Store%20version.">message us</a> before you switch to the Store version, so your bills move across safely.</p>
     <p class="dl__trial"><strong>Trial starts in the app.</strong> On first launch choose <em>Try Folio free for 15 days</em> and enter your hotel's name and phone. Needs internet for that one step. <a href="/folio/">About Folio</a></p>
   </div>
   <div class="dl" id="pass">
-    <div class="dl__top"><span class="dl__name">Pass</span><span class="dl__status">In trials</span></div>
+    <div class="dl__top"><span class="dl__name">Pass</span><span class="dl__status dl__status--live">Available now</span></div>
     <p class="dl__for">Restaurant POS and management — billing, KOT and kitchen display, inventory, staff, multiple outlets.</p>
-    <div class="dl__meta"><b>Version</b> 1.1.1 · <b>Runs on</b> Windows 10/11 · Linux · Android<br><b>Price</b> ₹7,500 per billing computer per year</div>
+    <div class="dl__meta"><b>Version</b> 1.1.3 · <b>Runs on</b> Windows 10/11 · Linux · Android<br><b>Price</b> ₹7,500 per billing computer per year</div>
     <div class="dl__btns">
       <a href="https://github.com/The-Binary-Brain-Network/pass-releases/releases/latest/download/Pass-Setup.exe" class="btn btn--primary"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5 10 4v7H3zM11 3.8 21 2.5V11H11zM3 12h7v7L3 17.5zM11 12h10v8.5L11 19z"/></svg>Windows installer</a>
       <a href="https://github.com/The-Binary-Brain-Network/pass-releases/releases/latest/download/Pass-amd64.deb" class="btn btn--ghost"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5c-2 0-3 1.7-3 3.6 0 1.5.2 2.3-.6 3.4C7.2 11.3 6 13.4 6 15.6c0 2.3 1.4 3.6 2.7 4.2.6.3 1 .9 1.1 1.4h4.4c.1-.5.5-1.1 1.1-1.4 1.3-.6 2.7-1.9 2.7-4.2 0-2.2-1.2-4.3-2.4-6.1-.8-1.1-.6-1.9-.6-3.4 0-1.9-1-3.6-3-3.6z"/></svg>Linux .deb (Ubuntu, Debian, Mint)</a>
       <a href="https://github.com/The-Binary-Brain-Network/pass-releases/releases/latest/download/Pass-x86_64.AppImage" class="btn btn--ghost"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5c-2 0-3 1.7-3 3.6 0 1.5.2 2.3-.6 3.4C7.2 11.3 6 13.4 6 15.6c0 2.3 1.4 3.6 2.7 4.2.6.3 1 .9 1.1 1.4h4.4c.1-.5.5-1.1 1.1-1.4 1.3-.6 2.7-1.9 2.7-4.2 0-2.2-1.2-4.3-2.4-6.1-.8-1.1-.6-1.9-.6-3.4 0-1.9-1-3.6-3-3.6z"/></svg>Linux AppImage</a>
       <a href="https://github.com/The-Binary-Brain-Network/pass-releases/releases/latest/download/Pass.apk" class="btn btn--ghost"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><rect x="5" y="9" width="14" height="10" rx="2"/><path d="M8 9a4 4 0 0 1 8 0M8 5l1.2 1.8M16 5l-1.2 1.8"/></svg>Android app (APK)</a>
     </div>
+    <div class="store-badges"><a href="https://apps.microsoft.com/detail/9PFW7Z1NQVXX" target="_blank" rel="noopener"><img class="store-badges__ms" src="/assets/badges/microsoft-store.svg" width="161" height="44" alt="Download Pass from the Microsoft Store"></a><a href="https://play.google.com/store/apps/details?id=in.tbbn.pass" target="_blank" rel="noopener"><img class="store-badges__gp" src="/assets/badges/google-play.png" width="170" height="66" alt="Get Pass on Google Play"></a></div>
     <p class="dl__trial"><strong>Trial starts in the app.</strong> On first launch choose <em>Try Pass free for 15 days</em> and enter your restaurant's name and phone. Needs internet for that one step. No computer? The Android app runs the whole restaurant on one phone or tablet, with a Bluetooth printer. <a href="/pass/">About Pass</a></p>
   </div>
   <div class="dl" id="slate">
@@ -336,6 +354,7 @@
     <p class="dl__trial"><strong>Trial key on WhatsApp.</strong> Install on the front-desk PC, then <a href="https://wa.me/918369446985?text=Hi%2C%20I%27ve%20downloaded%20Slate.%20Please%20send%20my%2015-day%20trial%20key." target="_blank" rel="noopener">message us</a> for your 15-day key. The Android app pairs with that PC over your Wi-Fi. <a href="/slate/">About Slate</a></p>
   </div>
 </div>
+<p class="store-legal">Google Play and the Google Play logo are trademarks of Google LLC. Microsoft and Microsoft Store are trademarks of the Microsoft group of companies.</p>
 </div></section>
 <section class="section"><div class="container">
   <div class="section-head"><div class="section-tag">Windows</div><h2 class="section-title">Installing on Windows.</h2></div>
@@ -358,7 +377,8 @@
   <div class="faq-list">
 <details class="faq-item"><summary>Is the trial really free?</summary><div class="faq-item__body">Yes. Every TBN product runs as the complete software for 15 days with no card taken and no feature switched off. If you do nothing at the end of the trial, nothing is charged — the software simply asks for a licence key.</div></details>
 <details class="faq-item"><summary>What happens when the 15 days end?</summary><div class="faq-item__body">The app stops at its licence screen until a paid key is entered. Your data stays on your computer; nothing is deleted. Enter the paid key and you carry on exactly where you left off.</div></details>
-<details class="faq-item"><summary>Windows says "Windows protected your PC". Is it safe?</summary><div class="faq-item__body">Yes. Our Windows installers are not code-signed yet, so SmartScreen shows a warning for any publisher it has not seen before. Click <strong>More info</strong>, then <strong>Run anyway</strong>. The files come straight from our official GitHub release pages, and we are arranging a signing certificate.</div></details>
+<details class="faq-item"><summary>Windows says "Windows protected your PC". Is it safe?</summary><div class="faq-item__body">Yes. Our Windows installers are not code-signed yet, so SmartScreen shows a warning for any publisher it has not seen before. Click <strong>More info</strong>, then <strong>Run anyway</strong>. The files come straight from our official GitHub release pages, and we are arranging a signing certificate. Folio and Pass are also on the Microsoft Store, where this warning does not appear.</div></details>
+<details class="faq-item"><summary>Should I use the store version or the direct download?</summary><div class="faq-item__body">Both are the same software with the same 15-day trial and the same price. Store versions are updated by the store; direct downloads update themselves. Linux is direct download only, and Slate is not on the stores yet. If you already use Folio from our website, message us before you switch to the Store version.</div></details>
 <details class="faq-item"><summary>Which Windows versions are supported?</summary><div class="faq-item__body">Windows 10 and Windows 11, 64-bit. Windows 7 and 8 are not supported.</div></details>
 <details class="faq-item"><summary>Which Linux file should I take?</summary><div class="faq-item__body">On Ubuntu, Debian, Linux Mint, Pop!_OS or elementary, take the <strong>.deb</strong> where one is offered. Anything else, take the <strong>AppImage</strong>. If an AppImage complains about <code>libfuse.so.2</code>, run <code>sudo apt install libfuse2</code> once. Full commands are on each product page.</div></details>
 <details class="faq-item"><summary>Can I trial on more than one computer?</summary><div class="faq-item__body">Each computer gets one trial per product, and trying Folio does not use up a Pass or Slate trial. If you need a second machine for testing, message us.</div></details>

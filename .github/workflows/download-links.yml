@@ -60,6 +60,7 @@ jobs:
             "Pass|pass-releases|Pass-Setup.exe|4d5a|20000000"
             "Pass|pass-releases|Pass-x86_64.AppImage|7f454c46|20000000"
             "Pass|pass-releases|Pass-amd64.deb|213c6172|20000000"
+            "Pass|pass-releases|Pass.apk|504b|1000000"
             "Pass|pass-releases|latest.yml|-|50"
             "Pass|pass-releases|latest-linux.yml|-|50"
 
