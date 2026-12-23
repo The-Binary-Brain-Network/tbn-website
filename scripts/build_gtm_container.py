@@ -20,9 +20,9 @@ def nid(kind):
     _ids[kind] += 1
     return str(_ids[kind])
 
-def t(key, value):  return {'type': 'template', 'key': key, 'value': value}
-def b(key, value):  return {'type': 'boolean', 'key': key, 'value': 'true' if value else 'false'}
-def i(key, value):  return {'type': 'integer', 'key': key, 'value': str(value)}
+def t(key, value):  return {'type': 'TEMPLATE', 'key': key, 'value': value}
+def b(key, value):  return {'type': 'BOOLEAN', 'key': key, 'value': 'true' if value else 'false'}
+def i(key, value):  return {'type': 'INTEGER', 'key': key, 'value': str(value)}
 
 ACC = {'accountId': '0', 'containerId': '0'}
 
@@ -35,7 +35,7 @@ def dlv(name, key):
     variables.append(dict(ACC, variableId=nid('variable'), name=name, type='v',
                           parameter=[i('dataLayerVersion', 2), b('setDefaultValue', False), t('name', key)]))
 
-constant('ID - GA4 Measurement ID', 'G-XXXXXXXXXX')
+constant('ID - GA4 Measurement ID', 'G-2DBWZVSQ5P')
 constant('ID - Google Ads Conversion ID', 'AW-XXXXXXXXXX')
 constant('ID - Google Ads Label Trial Download', 'XXXXXXXXXXXXXXXXXXX')
 constant('ID - Google Ads Label WhatsApp Lead', 'XXXXXXXXXXXXXXXXXXX')
@@ -68,7 +68,7 @@ TR = {e: custom_event(e) for e in EVENTS}
 tags = []
 def consent(*types):
     return {'consentStatus': 'NEEDED',
-            'consentType': {'type': 'list', 'list': [{'type': 'template', 'value': c} for c in types]}}
+            'consentType': {'type': 'LIST', 'list': [{'type': 'TEMPLATE', 'value': c} for c in types]}}
 
 def tag(name, ttype, params, firing, paused=False, consent_types=None):
     d = dict(ACC, tagId=nid('tag'), name=name, type=ttype, parameter=params,
@@ -78,14 +78,14 @@ def tag(name, ttype, params, firing, paused=False, consent_types=None):
     tags.append(d)
 
 # Google tag (GA4). Consent Mode handles cookieless pings before consent.
-tag('GA4 - Google tag', 'googtag', [t('tagId', '{{ID - GA4 Measurement ID}}')], [INIT], paused=True)
+tag('GA4 - Google tag', 'googtag', [t('tagId', '{{ID - GA4 Measurement ID}}')], [INIT])
 
 def ga4_event(evt, params):
-    rows = [{'type': 'map', 'map': [t('parameter', p), t('parameterValue', '{{DLV - %s}}' % p)]} for p in params]
+    rows = [{'type': 'MAP', 'map': [t('parameter', p), t('parameterValue', '{{DLV - %s}}' % p)]} for p in params]
     tag('GA4 - event - ' + evt, 'gaawe',
         [t('eventName', evt), t('measurementIdOverride', '{{ID - GA4 Measurement ID}}'),
-         {'type': 'list', 'key': 'eventSettingsTable', 'list': rows}],
-        [TR[evt]], paused=True)
+         {'type': 'LIST', 'key': 'eventSettingsTable', 'list': rows}],
+        [TR[evt]])
 
 ga4_event('trial_download', ['product', 'os', 'file', 'cta_location', 'lead_source'])
 ga4_event('whatsapp_click', ['product', 'cta_location', 'lead_source'])

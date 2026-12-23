@@ -26,6 +26,13 @@ require `ad_storage` consent and do not fire until Accept.
 
 ---
 
+**Status, 24 December 2026:** the container is live in GTM-TFBHC2VR (version 2)
+with the ten GA4 tags on, sending to `G-2DBWZVSQ5P`. The Google Ads, Meta,
+Clarity, Microsoft Ads and LinkedIn tags are in place but paused until each
+has its own account ID.
+
+---
+
 ## 1. Create the accounts (under The Binary Brain Network, not TBBN)
 
 Use **tech@tbbn.in** (or a dedicated Google account for TBN) as the owner of
@@ -55,8 +62,8 @@ snippet on every page will be swapped for it.
 1. GTM → Admin → **Import Container** → choose `ops/gtm-container.json`.
 2. Workspace: existing (or new) → **Merge** → "Rename conflicting tags".
 3. Variables → User-Defined → replace each `ID - …` constant with the real IDs.
-4. Tags → un-pause the tags for the accounts you created (all are paused on
-   import so nothing fires with a placeholder ID).
+4. Tags → un-pause the tags for the accounts you created (all except GA4 are
+   paused on import so nothing fires with a placeholder ID).
 5. Preview with Tag Assistant on tbn.tbbn.in: accept the cookie bar, click a
    download link and a WhatsApp button, and check the tags fire.
 6. Submit and publish.
