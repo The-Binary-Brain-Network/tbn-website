@@ -18,7 +18,7 @@
   </g>
 
   <g transform="translate(80,200)">
-    <rect x="0" y="0" width="330" height="34" fill="rgba(61,122,92,0.18)"/>
+    <rect x="0" y="0" width="364" height="34" fill="rgba(61,122,92,0.18)"/>
     <circle cx="20" cy="17" r="5" fill="#3D7A5C"/>
     <circle cx="20" cy="17" r="10" fill="none" stroke="rgba(61,122,92,0.35)" stroke-width="4"/>
     <text x="40" y="22" font-family="'Space Mono', monospace" font-size="12" font-weight="700" fill="#6FCB9A" letter-spacing="2">AVAILABLE NOW · RESTAURANTS INDIA</text>

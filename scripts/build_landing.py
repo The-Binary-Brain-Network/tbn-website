@@ -68,7 +68,7 @@ def landing(*, path, title, description, eyebrow, h1, lede, answer, product, but
     write(path, page(path=path, title=title, description=description, body=body,
                      crumbs=[('The Binary Brain Network', '/'), ('Download', '/download/'), (crumb, path)],
                      schema=[app, faq_ld(faqs + common)], section_label='Free Download',
-                     wa_text=wa_text, og_image='/og-%s.svg' % product))
+                     wa_text=wa_text, og_image='/og-pass.png' if product == 'pass' else '/og-%s.svg' % product))
 
 def main():
     landing(

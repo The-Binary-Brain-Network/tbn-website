@@ -96,6 +96,14 @@ def faq_html(faqs):
         '<details class="faq-item"><summary>%s</summary><div class="faq-item__body">%s</div></details>' % (q, a)
         for q, a in faqs) + '\n</div>'
 
+# WhatsApp and Facebook only show PNG or JPG share pictures, and want the size stated.
+OG_EXTRA = {'/og-pass.png': ''.join('\n<meta property="og:image:%s" content="%s">' % kv for kv in (
+    ('type', 'image/png'),
+    ('width', '1200'),
+    ('height', '630'),
+    ('alt', 'Pass, restaurant billing and management software for Windows, Linux and Android'),
+))}
+
 # Pages about one product carry that product's icon in the browser tab.
 PAGE_ICONS = {'/pass/terms/': '/pass-icon.svg', '/restaurant-billing-software-free-download/': '/pass-icon.svg'}
 
@@ -141,7 +149,7 @@ def page(*, path, title, description, body, crumbs, schema=(), section_label='',
 <meta property="og:type" content="{og_type}">
 <meta property="og:locale" content="en_IN">
 <meta property="og:site_name" content="The Binary Brain Network">
-<meta property="og:image" content="{site}{og_image}">
+<meta property="og:image" content="{site}{og_image}">{og_extra}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0E1015">
 <link rel="icon" type="image/svg+xml" href="{icon}">
@@ -177,7 +185,7 @@ def page(*, path, title, description, body, crumbs, schema=(), section_label='',
 </body>
 </html>
 '''.format(consent=CONSENT, gtm=GTM_HEAD, title=esc(title), desc=esc(description), robots=robots, icon=PAGE_ICONS.get(path, '/favicon.svg'),
-           url=url, og_type=og_type, site=SITE, og_image=og_image, schema=schema_html, css=css,
+           url=url, og_type=og_type, site=SITE, og_image=og_image, og_extra=OG_EXTRA.get(og_image, ''), schema=schema_html, css=css,
            gtm_id=GTM, label=esc(section_label), nav=nav_html, tel=PHONE_TEL, phone=PHONE_DISPLAY,
            wa=wa, wa_icon=WA_ICON, cta_label=esc(cta_label), crumb=crumb_html, body=body, cta=cta,
            footer=footer, email=EMAIL, email_up=EMAIL.upper())
