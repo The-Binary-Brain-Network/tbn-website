@@ -39,13 +39,13 @@ PRODUCT_CTA = {
               'Billing, KOT and kitchen display, inventory with recipes, staff and payroll, multiple outlets — offline. ₹7,500 per billing computer a year.',
               '/download/#pass', '/pass/', 'See Pass'),
     'slate': ('Slate · Hotel management system',
-              'Bookings, room board, folios, GST invoicing, housekeeping, C-Form and 16 reports. ₹12,000 per property a year — not per room.',
+              'Bookings, room board, folios, GST invoicing, housekeeping, C-Form and 16 reports. ₹1,800 per property a month, plus GST — not per room.',
               '/download/#slate', '/slate/', 'See Slate'),
     'custom': ('Custom software from The Binary Brain Network',
                'When no product fits: a written specification you own, a fixed price against fixed scope, and the source code handed over.',
                None, '/custom-software/', 'How we work'),
     'all':   ('Folio, Pass and Slate',
-              'Offline-first software for Indian hotels and restaurants, on flat annual licences with installation and training included.',
+              'Offline-first software for Indian hotels and restaurants, at flat prices with installation and training included.',
               '/download/', '/pricing/', 'See pricing'),
 }
 

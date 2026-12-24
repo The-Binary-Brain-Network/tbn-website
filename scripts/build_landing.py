@@ -52,9 +52,9 @@ def landing(*, path, title, description, eyebrow, h1, lede, answer, product, but
   <div class="section-head"><div class="section-tag">Questions</div><h2 class="section-title">Before you download.</h2></div>
   {faq}
   {legal}
-</div></section>'''.format(badges=store_badges(product), legal=STORE_LEGAL if product + '_ms' in STORE else '', fnote=FOLIO_NOTE if product == 'folio' else '', eyebrow=eyebrow, h1=h1, lede=lede, buttons=buttons, wa=wa_link(wa_text), wa_icon=WA_ICON,
+</div></section>'''.format(badges=store_badges(product), legal=STORE_LEGAL if product + '_ms' in STORE or product + '_gp' in STORE else '', fnote=FOLIO_NOTE if product == 'folio' else '', eyebrow=eyebrow, h1=h1, lede=lede, buttons=buttons, wa=wa_link(wa_text), wa_icon=WA_ICON,
         name=f['name'], ver=f['version'], os=f['os'], price=f['price'], unit=f['unit'], answer=answer,
-        trial_note=trial_note, li=li, trial_short=('choose "Try free for 15 days" on the first screen' if product in ('folio', 'pass') else 'message us on WhatsApp and we send your 15-day key within minutes in working hours'),
+        trial_note=trial_note, li=li, trial_short=('choose "Try free for 15 days" on the first screen' if product in ('folio', 'pass', 'slate') else 'message us on WhatsApp and we send your 15-day key within minutes in working hours'),
         who=who, product=product, faq=faq_html(faqs + common))
     app = {'@context': 'https://schema.org', '@type': 'SoftwareApplication', 'name': f['name'],
            'applicationCategory': 'BusinessApplication', 'operatingSystem': f['os'].replace(' · ', ', ').replace('/11', ', Windows 11'),
@@ -101,14 +101,14 @@ def main():
     landing(
         path='/hotel-management-software-free-download/',
         title='Hotel Management Software Free Download (Windows, Linux, Android) | Slate',
-        description='Download Slate hotel management software free — complete PMS for 15 days, no card. Bookings, room board, GST invoices, C-Form, housekeeping, night audit. Not per room: ₹12,000/year after.',
+        description='Download Slate hotel management software free — complete PMS for 15 days, no card. Bookings, room board, GST invoices, C-Form, housekeeping, night audit. Then ₹1,800/month, not per room.',
         eyebrow='Free download · 15-day full trial · No card',
         h1='Hotel management software, <em>free download.</em>',
         lede='Slate runs your front desk from one PC — bookings, room board, folios, GST invoices, Form-III (C-Form) for foreign guests, housekeeping on phones, night audit and 16 reports. Works offline.',
-        answer='You can download Slate, a hotel management system (PMS) for Windows 10/11, Linux and Android, free from this page. The complete product runs for 15 days with no card. After that it costs ₹12,000 per property per year — not per room, not per device.',
+        answer='You can download Slate, a hotel management system (PMS) for Windows 10/11, Linux and Android, free from this page. The complete product runs for 15 days with no card. After that it costs ₹1,800 per property per month, plus GST — not per room, not per device. If you only need the guest ID register and C-Form, Slate Guest ID is ₹500 per property per month, plus GST.',
         product='slate',
         buttons=btn(DL['slate_win'], 'Download for Windows', 'btn--primary', WIN_ICON) + btn('/slate/#linux', 'Linux', 'btn--ghost', LINUX_ICON) + btn(DL['slate_apk'], 'Android app', 'btn--ghost', ANDROID_ICON),
-        trial_note='Install Slate on the front-desk PC, then message us on WhatsApp for your 15-day trial key. Phones and tablets connect over your hotel Wi-Fi at no extra charge.',
+        trial_note='Install Slate on the front-desk PC, then start the 15-day free trial from its first screen. Phones and tablets connect over your hotel Wi-Fi at no extra charge.',
         bullets=['Walk-in and advance bookings, booking calendar, room moves',
                  'Live room board: occupied, dirty, clean, out of order, arrivals and departures',
                  'Rate plans and seasons, hourly stays, group bookings with master folio',
@@ -119,9 +119,9 @@ def main():
                  'Night audit, staff attendance and payroll, GSTR-1 and Tally export',
                  '16 reports, 6 staff roles, daily automatic backups'],
         who='hotels, resorts, guest houses and lodges of roughly 5 to 100 rooms. Not yet a fit if you need a live OTA channel manager today (Slate\'s is in testing and partnership approval) or manage several properties from one system.',
-        faqs=[('Is there free hotel management software in India?', 'Fully free hotel software rarely includes GST invoicing, Form-III or support. Slate is free for 15 days as the complete product, then ₹12,000 a year flat — a 20-room hotel paying ₹100 per room per month for a cloud PMS spends ₹24,000 a year.'),
+        faqs=[('Is there free hotel management software in India?', 'Fully free hotel software rarely includes GST invoicing, Form-III or support. Slate is free for 15 days as the complete product, then ₹1,800 a month flat, plus GST (₹21,600 a year) — a 20-room hotel paying ₹100 per room per month for a cloud PMS spends ₹24,000 a year, and a 40-room hotel ₹48,000.'),
               ('Does it work on mobile?', 'Yes. The front-desk PC runs Slate, and staff use the Android app or the installable web app (including on iPhone) over the hotel Wi-Fi.')],
-        wa_text="Hi, I'd like to download Slate hotel management software. Please send my 15-day trial key.",
+        wa_text="Hi, I'd like to download Slate hotel management software. Can you help me set it up?",
         crumb='Hotel management software free download')
 
     landing(
