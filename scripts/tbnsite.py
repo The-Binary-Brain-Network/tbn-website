@@ -96,6 +96,9 @@ def faq_html(faqs):
         '<details class="faq-item"><summary>%s</summary><div class="faq-item__body">%s</div></details>' % (q, a)
         for q, a in faqs) + '\n</div>'
 
+# Pages about one product carry that product's icon in the browser tab.
+PAGE_ICONS = {'/pass/terms/': '/pass-icon.svg', '/restaurant-billing-software-free-download/': '/pass-icon.svg'}
+
 def page(*, path, title, description, body, crumbs, schema=(), section_label='',
          og_image='/og-tbn.svg', og_type='website', wa_text=None, cta_label='WhatsApp',
          extra_css=(), robots='index, follow, max-snippet:-1, max-image-preview:large',
@@ -141,7 +144,7 @@ def page(*, path, title, description, body, crumbs, schema=(), section_label='',
 <meta property="og:image" content="{site}{og_image}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0E1015">
-<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/svg+xml" href="{icon}">
 <link rel="alternate" type="application/rss+xml" title="TBN Blog" href="/blog/feed.xml">
 {schema}
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -173,7 +176,7 @@ def page(*, path, title, description, body, crumbs, schema=(), section_label='',
 <script src="/assets/tbn.js" defer></script>
 </body>
 </html>
-'''.format(consent=CONSENT, gtm=GTM_HEAD, title=esc(title), desc=esc(description), robots=robots,
+'''.format(consent=CONSENT, gtm=GTM_HEAD, title=esc(title), desc=esc(description), robots=robots, icon=PAGE_ICONS.get(path, '/favicon.svg'),
            url=url, og_type=og_type, site=SITE, og_image=og_image, schema=schema_html, css=css,
            gtm_id=GTM, label=esc(section_label), nav=nav_html, tel=PHONE_TEL, phone=PHONE_DISPLAY,
            wa=wa, wa_icon=WA_ICON, cta_label=esc(cta_label), crumb=crumb_html, body=body, cta=cta,
