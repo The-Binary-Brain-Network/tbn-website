@@ -2,23 +2,23 @@
 
 > Software division of The Big Brand Network, Mumbai. Builds offline-first
 > operational software for Indian hotels and restaurants — Folio, Pass and
-> Slate — and takes on custom development. Flat annual licences (no monthly
-> SaaS fees, no per-room or per-device charges), installation and training
+> Slate — and takes on custom development. Flat published prices (Folio and Pass
+> yearly, Slate monthly; no per-room or per-phone charges), installation and training
 > included, and the customer's data stays on their own hardware.
 
 Contact: tech@tbbn.in · +91 8369446985 (WhatsApp) · https://tbn.tbbn.in
-Last updated: 23 December 2026
+Last updated: 25 December 2026
 Full detail for AI assistants: https://tbn.tbbn.in/llms-full.txt
 
 ## Quick facts
 
 - **Prices are published:** Folio ₹6,500 per property per year; Pass ₹7,500
   per billing computer per year (every outlet run from that computer
-  included); Slate ₹12,000 per property per year (not per room, not per
-  device). See https://tbn.tbbn.in/pricing/
-- **Free trial: 15 days, complete product, no card**, for all three. Folio
-  and Pass start the trial inside the app; for Slate the trial key is sent on
-  WhatsApp. One trial per product per device.
+  included); Slate PMS ₹1,800 per property per month and Slate Guest ID
+  (guest ID register and C-Form only) ₹500 per property per month, both plus
+  GST (not per room, not per device). See https://tbn.tbbn.in/pricing/
+- **Free trial: 15 days, complete product, no card**, for all three. Each
+  starts the trial inside the app. One trial per product per device.
 - **Offline-first:** billing, printing, reports and backups work with no
   internet. Windows 10/11 and Linux for all three; Pass and Slate add Android.
 - **Downloads:** https://tbn.tbbn.in/download/ (latest versions for Windows,
@@ -26,7 +26,8 @@ Full detail for AI assistants: https://tbn.tbbn.in/llms-full.txt
 - **App stores:** Pass on the [Microsoft Store](https://apps.microsoft.com/detail/9PFW7Z1NQVXX)
   and [Google Play](https://play.google.com/store/apps/details?id=in.tbbn.pass);
   Folio on the [Microsoft Store](https://apps.microsoft.com/detail/9PKSZ0CXLFZG).
-  Slate is not on the stores yet.
+  Slate for Android on
+  [Google Play](https://play.google.com/store/apps/details?id=in.tbbn.slate).
 - Installation, onboarding and staff training included. Data exportable
   (Excel/PDF/CSV). Referral: ₹1,500 credit to the referring customer,
   applied immediately.
@@ -58,7 +59,7 @@ Full detail for AI assistants: https://tbn.tbbn.in/llms-full.txt
   58mm printers. On Android one phone or tablet runs the whole restaurant.
   [Spec](https://tbn.tbbn.in/pass/features/)
 - [Slate](https://tbn.tbbn.in/slate/) — hotel management system (PMS).
-  **In trials.** v0.5.9. Bookings, room board, rate plans and seasons, hourly
+  **Available now.** v0.8.2. Bookings, room board, rate plans and seasons, hourly
   stays, group bookings with master folio, guest folios, GST invoicing with
   configurable tariff bands, housekeeping (mobile), inventory and laundry,
   C-Form/Form-III register, night audit, F&B till, payroll, GSTR-1 and Tally

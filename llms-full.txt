@@ -13,11 +13,11 @@ Published prices · No demo call needed
 
 ## Pricing that fits on one line.
  
-Flat annual licences. No per-room, per-seat or per-device charges, no add-on tiers, no monthly bill. Installation and training included. Every product free for 15 days first.
+Folio and Pass are flat yearly licences; Slate is a flat monthly price. No per-room, per-seat or per-phone charges. Installation and training included. Every product free for 15 days first.
 
 The short answer
  
-Folio ₹6,500 per property per year. Pass ₹7,500 per billing computer per year. Slate ₹12,000 per property per year. All three include installation, training and a year of updates, and each runs free for 15 days with no card.
+Folio ₹6,500 per property per year. Pass ₹7,500 per billing computer per year. Slate ₹1,800 per property per month, or ₹500 for guest IDs only, plus GST. All three include installation, training and updates, and each runs free for 15 days with no card.
 
 Folio · Live
  
@@ -48,18 +48,19 @@ per billing computer per year · flat
 - Windows, Linux and Android
  Start 15-day trial
 
-Slate · In trials
+Slate PMS · Available now
  
 Full hotel management system for 5 to 100 rooms.
  
-₹12,000
-per property per year · flat
+₹1,800
+per property per month, plus GST
  
 - Not per room and not per device — unlimited phones and tablets on your network
 - Bookings, room board, rates, hourly stays, groups, folios
 - GST invoicing, C-Form, GSTR-1 and Tally export, 16 reports
 - Housekeeping, F&B till, inventory, laundry, payroll
 - Windows, Linux and Android
+- Only need guest IDs? Slate Guest ID is ₹500 per property per month, plus GST: ID register and C-Form
  Start 15-day trial
 
 Five-year view
@@ -70,15 +71,15 @@ Software is a five-year decision, so compare five-year totals rather than the fi
 
 - Scenario: Typical cloud subscription: TBN: 5-year difference
 
-- 20-room hotel, full PMS: ₹100 per room per month = ₹24,000 a year → ₹1,20,000 over 5 years: Slate ₹12,000 a year → ₹60,000: ₹60,000 less
+- 20-room hotel, full PMS: ₹100 per room per month = ₹24,000 a year → ₹1,20,000 over 5 years: Slate ₹1,800 a month = ₹21,600 a year → ₹1,08,000: ₹12,000 less
 
-- 40-room hotel, full PMS: ₹100 per room per month = ₹48,000 a year → ₹2,40,000: Slate → ₹60,000 (same price at any size): ₹1,80,000 less
+- 40-room hotel, full PMS: ₹100 per room per month = ₹48,000 a year → ₹2,40,000: Slate → ₹1,08,000 (same price at any size): ₹1,32,000 less
 
 - Single restaurant, one billing PC: ₹1,500 a month = ₹18,000 a year → ₹90,000: Pass ₹7,500 a year → ₹37,500: ₹52,500 less
 
 - Hotel with a PMS but no room-service module: Separate restaurant POS at ₹1,000 a month → ₹60,000: Folio ₹6,500 a year → ₹32,500: ₹27,500 less
 
-Subscription figures are illustrative, taken from the middle of the ranges commonly quoted in India (₹50–₹200 per room per month for hotel PMS; ₹800–₹2,500 a month for cloud restaurant POS). Your own quote may be higher or lower — run your real numbers in the cost calculator.
+All figures are before GST. Subscription figures are illustrative, taken from the middle of the ranges commonly quoted in India (₹50–₹200 per room per month for hotel PMS; ₹800–₹2,500 a month for cloud restaurant POS). Your own quote may be higher or lower — run your real numbers in the cost calculator.
 
 Every licence
 
@@ -96,7 +97,7 @@ Billing, printing, reports and backups run with the internet unplugged. Your dat
 
 03
 
-### Updates for the year
+### Updates included
 New releases download in the background and install on restart — never mid-shift.
 
 04
@@ -120,15 +121,15 @@ Questions
 
 Q: How much does TBN software cost?
 A: 
-Folio costs ₹6,500 per property per year. Pass costs ₹7,500 per billing computer per year, with every outlet run from that computer included. Slate costs ₹12,000 per property per year, not per room and not per device. Each has a 15-day free trial of the complete software.
+Folio costs ₹6,500 per property per year. Pass costs ₹7,500 per billing computer per year, with every outlet run from that computer included. Slate is paid monthly, not per room and not per device: ₹1,800 per property for the full hotel system, or ₹500 per property for Slate Guest ID, plus GST. Each has a 15-day free trial of the complete software.
 
 Q: Is it a subscription?
 A: 
-It is an annual licence, not a monthly SaaS plan. You pay once a year; there are no per-seat, per-room or per-device charges and no paid add-on tiers. Renewal is never automatic — we contact you before it is due and you confirm.
+Folio and Pass are annual licences: you pay once a year. Slate is priced by the month. None of them charges per seat, per room or per phone, and renewal is never automatic — we contact you before it is due and you confirm.
 
 Q: What is included in the price?
 A: 
-The complete product, installation, onboarding, staff training, updates for the year and a direct WhatsApp support line. Nothing is held back for a higher tier.
+The complete product, installation, onboarding, staff training, updates for as long as the licence runs and a direct WhatsApp support line. Slate Guest ID covers the guest ID register and C-Form only; the rest of Slate comes with Slate PMS. The Slate channel manager is not live yet and will be a separate add-on.
 
 Q: Why does Pass charge per computer?
 A: 
@@ -146,7 +147,7 @@ Q: What happens to my data if I stop paying?
 A: 
 It stays on your computer. Every product exports your data — Folio as 16 CSV files, Pass and Slate to Excel and PDF — so leaving never means losing your records.
 
-Prices current as of 23 December 2026. Terms: licence, trial and referral terms.
+Prices current as of 25 December 2026. Terms: licence, trial and referral terms.
 
 
 =====================================================
@@ -159,7 +160,7 @@ Free 15-day trial · No card
  
 The complete software, not a demo. Pick your product, pick your computer, and you can be billing within the hour. Every download below is the latest release, straight from our official GitHub release page or the official app stores.
  
-Versions checked 23 December 2026 · download links verified weekly
+Versions checked 25 December 2026 · download links verified weekly
  
 Guides: restaurant billing software free download · hotel management software free download · hotel billing software free download
 
@@ -191,19 +192,19 @@ Price ₹7,500 per billing computer per year
 
 Trial starts in the app. On first launch choose Try Pass free for 15 days and enter your restaurant's name and phone. Needs internet for that one step. No computer? The Android app runs the whole restaurant on one phone or tablet, with a Bluetooth printer. About Pass
 
-SlateIn trials
+SlateAvailable now
  
 Hotel management system — bookings, room board, folios, GST invoicing, housekeeping, C-Form, night audit.
  
-Version 0.5.9 · Runs on Windows 10/11 · Linux · Android
-Price ₹12,000 per property per year
+Version 0.8.2 · Runs on Windows 10/11 · Linux · Android
+Price ₹1,800 per property per month, plus GST
 
  Windows installer
  Linux .deb (Ubuntu, Debian, Mint)
  Linux AppImage
  Android app (APK)
 
-Trial key on WhatsApp. Install on the front-desk PC, then message us for your 15-day key. The Android app pairs with that PC over your Wi-Fi. About Slate
+Trial starts in the app. Install on the front-desk PC, choose the free trial on the first screen and enter your hotel's name and phone. Needs internet for that one step. Want only guest IDs? Ask for Slate Guest ID. The Android app pairs with that PC over your Wi-Fi. About Slate
 
 Google Play and the Google Play logo are trademarks of Google LLC. Microsoft and Microsoft Store are trademarks of the Microsoft group of companies.
 
@@ -215,7 +216,7 @@ Windows
  
 - Open it. If Windows shows "Windows protected your PC", click More info and then Run anyway — this appears because the installer is not code-signed yet.
  
-- Start the trial. Folio and Pass offer the 15-day trial on their first screen. For Slate, message us on WhatsApp and we send a 15-day key.
+- Start the trial. Each product offers the 15-day trial on its first screen.
  
 - Run the setup wizard — business details, GSTIN, rooms or tables, and printer. Most properties are done in a few minutes.
 
@@ -249,7 +250,7 @@ Yes. Our Windows installers are not code-signed yet, so SmartScreen shows a warn
 
 Q: Should I use the store version or the direct download?
 A: 
-Both are the same software with the same 15-day trial and the same price. Store versions are updated by the store; direct downloads update themselves. Linux is direct download only, and Slate is not on the stores yet. If you already use Folio from our website, message us before you switch to the Store version.
+Both are the same software with the same 15-day trial and the same price. Store versions are updated by the store; direct downloads update themselves. Linux is direct download only. Slate for Android is on Google Play; Slate for Windows is direct download for now. If you already use Folio from our website, message us before you switch to the Store version.
 
 Q: Which Windows versions are supported?
 A: 
@@ -812,11 +813,11 @@ Google Play and the Google Play logo are trademarks of Google LLC. Microsoft and
 PAGE: https://tbn.tbbn.in/slate/features/
 =====================================================
 
-In Hotel Trials · India · v0.5.9
+Available Now · India · v0.8.2
 
 ## Slate — the complete feature list.
  
-Everything Slate does, grouped by where you'd use it, plus the full technical specification. Nothing below is a paid module or an upgrade tier — C-Form, payroll, GSTR-1 export, the F&B module and the Android app are all in the flat ₹12,000 annual licence.
+Everything Slate does, grouped by where you'd use it, plus the full technical specification. Everything below except the channel manager comes with Slate PMS at ₹1,800 per property per month, plus GST. Slate Guest ID, at ₹500 per property per month plus GST, has the guest ID register and C-Form only.
 
  Download for Windows
  Download for Linux
@@ -910,6 +911,8 @@ Feature List
 - Internal notes: Per guest, staff-only.
  
 - ID & photo capture: Camera, file upload, or a Windows flatbed scanner driven directly from the app.
+ 
+- Guest ID register: IDs kept by room and by group, found by name, phone, room, date or address, and saved as a PDF. Staff ask and the owner approves before a download. Also sold on its own as Slate Guest ID.
  
 - Guest segments: Grouped for reporting and follow-up.
  
@@ -1053,7 +1056,7 @@ Feature List
 
 - Runs on the front desk: The desk PC holds the data and serves every other device on your network.
  
-- Android app: Scan a QR at reception and the phone pairs itself. Holds no data of its own — it talks to the desk.
+- Android app: Scan a QR at reception and the phone pairs itself. Your data lives on the desk; if the owner allows it, a phone also keeps an encrypted copy of guest IDs.
  
 - Installable web app: Any phone, tablet or PC on the network can install Slate to its home screen.
  
@@ -1069,7 +1072,9 @@ Feature List
  
 - Download backups: Keep your own copy off the machine.
  
-- Guest data stays local: Guest ID numbers, ID photos and C-Form entries are never sent to the cloud, by design.
+- Guest IDs encrypted: ID photos and the register's ID numbers are encrypted on the desk PC, and are never part of cloud sync.
+ 
+- Cloud backup: Your choice: an encrypted copy, guest IDs included, in your hotel's own Google Drive, OneDrive or Dropbox.
  
 - Optional cloud sync: Bookings, bills and expenses only, and only if you switch it on.
  
@@ -1089,7 +1094,7 @@ Coming Soon
 
 ### Channel manager
  
-Built for major OTAs like Booking.com, MakeMyTrip, Goibibo, Agoda and Expedia. Currently in testing and partnership approval; it will switch on in a future update once those integrations are certified and the commercial agreements are in place.
+Built for major OTAs like Booking.com, MakeMyTrip, Goibibo, Agoda and Expedia. Currently in testing and partnership approval; it will switch on in a future update once those integrations are certified and the commercial agreements are in place. It will be a separate add-on.
 
 ### Owner dashboard
  
@@ -1103,13 +1108,13 @@ Your FSSAI licence number printed alongside your GSTIN, with a setting to contro
  
 Pre-arrival check-in works on your property's network today. Sending the link to a guest before they travel is in progress.
 
-One thing worth knowing up front: the Windows installer isn't code-signed yet, so Windows may show a "publisher unknown" warning the first time you run it, and the Android app installs from the desk rather than the Play Store. Both are safe to proceed with — we're sorting the certificates. The Linux AppImage isn't affected.
+One thing worth knowing up front: the Windows installer isn't code-signed yet, so Windows may show a "publisher unknown" warning the first time you run it. It's safe to proceed — we're sorting the certificate. The Linux AppImage and the Android app aren't affected.
 
 Technical Specification
 
 ## What it needs, and what it runs on.
 
-- Version: 0.5.9
+- Version: 0.8.2
  
 - Platform: Windows or Linux for the front-desk machine, plus an Android app and an installable web app for every other device.
  
@@ -1119,7 +1124,7 @@ Technical Specification
  
 - Devices: Unlimited phones, tablets and PCs on the same network. No per-device licence.
  
-- Android app: Distributed from your own front desk by QR rather than the Play Store, because Slate is designed to work with a paired desk on your network.
+- Android app: Install it from Google Play, then pair it with your front desk by scanning the QR at reception.
  
 - Internet: Not required. Bookings, check-in, folios, billing, housekeeping, reports and backups all run offline. Internet is used only for optional WhatsApp, invoice email and updates.
  
@@ -1142,6 +1147,8 @@ Technical Specification
 - Updates: Automatic — downloaded in the background, applied on quit.
  
 - Support: Direct WhatsApp line. Not a ticketing queue.
+
+Google Play and the Google Play logo are trademarks of Google LLC.
 
 
 =====================================================
@@ -1391,7 +1398,7 @@ Stated plainly, so you can rule us out fast if we're wrong for your property.
 
 - You run roughly 5 to 100 rooms and want one system for the whole front desk.
  
-- You want flat pricing — ₹12,000 per property per year — rather than a per-room bill that grows with the property.
+- You want flat pricing — ₹1,800 per property per month, plus GST — rather than a per-room bill that grows with the property.
  
 - You need C-Form, tariff-banded GST, GSTR-1 and Tally export as built-in features rather than promises.
  
@@ -1411,9 +1418,9 @@ Stated plainly, so you can rule us out fast if we're wrong for your property.
 
 ### What it costs
  
-₹12,000 per property per year, flat. Not per room, not per device, not per terminal. C-Form, payroll, GSTR-1 and Tally export, the F&B module and the Android app are all included — there's no add-on tier. Installation, onboarding and staff training come with it, and a 15-day free trial runs the complete product with no card taken.
+₹1,800 per property per month, plus GST. Not per room, not per device, not per terminal. C-Form, payroll, GSTR-1 and Tally export, the F&B module and the Android app are all included. If you only need the guest ID register and C-Form, Slate Guest ID is ₹500 per property per month, plus GST. Installation, onboarding and staff training come with it, and a 15-day free trial runs the complete product with no card taken.
  
-The full feature list and technical specification is published, as is the price. Slate is currently in trials with a small cohort of Indian properties — we'd rather you knew that than found out later.
+The full feature list and technical specification is published, as is the price. Slate is available now for Windows and Linux, with the Android app on Google Play.
 
 Answers
 
@@ -1475,7 +1482,7 @@ Available Now
 Pass
 Restaurant POS with kitchen display, multi-outlet and recipe-linked inventory. Windows, Linux and Android.
 
-In Trials
+Available Now
 Slate
 Full hotel PMS — bookings, folios, housekeeping, C-Form, payroll. Windows, Linux and Android.
 
@@ -1594,7 +1601,7 @@ You do. Code, database and documentation are handed over at the end. We don't ho
 Q: Why should I trust a small team over an established agency?
 A: 
  
-Partly you shouldn't, without evidence — so here's ours: Folio is running in production at a Mumbai hotel, Pass is on the Microsoft Store and Google Play, and Slate is in trials with real hotels. That's shipped software, not a portfolio of work done for clients who may or may not still use it. The trade-off is honest: a larger agency gives you more people and more process. We give you direct access to whoever is writing your code, and a team that has made the mistakes in this domain already, at our own expense.
+Partly you shouldn't, without evidence — so here's ours: Folio is running in production at a Mumbai hotel, Pass is on the Microsoft Store and Google Play, and Slate is available for Windows and Linux, with its Android app on Google Play. That's shipped software, not a portfolio of work done for clients who may or may not still use it. The trade-off is honest: a larger agency gives you more people and more process. We give you direct access to whoever is writing your code, and a team that has made the mistakes in this domain already, at our own expense.
 
 Q: Do you build web apps, or only desktop software?
 A: 
@@ -1621,7 +1628,7 @@ Sometimes. It depends on what state it's in and whether you have the source code
 PAGE: https://tbn.tbbn.in/terms/
 =====================================================
 
-Effective 23 December 2026
+Effective 25 December 2026
 
 ## Terms: website, trials, licences and referrals
  
@@ -1637,7 +1644,7 @@ tbn.tbbn.in is published by The Binary Brain Network, the software division of T
 
 - One trial per product per computer. Trialling one product does not use up the trial of another.
 
-- Starting a trial needs an internet connection once. Folio and Pass start the trial from inside the app; for Slate we issue the trial key on request.
+- Starting a trial needs an internet connection once. Each product starts the trial from inside the app.
 
 - When the trial ends the software stops at its licence screen until a paid key is entered. Your data stays on your computer and is not deleted.
 
@@ -1649,11 +1656,13 @@ tbn.tbbn.in is published by The Binary Brain Network, the software division of T
 
 - Pass — ₹7,500 per billing computer per year. Every outlet operated from that computer's installation is included.
 
-- Slate — ₹12,000 per property per year, not per room and not per device. Phones and tablets connecting to the licensed front-desk computer on the property's network are included.
+- Slate PMS — ₹1,800 per property per month, plus GST, not per room and not per device. Phones and tablets connecting to the licensed front-desk computer on the property's network are included.
 
-- Licences run for one year and are bound to the computer they are activated on.
+- Slate Guest ID — ₹500 per property per month, plus GST. It covers the guest ID register and C-Form only; the rest of Slate needs Slate PMS.
 
-- Installation, onboarding and staff training are included. Updates released during the licence year are included.
+- Folio and Pass licences run for one year. Slate licences run for the period you have paid for. Each is bound to the computer it is activated on.
+
+- Installation, onboarding and staff training are included. Updates released during the licence term are included.
 
 - Renewal is not automatic. We contact you before renewal; the renewal price is confirmed with you in advance and never changes during a licence term.
 
