@@ -11,16 +11,16 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from tbnsite import page, DL, STORE, STORE_LEGAL, store_badges, WA_ICON, WIN_ICON, DL_ICON, wa_link, faq_html, faq_ld, SITE, esc
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-UPDATED = '2026-12-23'
-UPDATED_HUMAN = '23 December 2026'
+UPDATED = '2026-12-25'
+UPDATED_HUMAN = '25 December 2026'
 
 FACTS = {
     'folio': dict(name='Folio', price='6,500', unit='per property per year', version='3.17.0',
                   status='Live in production', os='Windows 10/11 · Linux'),
     'pass':  dict(name='Pass', price='7,500', unit='per billing computer per year', version='1.1.3',
                   status='Available now', os='Windows 10/11 · Linux · Android'),
-    'slate': dict(name='Slate', price='12,000', unit='per property per year', version='0.5.9',
-                  status='In trials', os='Windows 10/11 · Linux · Android'),
+    'slate': dict(name='Slate', price='1,800', unit='per property per month, plus GST', version='0.8.2',
+                  status='Available now', os='Windows 10/11 · Linux · Android'),
 }
 
 LINUX_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5c-2 0-3 1.7-3 3.6 0 1.5.2 2.3-.6 3.4C7.2 11.3 6 13.4 6 15.6c0 2.3 1.4 3.6 2.7 4.2.6.3 1 .9 1.1 1.4h4.4c.1-.5.5-1.1 1.1-1.4 1.3-.6 2.7-1.9 2.7-4.2 0-2.2-1.2-4.3-2.4-6.1-.8-1.1-.6-1.9-.6-3.4 0-1.9-1-3.6-3-3.6z"/></svg>'
@@ -132,7 +132,7 @@ def download_page():
     <p class="dl__trial"><strong>Trial starts in the app.</strong> On first launch choose <em>Try Pass free for 15 days</em> and enter your restaurant's name and phone. Needs internet for that one step. No computer? The Android app runs the whole restaurant on one phone or tablet, with a Bluetooth printer. <a href="/pass/">About Pass</a></p>
   </div>
   <div class="dl" id="slate">
-    <div class="dl__top"><span class="dl__name">Slate</span><span class="dl__status">In trials</span></div>
+    <div class="dl__top"><span class="dl__name">Slate</span><span class="dl__status dl__status--live">Available now</span></div>
     <p class="dl__for">Hotel management system — bookings, room board, folios, GST invoicing, housekeeping, C-Form, night audit.</p>
     <div class="dl__meta"><b>Version</b> {sv} · <b>Runs on</b> {sos}<br><b>Price</b> ₹{sp} {su}</div>
     <div class="dl__btns">
@@ -141,13 +141,14 @@ def download_page():
       {s_app}
       {s_apk}
     </div>
-    <p class="dl__trial"><strong>Trial key on WhatsApp.</strong> Install on the front-desk PC, then <a href="{s_wa}" target="_blank" rel="noopener">message us</a> for your 15-day key. The Android app pairs with that PC over your Wi-Fi. <a href="/slate/">About Slate</a></p>
+    {s_store}
+    <p class="dl__trial"><strong>Trial starts in the app.</strong> Install on the front-desk PC, choose the free trial on the first screen and enter your hotel's name and phone. Needs internet for that one step. Want only guest IDs? <a href="{s_wa}" target="_blank" rel="noopener">Ask for Slate Guest ID</a>. The Android app pairs with that PC over your Wi-Fi. <a href="/slate/">About Slate</a></p>
   </div>
 </div>'''.format(
         fv=f['version'], fos=f['os'], fp=f['price'], fu=f['unit'],
         pv=p['version'], pos=p['os'], pp=p['price'], pu=p['unit'],
         sv=s['version'], sos=s['os'], sp=s['price'], su=s['unit'],
-        f_store=store_badges('folio'), p_store=store_badges('pass'),
+        f_store=store_badges('folio'), p_store=store_badges('pass'), s_store=store_badges('slate'),
         f_win=btn(DL['folio_win'], 'Windows installer', 'btn--primary', WIN_ICON),
         f_lin=btn(DL['folio_linux'], 'Linux AppImage', 'btn--ghost', LINUX_ICON),
         p_win=btn(DL['pass_win'], 'Windows installer', 'btn--primary', WIN_ICON),
@@ -159,7 +160,7 @@ def download_page():
         s_app=btn(DL['slate_appimg'], 'Linux AppImage', 'btn--ghost', LINUX_ICON),
         s_apk=btn(DL['slate_apk'], 'Android app (APK)', 'btn--ghost', ANDROID_ICON),
         p_wa=wa_link("Hi, I've downloaded Pass and would like help getting started."),
-        s_wa=wa_link("Hi, I've downloaded Slate. Please send my 15-day trial key."))
+        s_wa=wa_link("Hi, I'd like to try Slate Guest ID for my hotel."))
 
     faqs = [
         ('Is the trial really free?', 'Yes. Every TBN product runs as the complete software for 15 days with no card taken and no feature switched off. If you do nothing at the end of the trial, nothing is charged — the software simply asks for a licence key.'),
@@ -188,7 +189,7 @@ def download_page():
   <ol class="steps">
     <li><strong>Download the Windows installer</strong> for your product above.</li>
     <li><strong>Open it.</strong> If Windows shows "Windows protected your PC", click <strong>More info</strong> and then <strong>Run anyway</strong> — this appears because the installer is not code-signed yet.</li>
-    <li><strong>Start the trial.</strong> Folio and Pass offer the 15-day trial on their first screen. For Slate, message us on WhatsApp and we send a 15-day key.</li>
+    <li><strong>Start the trial.</strong> Each product offers the 15-day trial on its first screen.</li>
     <li><strong>Run the setup wizard</strong> — business details, GSTIN, rooms or tables, and printer. Most properties are done in a few minutes.</li>
   </ol>
 </div></section>
@@ -213,7 +214,7 @@ def download_page():
         fx = FACTS[key]
         apps.append({'@type': 'SoftwareApplication', 'name': fx['name'], 'applicationCategory': cat,
                      'operatingSystem': osys, 'softwareVersion': fx['version'], 'description': extra,
-                     'downloadUrl': durls, **({'installUrl': [STORE[k] for k in (key + '_ms', key + '_gp') if k in STORE]} if key + '_ms' in STORE else {}), 'url': SITE + '/' + key + '/',
+                     'downloadUrl': durls, **({'installUrl': [STORE[k] for k in (key + '_ms', key + '_gp') if k in STORE]} if key + '_ms' in STORE or key + '_gp' in STORE else {}), 'url': SITE + '/' + key + '/',
                      'offers': {'@type': 'Offer', 'price': fx['price'].replace(',', ''), 'priceCurrency': 'INR',
                                 'description': '₹%s %s. 15-day free trial.' % (fx['price'], fx['unit'])},
                      'publisher': {'@id': SITE + '/#organization'}})
@@ -251,10 +252,10 @@ def pricing_page():
     <a href="/download/#pass" class="btn btn--primary">{dl} Start 15-day trial</a>
   </div>
   <div class="pcard">
-    <div class="pcard__name">Slate · In trials</div>
+    <div class="pcard__name">Slate PMS · Available now</div>
     <p class="pcard__for">Full hotel management system for 5 to 100 rooms.</p>
-    <div class="pcard__price">₹{sp}</div><div class="pcard__unit">{su} · flat</div>
-    <ul><li>Not per room and not per device — unlimited phones and tablets on your network</li><li>Bookings, room board, rates, hourly stays, groups, folios</li><li>GST invoicing, C-Form, GSTR-1 and Tally export, 16 reports</li><li>Housekeeping, F&amp;B till, inventory, laundry, payroll</li><li>Windows, Linux and Android</li></ul>
+    <div class="pcard__price">₹{sp}</div><div class="pcard__unit">{su}</div>
+    <ul><li>Not per room and not per device — unlimited phones and tablets on your network</li><li>Bookings, room board, rates, hourly stays, groups, folios</li><li>GST invoicing, C-Form, GSTR-1 and Tally export, 16 reports</li><li>Housekeeping, F&amp;B till, inventory, laundry, payroll</li><li>Windows, Linux and Android</li><li><strong>Only need guest IDs?</strong> Slate Guest ID is ₹500 per property per month, plus GST: ID register and C-Form</li></ul>
     <a href="/download/#slate" class="btn btn--primary">{dl} Start 15-day trial</a>
   </div>
 </div>'''.format(fp=f['price'], fu=f['unit'], pp=p['price'], pu=p['unit'], sp=s['price'], su=s['unit'], dl=DL_ICON)
@@ -262,17 +263,17 @@ def pricing_page():
     table = '''<div class="ctable-wrap"><table class="ctable">
 <thead><tr><th>Scenario</th><th>Typical cloud subscription</th><th>TBN</th><th>5-year difference</th></tr></thead>
 <tbody>
-<tr><td>20-room hotel, full PMS</td><td>₹100 per room per month = ₹24,000 a year → <strong>₹1,20,000</strong> over 5 years</td><td>Slate ₹12,000 a year → <strong>₹60,000</strong></td><td class="yes">₹60,000 less</td></tr>
-<tr><td>40-room hotel, full PMS</td><td>₹100 per room per month = ₹48,000 a year → <strong>₹2,40,000</strong></td><td>Slate → <strong>₹60,000</strong> (same price at any size)</td><td class="yes">₹1,80,000 less</td></tr>
+<tr><td>20-room hotel, full PMS</td><td>₹100 per room per month = ₹24,000 a year → <strong>₹1,20,000</strong> over 5 years</td><td>Slate ₹1,800 a month = ₹21,600 a year → <strong>₹1,08,000</strong></td><td class="yes">₹12,000 less</td></tr>
+<tr><td>40-room hotel, full PMS</td><td>₹100 per room per month = ₹48,000 a year → <strong>₹2,40,000</strong></td><td>Slate → <strong>₹1,08,000</strong> (same price at any size)</td><td class="yes">₹1,32,000 less</td></tr>
 <tr><td>Single restaurant, one billing PC</td><td>₹1,500 a month = ₹18,000 a year → <strong>₹90,000</strong></td><td>Pass ₹7,500 a year → <strong>₹37,500</strong></td><td class="yes">₹52,500 less</td></tr>
 <tr><td>Hotel with a PMS but no room-service module</td><td>Separate restaurant POS at ₹1,000 a month → <strong>₹60,000</strong></td><td>Folio ₹6,500 a year → <strong>₹32,500</strong></td><td class="yes">₹27,500 less</td></tr>
 </tbody></table></div>
-<p class="section-sub">Subscription figures are illustrative, taken from the middle of the ranges commonly quoted in India (₹50–₹200 per room per month for hotel PMS; ₹800–₹2,500 a month for cloud restaurant POS). Your own quote may be higher or lower — run your real numbers in the <a href="/tools/software-cost-calculator/">cost calculator</a>.</p>'''
+<p class="section-sub">All figures are before GST. Subscription figures are illustrative, taken from the middle of the ranges commonly quoted in India (₹50–₹200 per room per month for hotel PMS; ₹800–₹2,500 a month for cloud restaurant POS). Your own quote may be higher or lower — run your real numbers in the <a href="/tools/software-cost-calculator/">cost calculator</a>.</p>'''
 
     faqs = [
-        ('How much does TBN software cost?', 'Folio costs ₹6,500 per property per year. Pass costs ₹7,500 per billing computer per year, with every outlet run from that computer included. Slate costs ₹12,000 per property per year, not per room and not per device. Each has a 15-day free trial of the complete software.'),
-        ('Is it a subscription?', 'It is an annual licence, not a monthly SaaS plan. You pay once a year; there are no per-seat, per-room or per-device charges and no paid add-on tiers. Renewal is never automatic — we contact you before it is due and you confirm.'),
-        ('What is included in the price?', 'The complete product, installation, onboarding, staff training, updates for the year and a direct WhatsApp support line. Nothing is held back for a higher tier.'),
+        ('How much does TBN software cost?', 'Folio costs ₹6,500 per property per year. Pass costs ₹7,500 per billing computer per year, with every outlet run from that computer included. Slate is paid monthly, not per room and not per device: ₹1,800 per property for the full hotel system, or ₹500 per property for Slate Guest ID, plus GST. Each has a 15-day free trial of the complete software.'),
+        ('Is it a subscription?', 'Folio and Pass are annual licences: you pay once a year. Slate is priced by the month. None of them charges per seat, per room or per phone, and renewal is never automatic — we contact you before it is due and you confirm.'),
+        ('What is included in the price?', 'The complete product, installation, onboarding, staff training, updates for as long as the licence runs and a direct WhatsApp support line. Slate Guest ID covers the guest ID register and C-Form only; the rest of Slate comes with Slate PMS. The Slate channel manager is not live yet and will be a separate add-on.'),
         ('Why does Pass charge per computer?', 'Each Pass installation is its own billing station, and the licence is bound to that computer, including computers that join a main one. Everything you run from it — any number of outlets, each with its own GSTIN and bill series — is included.'),
         ('Is there a discount for referrals?', 'Yes. Refer another business that buys a licence and you get ₹1,500 off, credited immediately rather than held for renewal. It stacks across referrals. The business you refer pays the standard price.'),
         ('Do I need to buy new hardware?', 'Usually not. Every product runs on a Windows 10/11 or Linux PC you already own, with a standard thermal receipt printer. Pass can also run whole on one Android phone or tablet, and Slate adds Android phones you already have.'),
@@ -290,11 +291,11 @@ def pricing_page():
     body = '''<section class="hero"><div class="container">
   <span class="hero__eyebrow">Published prices · No demo call needed</span>
   <h1 class="hero__title">Pricing that fits on <em>one line.</em></h1>
-  <p class="hero__lede">Flat annual licences. No per-room, per-seat or per-device charges, no add-on tiers, no monthly bill. Installation and training included. Every product free for 15 days first.</p>
+  <p class="hero__lede">Folio and Pass are flat yearly licences; Slate is a flat monthly price. No per-room, per-seat or per-phone charges. Installation and training included. Every product free for 15 days first.</p>
 </div></section>
 <section class="section"><div class="container">
   <div class="answer"><div class="answer__label">The short answer</div>
-  <p><strong>Folio ₹6,500 per property per year. Pass ₹7,500 per billing computer per year. Slate ₹12,000 per property per year.</strong> All three include installation, training and a year of updates, and each runs free for 15 days with no card.</p></div>
+  <p><strong>Folio ₹6,500 per property per year. Pass ₹7,500 per billing computer per year. Slate ₹1,800 per property per month, or ₹500 for guest IDs only, plus GST.</strong> All three include installation, training and updates, and each runs free for 15 days with no card.</p></div>
   {cards}
 </div></section>
 <section class="section"><div class="container">
@@ -307,7 +308,7 @@ def pricing_page():
   <div class="cards cards--3">
     <div class="card"><div class="card__num">01</div><h3 class="card__title">Installation and training</h3><p class="card__desc">We set it up with you and train your staff on a live walkthrough. No setup fee.</p></div>
     <div class="card"><div class="card__num">02</div><h3 class="card__title">Works offline</h3><p class="card__desc">Billing, printing, reports and backups run with the internet unplugged. Your data lives on your own machine.</p></div>
-    <div class="card"><div class="card__num">03</div><h3 class="card__title">Updates for the year</h3><p class="card__desc">New releases download in the background and install on restart — never mid-shift.</p></div>
+    <div class="card"><div class="card__num">03</div><h3 class="card__title">Updates included</h3><p class="card__desc">New releases download in the background and install on restart — never mid-shift.</p></div>
     <div class="card"><div class="card__num">04</div><h3 class="card__title">Your data, exportable</h3><p class="card__desc">Excel, PDF and CSV exports. Leaving never means losing your records.</p></div>
     <div class="card"><div class="card__num">05</div><h3 class="card__title">Direct WhatsApp support</h3><p class="card__desc">A real person on +91 8369446985, not a ticket queue.</p></div>
     <div class="card"><div class="card__num">06</div><h3 class="card__title">₹1,500 per referral</h3><p class="card__desc">Credited immediately when a business you refer buys a licence. Stacks across referrals.</p></div>
@@ -320,7 +321,7 @@ def pricing_page():
 </div></section>'''.format(cards=cards, table=table, faq=faq_html(faqs), upd=UPDATED_HUMAN)
     write('/pricing/', page(
         path='/pricing/', title='Pricing — Hotel & Restaurant Software from ₹6,500/year | TBN',
-        description='Published prices: Folio ₹6,500/property/year, Pass ₹7,500/billing computer/year, Slate ₹12,000/property/year. No per-room or per-device fees, installation and training included, 15-day free trial.',
+        description='Published prices: Folio ₹6,500/property/year, Pass ₹7,500/billing computer/year, Slate from ₹500/property/month plus GST. No per-room or per-device fees, installation and training included, 15-day free trial.',
         body=body, crumbs=[('The Binary Brain Network', '/'), ('Pricing', '/pricing/')], schema=schema,
         section_label='Pricing', wa_text="Hi, I have a question about TBN pricing."))
 
@@ -331,7 +332,7 @@ def calculator_page():
     body = '''<section class="hero"><div class="container">
   <span class="hero__eyebrow">Free tool · No signup</span>
   <h1 class="hero__title">Hotel &amp; restaurant software <em>cost calculator.</em></h1>
-  <p class="hero__lede">What will your current software cost over three or five years — and what would a flat annual licence cost instead? Enter what you pay today.</p>
+  <p class="hero__lede">What will your current software cost over three or five years — and what would a flat price cost instead? Enter what you pay today.</p>
 </div></section>
 <section class="section"><div class="container">
   <div class="calc" id="calc">
@@ -353,12 +354,12 @@ def calculator_page():
       <a href="/download/" class="btn btn--primary" style="margin-top:18px">Try it free for 15 days</a>
     </div>
   </div>
-  <p class="section-sub" style="margin-top:22px">The TBN figure is the published licence price — <a href="/pricing/">Folio ₹6,500, Pass ₹7,500 per computer, Slate ₹12,000</a> a year — with installation and training included. It assumes today's prices hold; renewals are always confirmed in advance. Your current software may include things ours does not, such as an OTA channel manager; <a href="/compare/">our buyer's guides</a> say where.</p>
+  <p class="section-sub" style="margin-top:22px">The TBN figure is the published licence price — <a href="/pricing/">Folio ₹6,500, Pass ₹7,500 per computer</a> a year, Slate PMS ₹1,800 a month — before GST, with installation and training included. It assumes today's prices hold; renewals are always confirmed in advance. Your current software may include things ours does not, such as an OTA channel manager; <a href="/compare/">our buyer's guides</a> say where.</p>
 </div></section>
 <script>
 (function(){
   var $=function(i){return document.getElementById(i)};
-  var price={hotel:12000,rs:6500,rest:7500}, name={hotel:'Slate',rs:'Folio',rest:'Pass'};
+  var price={hotel:21600,rs:6500,rest:7500}, name={hotel:'Slate',rs:'Folio',rest:'Pass'};
   var used=false;
   function fmt(n){return '₹'+Math.round(n).toLocaleString('en-IN');}
   function calc(){
@@ -385,7 +386,7 @@ def calculator_page():
 })();
 </script>'''
     faqs = [
-        ('How much does hotel management software cost in India?', 'Cloud hotel PMS in India is commonly priced at ₹50 to ₹200 per room per month, or ₹10,000 to ₹25,000 a year for flat-priced products. Slate is ₹12,000 per property per year regardless of room count.'),
+        ('How much does hotel management software cost in India?', 'Cloud hotel PMS in India is commonly priced at ₹50 to ₹200 per room per month, or ₹10,000 to ₹25,000 a year for flat-priced products. Slate is ₹1,800 per property per month (₹21,600 a year) plus GST, regardless of room count.'),
         ('How much does restaurant billing software cost in India?', 'Cloud restaurant POS commonly runs ₹800 to ₹2,500 a month; self-hosted licences are typically ₹6,000 to ₹9,000 a year. Pass is ₹7,500 per billing computer per year.'),
     ]
     schema = [{'@context': 'https://schema.org', '@type': 'WebApplication', 'name': 'Hotel & restaurant software cost calculator',
@@ -395,7 +396,7 @@ def calculator_page():
     body += '<section class="section"><div class="container container--narrow"><div class="section-head"><div class="section-tag">Market prices</div><h2 class="section-title">Typical prices in India.</h2></div>%s</div></section>' % faq_html(faqs)
     write('/tools/software-cost-calculator/', page(
         path='/tools/software-cost-calculator/', title='Hotel & Restaurant Software Cost Calculator (India) | TBN',
-        description='Free calculator: what your hotel PMS or restaurant POS subscription costs over 3 or 5 years, compared with a flat annual licence. Per-room, monthly or yearly pricing. No signup.',
+        description='Free calculator: what your hotel PMS or restaurant POS subscription costs over 3 or 5 years, compared with a flat price. Per-room, monthly or yearly pricing. No signup.',
         body=body, crumbs=[('The Binary Brain Network', '/'), ('Tools', '/tools/'), ('Software cost calculator', '/tools/software-cost-calculator/')],
         schema=schema, section_label='Tools'))
 
@@ -477,7 +478,7 @@ def terms_page():
 <ul>
 <li>Folio, Pass and Slate each offer a <strong>15-day free trial of the complete software</strong>. No payment details are taken.</li>
 <li>One trial per product per computer. Trialling one product does not use up the trial of another.</li>
-<li>Starting a trial needs an internet connection once. Folio and Pass start the trial from inside the app; for Slate we issue the trial key on request.</li>
+<li>Starting a trial needs an internet connection once. Each product starts the trial from inside the app.</li>
 <li>When the trial ends the software stops at its licence screen until a paid key is entered. Your data stays on your computer and is not deleted.</li>
 <li>Nothing is charged automatically at the end of a trial.</li>
 </ul>
@@ -486,9 +487,10 @@ def terms_page():
 <ul>
 <li><strong>Folio</strong> — ₹6,500 per property per year.</li>
 <li><strong>Pass</strong> — ₹7,500 per billing computer per year. Every outlet operated from that computer's installation is included.</li>
-<li><strong>Slate</strong> — ₹12,000 per property per year, not per room and not per device. Phones and tablets connecting to the licensed front-desk computer on the property's network are included.</li>
-<li>Licences run for one year and are bound to the computer they are activated on.</li>
-<li>Installation, onboarding and staff training are included. Updates released during the licence year are included.</li>
+<li><strong>Slate PMS</strong> — ₹1,800 per property per month, plus GST, not per room and not per device. Phones and tablets connecting to the licensed front-desk computer on the property's network are included.</li>
+<li><strong>Slate Guest ID</strong> — ₹500 per property per month, plus GST. It covers the guest ID register and C-Form only; the rest of Slate needs Slate PMS.</li>
+<li>Folio and Pass licences run for one year. Slate licences run for the period you have paid for. Each is bound to the computer it is activated on.</li>
+<li>Installation, onboarding and staff training are included. Updates released during the licence term are included.</li>
 <li>Renewal is not automatic. We contact you before renewal; the renewal price is confirmed with you in advance and never changes during a licence term.</li>
 </ul>
 
@@ -512,7 +514,7 @@ def terms_page():
                'inLanguage': 'en-IN', 'dateModified': UPDATED, 'isPartOf': {'@id': SITE + '/#website'},
                'publisher': {'@id': SITE + '/#organization'}}]
     write('/terms/', page(path='/terms/', title='Terms — Trials, Licences & Referrals | The Binary Brain Network',
-        description='Commercial terms for Folio, Pass and Slate: 15-day free trials, annual licence pricing, renewal, ₹1,500 referral credit, and website terms.',
+        description='Commercial terms for Folio, Pass and Slate: 15-day free trials, licence pricing, renewal, ₹1,500 referral credit, and website terms.',
         body=body, crumbs=[('The Binary Brain Network', '/'), ('Terms', '/terms/')], schema=schema,
         section_label='Terms', final_cta=False))
 
