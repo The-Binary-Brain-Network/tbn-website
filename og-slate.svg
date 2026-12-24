@@ -24,8 +24,8 @@
     <text x="40" y="22" font-family="'Space Mono', monospace" font-size="12" font-weight="700" fill="#E8A33D" letter-spacing="2">AVAILABLE NOW · INDIA</text>
   </g>
 
-  <text x="80" y="325" font-family="Inter, sans-serif" font-size="66" font-weight="800" fill="#F7F5F0" letter-spacing="-1.6">Hotel management,</text>
-  <text x="80" y="395" font-family="Inter, sans-serif" font-size="66" font-weight="800" fill="#F7F5F0" letter-spacing="-1.6">the way <tspan fill="#E8A33D" font-style="italic">your desk</tspan> runs.</text>
+  <text x="80" y="325" font-family="Inter, sans-serif" font-size="58" font-weight="800" fill="#F7F5F0" letter-spacing="-1.6">Hotel management,</text>
+  <text x="80" y="395" font-family="Inter, sans-serif" font-size="58" font-weight="800" fill="#F7F5F0" letter-spacing="-1.6">the way <tspan fill="#E8A33D" font-style="italic">your desk</tspan> runs.</text>
 
   <text x="80" y="465" font-family="Inter, sans-serif" font-size="22" fill="#8A92A0">Bookings · Folios · Housekeeping · C-Form.</text>
   <text x="80" y="495" font-family="Inter, sans-serif" font-size="22" fill="#8A92A0">15-day free trial · Free setup &amp; training.</text>
