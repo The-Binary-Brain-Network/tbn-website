@@ -26,7 +26,7 @@ PRIORITY = [
     (r'^/glossary/', '0.55', 'monthly'),
     (r'^/(careers|privacy|terms|pass/terms)/$', '0.4', 'yearly'),
 ]
-IMAGES = {'/folio/': '/og-folio.svg', '/pass/': '/og-pass.png', '/slate/': '/og-slate.svg'}
+IMAGES = {'/folio/': '/og-folio.png', '/pass/': '/og-pass.png', '/slate/': '/og-slate.png'}
 
 def git_date(path):
     try:

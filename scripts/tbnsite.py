@@ -97,18 +97,21 @@ def faq_html(faqs):
         for q, a in faqs) + '\n</div>'
 
 # WhatsApp and Facebook only show PNG or JPG share pictures, and want the size stated.
-OG_EXTRA = {'/og-pass.png': ''.join('\n<meta property="og:image:%s" content="%s">' % kv for kv in (
-    ('type', 'image/png'),
-    ('width', '1200'),
-    ('height', '630'),
-    ('alt', 'Pass, restaurant billing and management software for Windows, Linux and Android'),
-))}
+# Each og-*.png is a 1200x630 picture of the og-*.svg next to it: change both together.
+OG_ALT = {
+    '/og-folio.png': 'Folio, room-service billing software for hotels',
+    '/og-pass.png': 'Pass, restaurant billing and management software for Windows, Linux and Android',
+    '/og-slate.png': 'Slate, hotel management software for Indian hotels',
+    '/og-tbn.png': 'The Binary Brain Network, software for hospitality and service businesses in India',
+}
+OG_EXTRA = {pic: ''.join('\n<meta property="og:image:%s" content="%s">' % kv for kv in (
+    ('type', 'image/png'), ('width', '1200'), ('height', '630'), ('alt', alt))) for pic, alt in OG_ALT.items()}
 
 # Pages about one product carry that product's icon in the browser tab.
 PAGE_ICONS = {'/pass/terms/': '/pass-icon.svg', '/restaurant-billing-software-free-download/': '/pass-icon.svg'}
 
 def page(*, path, title, description, body, crumbs, schema=(), section_label='',
-         og_image='/og-tbn.svg', og_type='website', wa_text=None, cta_label='WhatsApp',
+         og_image='/og-tbn.png', og_type='website', wa_text=None, cta_label='WhatsApp',
          extra_css=(), robots='index, follow, max-snippet:-1, max-image-preview:large',
          nav_links=None, final_cta=True):
     url = SITE + path

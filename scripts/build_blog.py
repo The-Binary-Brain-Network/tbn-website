@@ -120,7 +120,7 @@ def build_post(p, by_slug):
         'keywords': ', '.join(p.get('keywords', [])),
         'author': {'@type': 'Organization', '@id': SITE + '/#organization', 'name': 'The Binary Brain Network'},
         'publisher': {'@id': SITE + '/#organization'},
-        'mainEntityOfPage': SITE + url, 'image': SITE + p.get('image', '/og-tbn.svg'),
+        'mainEntityOfPage': SITE + url, 'image': SITE + p.get('image', '/og-tbn.png'),
         'isPartOf': {'@type': 'Blog', '@id': SITE + '/blog/#blog'},
         'speakable': {'@type': 'SpeakableSpecification', 'cssSelector': ['.article-title', '.answer']},
     }
@@ -131,7 +131,7 @@ def build_post(p, by_slug):
           'custom': "Hi, I read your article and I'd like to discuss a custom software project."}.get(p.get('product'), "Hi, I read your article on tbn.tbbn.in.")
     out = page(path=url, title=p['title'] + ' | TBN', description=p['description'], body=body,
                crumbs=[('The Binary Brain Network', '/'), ('Blog', '/blog/'), (p.get('crumb', p['title']), url)],
-               schema=schema, section_label='Blog', og_type='article', og_image=p.get('image', '/og-tbn.svg'),
+               schema=schema, section_label='Blog', og_type='article', og_image=p.get('image', '/og-tbn.png'),
                wa_text=wa, extra_css=('/assets/article.css',))
     out = out.replace('<meta property="og:type" content="article">',
                       '<meta property="og:type" content="article">\n<meta property="article:published_time" content="%s">\n<meta property="article:section" content="%s">' % (p['date'], esc(p['category'])))

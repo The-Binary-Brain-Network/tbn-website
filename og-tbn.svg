@@ -21,10 +21,10 @@
 
   <!-- Live status pill -->
   <g transform="translate(80,200)">
-    <rect x="0" y="0" width="240" height="34" fill="rgba(61,122,92,0.18)"/>
+    <rect x="0" y="0" width="282" height="34" fill="rgba(61,122,92,0.18)"/>
     <circle cx="20" cy="17" r="5" fill="#3D7A5C"/>
     <circle cx="20" cy="17" r="10" fill="none" stroke="rgba(61,122,92,0.35)" stroke-width="4"/>
-    <text x="40" y="22" font-family="'Space Mono', monospace" font-size="12" font-weight="700" fill="#6FCB9A" letter-spacing="2">01 SYSTEM LIVE · 06 IN ROSTER</text>
+    <text x="40" y="22" font-family="'Space Mono', monospace" font-size="12" font-weight="700" fill="#6FCB9A" letter-spacing="2">03 SYSTEMS AVAILABLE NOW</text>
   </g>
 
   <!-- Headline -->
@@ -38,5 +38,5 @@
   <!-- Footer -->
   <line x1="80" y1="555" x2="1120" y2="555" stroke="rgba(247,245,240,0.1)" stroke-width="1"/>
   <text x="80" y="590" font-family="'Space Mono', monospace" font-size="14" fill="#5A6270" letter-spacing="2">TBN.TBBN.IN</text>
-  <text x="1120" y="590" font-family="'Space Mono', monospace" font-size="14" fill="#5A6270" letter-spacing="2" text-anchor="end">FOLIO · LIVE · MORE SHIPPING</text>
+  <text x="1120" y="590" font-family="'Space Mono', monospace" font-size="14" fill="#5A6270" letter-spacing="2" text-anchor="end">FOLIO · PASS · SLATE</text>
 </svg>
