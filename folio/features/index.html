@@ -11,10 +11,15 @@
 <meta property="og:title" content="Folio — Complete Feature List &amp; Technical Specification">
 <meta property="og:description" content="Every feature and the full technical spec for Folio room-service billing.">
 <meta property="og:url" content="https://tbn.tbbn.in/folio/features/">
-<meta property="og:image" content="https://tbn.tbbn.in/og-folio.svg">
+<meta property="og:image" content="https://tbn.tbbn.in/og-folio.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Folio, room-service ordering and billing for hotels">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0E1015">
 <link rel="icon" type="image/svg+xml" href="/folio-icon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -112,7 +117,7 @@ a{color:inherit;text-decoration:none;}
  "name": "Folio — Complete Feature List & Technical Specification | TBN",
  "description": "Every feature in Folio, the room-service billing system for hotels — tabs, orders, dues, billing, rectification, reports, security and backups — plus the full technical specification.",
  "inLanguage": "en-IN",
- "dateModified": "2026-12-23",
+ "dateModified": "2026-12-25",
  "isPartOf": {
   "@id": "https://tbn.tbbn.in/#website"
  },
@@ -152,7 +157,7 @@ a{color:inherit;text-decoration:none;}
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TFBHC2VR" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="grid-texture"></div>
 <header class="nav"><div class="container nav__inner">
-  <a href="/" class="nav__brand"><span class="nav__brand-mark">TBN</span><span class="nav__brand-name">The Binary Brain Network <span>/ Folio Spec</span></span></a>
+  <a href="/" class="nav__brand"><img class="nav__brand-logo" src="/assets/brand/tbbn-short-white.svg" alt="TBBN" width="72" height="26"><span class="nav__brand-name">The Binary Brain Network <span>/ Folio Spec</span></span></a>
   <nav><ul class="nav__links"><li><a href="/folio/">Folio</a></li><li><a href="/folio/#pricing">Pricing</a></li><li><a href="/slate/">Slate</a></li><li><a href="/pass/">Pass</a></li><li><a href="/about/">About</a></li></ul></nav>
   <div class="nav__right"><a href="tel:+918369446985" class="nav__phone">+91 8369446985</a><a href="https://wa.me/918369446985?text=Hi%2C%20I%27d%20like%20a%20Folio%20demo%20for%20my%20hotel." target="_blank" rel="noopener" class="nav__cta"><svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Z"/></svg>Request Demo</a></div>
 </div></header>
@@ -191,6 +196,7 @@ a{color:inherit;text-decoration:none;}
         <tr><td>Overdue flag</td><td>A tab unpaid past three days marks itself visually, so nothing ages quietly.</td></tr>
         <tr><td>Tab states</td><td>Open, due, settled, written off — each visually distinct on the board.</td></tr>
         <tr><td>Duplicate protection</td><td>A room can't accidentally end up with two open tabs.</td></tr>
+        <tr><td>Closing check</td><td>Closing a tab with food not billed or money not received shows a warning with the amount first.</td></tr>
       </tbody></table>
     </div>
 
@@ -198,7 +204,7 @@ a{color:inherit;text-decoration:none;}
       <div class="fgroup__head"><span class="fgroup__num">02</span><h3 class="fgroup__title">Billing</h3></div>
       <table class="ftable"><tbody>
         <tr><td>Consolidated bill</td><td>One bill across a date range with optional discount and notes. Preview before printing.</td></tr>
-        <tr><td>Two copies</td><td>Customer copy shows items and totals; hotel copy shows cost against selling price per source, so you see the margin. Either copy can be switched off.</td></tr>
+        <tr><td>Two copies</td><td>Customer copy shows items and totals; hotel copy shows cost against selling price per source, so you see the margin. Either copy can be switched off, or the customer copy printed twice so the hotel keeps one.</td></tr>
         <tr><td>Print options</td><td>Print both copies, customer only, hotel only, or share to WhatsApp.</td></tr>
         <tr><td>Bill numbering</td><td>Sequential with your own prefix and separator. Runs on without a break by default, or restarts each month, financial year or calendar year. Kept within the 16-character GST limit.</td></tr>
         <tr><td>UPI QR</td><td>Customer and combined bills can carry a scan-to-pay QR for the balance due, for any UPI app. Left off once a bill is fully paid.</td></tr>
@@ -234,7 +240,9 @@ a{color:inherit;text-decoration:none;}
         <tr><td>Partner restaurants</td><td>Add the restaurants you source from, with address, phone and display order.</td></tr>
         <tr><td>Menu items</td><td>Source, cost price, selling price, unit (half, full, plate, pieces), category, GST rate and availability.</td></tr>
         <tr><td>Unit disambiguation</td><td>Two items with the same name are shown distinctly by unit, so staff never pick the wrong one.</td></tr>
-        <tr><td>CSV / TSV import</td><td>Import your menu from any spreadsheet, with column mapping and a preview. Unknown restaurant names are created for you.</td></tr>
+        <tr><td>Menu to Excel and back</td><td>Save the whole menu to Excel, correct prices there, and import it again. Items you already have are updated.</td></tr>
+        <tr><td>Move or swap many items</td><td>Move ticked items to another restaurant, or swap two whole groups, and correct past orders and reports with them.</td></tr>
+        <tr><td>Excel or CSV import</td><td>Import your menu from any spreadsheet. Folio shows what will change before anything is saved, and creates restaurant names it does not know.</td></tr>
         <tr><td>Inventory items</td><td>Stock levels, minimum thresholds, cost per unit and category.</td></tr>
         <tr><td>Stock transactions</td><td>Purchases, usage and adjustments, with vendor recorded.</td></tr>
         <tr><td>Recipe linking</td><td>Link a menu item to an inventory item so stock deducts automatically when it sells.</td></tr>
@@ -260,7 +268,7 @@ a{color:inherit;text-decoration:none;}
       <div class="fgroup__head"><span class="fgroup__num">06</span><h3 class="fgroup__title">Security &amp; Data</h3></div>
       <table class="ftable"><tbody>
         <tr><td>Database encryption</td><td>AES-256-CBC with the key derived from the machine itself — copy the file to another PC and it's unreadable.</td></tr>
-        <tr><td>Manager PIN</td><td>4–8 digits, stored as a salted PBKDF2-SHA256 hash (200,000 iterations), guarding day close and factory reset.</td></tr>
+        <tr><td>Manager PIN</td><td>4–8 digits, stored as a salted PBKDF2-SHA256 hash (200,000 iterations), guarding refunds, write-offs, bill corrections, day close and factory reset.</td></tr>
         <tr><td>Hourly backups</td><td>48 retained — two full days of history — stored outside the install folder so updates never touch them.</td></tr>
         <tr><td>Automatic recovery</td><td>If the database is damaged, Folio finds the newest good backup and restores it on startup, keeping the damaged file aside.</td></tr>
         <tr><td>Licensing</td><td>Hardware-bound licence key, verified offline. Online revocation and extension checked periodically.</td></tr>
@@ -340,7 +348,8 @@ a{color:inherit;text-decoration:none;}
   <div class="cta__contact"><a href="tel:+918369446985">+91 8369446985</a><a href="mailto:tech@tbbn.in">tech@tbbn.in</a></div>
 </div></section>
 <footer class="footer"><div class="container footer__inner">
-  <span class="footer__text">© 2026 THE BINARY BRAIN NETWORK — A TBBN DIVISION</span>
+  <a class="footer__logo" href="https://tbbn.in" target="_blank" rel="noopener"><img src="/assets/brand/tbbn-logo-white.svg" alt="The Big Brand Network" width="134" height="56" loading="lazy"></a>
+    <span class="footer__text">© 2026 THE BINARY BRAIN NETWORK — A TBBN DIVISION</span>
   <div class="footer__links">
     <a href="/">TBN HOME</a><a href="/folio/">FOLIO</a><a href="/pass/">PASS</a><a href="/slate/">SLATE</a><a href="/pricing/">PRICING</a><a href="/download/">DOWNLOAD</a>
     <a href="/custom-software/">CUSTOM</a><a href="/compare/">COMPARE</a><a href="/blog/">BLOG</a><a href="/glossary/">GLOSSARY</a><a href="/tools/">TOOLS</a><a href="/about/">ABOUT</a><a href="/privacy/">PRIVACY</a><a href="/terms/">TERMS</a>

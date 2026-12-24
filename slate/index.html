@@ -19,15 +19,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta property="og:description" content="Front desk, bookings, folios, housekeeping, C-Form, GSTR-1 and Tally export — offline-first, your data on your hardware.">
 <meta property="og:url" content="https://tbn.tbbn.in/slate/">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://tbn.tbbn.in/og-slate.svg">
+<meta property="og:image" content="https://tbn.tbbn.in/og-slate.png">
+<meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Slate, hotel management software for Windows, Linux and Android">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Slate — Hotel Management Software for Indian Properties">
 <meta name="twitter:description" content="Front desk, bookings, folios, housekeeping, C-Form, payroll — offline-first PMS built for Indian hotels.">
-<meta name="twitter:image" content="https://tbn.tbbn.in/og-slate.svg">
+<meta name="twitter:image" content="https://tbn.tbbn.in/og-slate.png">
 <meta name="theme-color" content="#0E1015">
 <link rel="icon" type="image/svg+xml" href="/slate-icon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -411,7 +414,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <header class="nav">
   <div class="container nav__inner">
-    <a href="/" class="nav__brand"><span class="nav__brand-mark">TBN</span><span class="nav__brand-name">The Binary Brain Network <span>/ Slate</span></span></a>
+    <a href="/" class="nav__brand"><img class="nav__brand-logo" src="/assets/brand/tbbn-short-white.svg" alt="TBBN" width="72" height="26"><span class="nav__brand-name">The Binary Brain Network <span>/ Slate</span></span></a>
     <nav aria-label="Primary"><ul class="nav__links">
       <li><a href="#features">Features</a></li>
       <li><a href="/slate/features/">Full Spec</a></li>
@@ -559,6 +562,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <ul class="cap-list">
             <li><strong>Rate plans</strong> and <strong>seasons</strong> — set once, applied automatically</li>
             <li><strong>Per-date rate calendar</strong> with a full rate grid and preview before publishing</li>
+            <li><strong>Price by number of guests</strong> — less for a single guest, more for each extra adult or child</li>
+            <li><strong>Lowest and highest rate</strong> on each plan, so a mistyped price stands out</li>
+            <li><strong>Stay rules</strong> — minimum and maximum stay, closed to arrival or departure</li>
             <li><strong>Live rate quote</strong> per room and per date range</li>
             <li><strong>Occupancy forecast</strong> based on confirmed bookings</li>
             <li><strong>Revenue reporting</strong> by source, with ADR and RevPAR</li>
@@ -574,6 +580,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <li><strong>Discounts with an approval threshold</strong> — above your set percentage, it needs a manager</li>
             <li><strong>Charge voids</strong> with reason and actor logged; nothing is silently overwritten</li>
             <li><strong>UPI payment QR printed on the bill</strong> — guest scans, pays, done</li>
+            <li><strong>FSSAI number</strong> printed with your GSTIN</li>
             <li><strong>Branded PDF invoices</strong> — your logo, header, footer, terms, bank details and accent colour</li>
             <li><strong>Email the invoice</strong> from your own mailbox — connect your SMTP in Settings, no file editing</li>
             <li><strong>Billing register</strong> with sequential numbering and a configurable prefix</li>
@@ -588,6 +595,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <li><strong>VIP flags</strong> and <strong>blacklist</strong> — so the whole team sees the same context</li>
             <li><strong>Internal notes</strong> per guest, invisible to the guest</li>
             <li><strong>ID and photo capture</strong> — camera, file upload, or a Windows flatbed scanner</li>
+            <li><strong>IDs that fill themselves in</strong> — photograph an Aadhaar card, passport, driving licence or voter ID and check the details</li>
+            <li><strong>Guest ID register</strong> — found by name, phone, room or date; staff ask and the owner approves before a file leaves Slate</li>
             <li><strong>Guest segments</strong> for reporting and follow-up</li>
             <li><strong>Pre-arrival check-in</strong> — send a link, the guest fills their details, your desk reviews and applies it</li>
           </ul>
@@ -613,6 +622,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <ul class="cap-list">
             <li><strong>C-Form / FRRO register</strong> for foreign guests — auto-populated from check-in</li>
             <li><strong>Passport and visa scans attached</strong>, guest photo printed on the Form C</li>
+            <li><strong>24-hour C-Form clock</strong> — amber 12 hours after arrival, red at 24</li>
             <li><strong>CSV export</strong> for FRRO submission, with submission tracking</li>
             <li><strong>GSTR-1 export</strong> — your return data, straight out of the app</li>
             <li><strong>Tally XML export</strong> — hand your accountant a file, not a shoebox</li>
@@ -631,7 +641,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <li><strong>Payroll</strong> computed from attendance, salary type and advances</li>
             <li><strong>Salary advances</strong> with deduction tracking</li>
             <li><strong>F&amp;B / room-service module</strong> — menu, orders, kitchen tickets, settle straight to the guest folio</li>
-            <li><strong>Bulk menu import</strong> and an F&amp;B sales summary</li>
+            <li><strong>Nothing missed at checkout</strong> — food still open on a room is shown before the bill is made</li>
+            <li><strong>Menu to and from Excel</strong> and an F&amp;B sales summary</li>
             <li><strong>Inventory and laundry</strong> — stock issues and returns, laundry cycles, and reports on stock, items at the laundry, laundry spend and losses</li>
             <li><strong>WhatsApp alerts</strong> — seven alert types the owner can switch on or off individually</li>
           </ul>
@@ -645,7 +656,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <li><strong>Exceptions list</strong> — what needs a decision, surfaced instead of buried</li>
             <li><strong>Flash report</strong> for a fast read on the day so far</li>
             <li><strong>No-show tracking</strong></li>
-            <li><strong>Night audit</strong> — closes the business day, posts room rent, marks no-shows and snapshots the day; catches up on up to 31 missed days</li>
+            <li><strong>Night audit</strong> — a manager confirms it, or it runs by itself; it posts room rent, marks no-shows and snapshots the day; catches up on up to 31 missed days</li>
             <li><strong>Shift handover</strong> with cash reconciliation</li>
             <li><strong>Sixteen reports</strong> — day sheet, arrivals &amp; departures, shift handover, outstanding dues, night audit, revenue, F&amp;B sales, occupancy, occupancy forecast, income vs expenses, channel analysis, housekeeping output, no-shows &amp; cancellations, GST, GSTR-1 &amp; Tally, and the audit log</li>
           </ul>
@@ -774,8 +785,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <div class="container">
       <div class="section-head">
         <div class="section-tag">On The Roadmap</div>
-        <h2 class="section-title">What's built but not switched on yet.</h2>
-        <p class="section-sub">We'd rather tell you what's coming than let you find out it isn't here. These are finished or near-finished, and waiting on something other than code.</p>
+        <h2 class="section-title">What's coming next.</h2>
+        <p class="section-sub">We'd rather tell you what's coming than let you find out it isn't here. None of these is part of Slate today.</p>
       </div>
       <div class="roadmap">
         <div class="roadmap__label">Coming Soon</div>
@@ -786,7 +797,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           </div>
           <div class="roadmap__item">
             <h3 class="roadmap__item-title">Owner dashboard</h3>
-            <p class="roadmap__item-desc">A read-only mobile dashboard for revenue, occupancy, expenses and staff — so an owner can watch the property without touching the front desk or exposing the guest database. Built and rolling out shortly.</p>
+            <p class="roadmap__item-desc">A read-only mobile dashboard for revenue, occupancy, expenses and staff — so an owner can watch the property without touching the front desk or exposing the guest database. In development.</p>
           </div>
         </div>
         <p class="roadmap__foot">One thing worth knowing up front: the Windows installer isn't code-signed yet, so Windows may show a "publisher unknown" warning the first time you run it. It's safe to proceed — and we're sorting the certificate. The Linux AppImage and the Android app install without that warning.</p>
@@ -895,7 +906,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <h2 class="section-title">Before you decide, read these.</h2>
         <p class="section-sub">Practical guides from the team that builds Slate — including where it is the wrong fit.</p>
       </div>
-      <div class="guide-links"><a href="/blog/best-hotel-management-software-small-hotels-india/"><span>Hotels</span>Best Hotel Management Software for Small Hotels in India: How to Choose</a><a href="/blog/c-form-form-iii-foreign-guests-hotels-guide/"><span>Hotels</span>C-Form (Form-III) for Foreign Guests: A Hotel Compliance Guide for 2026</a><a href="/blog/gst-on-hotel-rooms-2026/"><span>Hotels</span>GST on Hotel Rooms in 2026: 5% and 18% Explained After GST 2.0</a><a href="/blog/night-audit-explained-small-hotels/"><span>Hotels</span>Night Audit Explained for Small Hotels: What It Does and How to Run It</a><a href="/blog/per-room-vs-flat-hotel-software-pricing/"><span>Hotels</span>Per-Room vs Flat Pricing for Hotel Software: A Five-Year Cost Comparison</a><a href="/blog/do-small-hotels-need-channel-manager/"><span>Hotels</span>Do Small Hotels Need a Channel Manager? An Honest Answer</a><a href="/blog/group-bookings-master-folio/"><span>Hotels</span>Group Bookings and the Master Folio: How Hotels Should Bill Groups</a><a href="/blog/hourly-hotel-stays-pricing-billing/"><span>Hotels</span>Hourly Hotel Stays: How to Price, Sell and Bill Short Stays</a><a href="/blog/gstr-1-tally-export-hotels/"><span>Hotels</span>GSTR-1 and Tally Export for Hotels: Getting Clean Data to Your Accountant</a></div>
+      <div class="guide-links"><a href="/blog/hotel-guest-id-proof-collection-storage/"><span>Hotels</span>Guest ID Proof at Hotels: What to Collect, How to Store It</a><a href="/blog/hotel-room-rates-extra-person-child-charges/"><span>Hotels</span>Extra Person and Child Charges: Setting Hotel Room Rates by Guest</a><a href="/blog/hotel-software-data-backup-guide/"><span>Hotels</span>Hotel Data Backup: What Happens When the Reception PC Dies</a><a href="/blog/best-hotel-management-software-small-hotels-india/"><span>Hotels</span>Best Hotel Management Software for Small Hotels in India: How to Choose</a><a href="/blog/c-form-form-iii-foreign-guests-hotels-guide/"><span>Hotels</span>C-Form (Form-III) for Foreign Guests: A Hotel Compliance Guide for 2026</a><a href="/blog/gst-on-hotel-rooms-2026/"><span>Hotels</span>GST on Hotel Rooms in 2026: 5% and 18% Explained After GST 2.0</a><a href="/blog/night-audit-explained-small-hotels/"><span>Hotels</span>Night Audit Explained for Small Hotels: What It Does and How to Run It</a><a href="/blog/per-room-vs-flat-hotel-software-pricing/"><span>Hotels</span>Per-Room vs Flat Pricing for Hotel Software: A Five-Year Cost Comparison</a><a href="/blog/do-small-hotels-need-channel-manager/"><span>Hotels</span>Do Small Hotels Need a Channel Manager? An Honest Answer</a><a href="/blog/group-bookings-master-folio/"><span>Hotels</span>Group Bookings and the Master Folio: How Hotels Should Bill Groups</a><a href="/blog/hourly-hotel-stays-pricing-billing/"><span>Hotels</span>Hourly Hotel Stays: How to Price, Sell and Bill Short Stays</a><a href="/blog/gstr-1-tally-export-hotels/"><span>Hotels</span>GSTR-1 and Tally Export for Hotels: Getting Clean Data to Your Accountant</a></div>
     </div>
   </section>
 
@@ -930,8 +941,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <details class="faq-item"><summary>What happens if the front-desk PC dies?</summary>
           <div class="faq-item__body">Backups run automatically every day, 30 are retained, and they're taken using a method that's safe to run while the system is live — so a backup is never a half-written file. Restoring is staged rather than destructive: Slate keeps the database it replaced, so even a bad restore is recoverable. You can also download any backup from the app to keep a copy off the machine.</div>
         </details>
-        <details class="faq-item"><summary>Is guest data safe if I turn on cloud sync?</summary>
-          <div class="faq-item__body">Guest ID numbers, ID photos and C-Form entries are <strong>never</strong> part of cloud sync. Only bookings, bills and expenses sync, and only if you enable it. Cloud backup is separate and also your choice: it puts an encrypted copy, guest IDs included, in your hotel's own Google Drive, OneDrive or Dropbox. We also actively refuse to store card data anywhere in the system.</div>
+        <details class="faq-item"><summary>Is guest data safe if I turn on cloud backup?</summary>
+          <div class="faq-item__body">Cloud backup is your choice and is off until you set it up. It puts a copy, guest IDs included, in your hotel's own Google Drive, OneDrive or Dropbox folder. The copy is <strong>encrypted on your computer</strong> before it is written there, and it opens with a recovery code that you keep. We also actively refuse to store card data anywhere in the system.</div>
         </details>
         <details class="faq-item"><summary>How many rooms is Slate designed for?</summary>
           <div class="faq-item__body">Boutique to mid-range — roughly 5 to 100 rooms. Below that it may be more than you need; look at <a href="/folio/for-guest-houses/">Folio for guest houses</a> instead. Above that, talk to us about your specific setup.</div>
@@ -989,6 +1000,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <footer class="footer">
   <div class="container footer__inner">
+    <a class="footer__logo" href="https://tbbn.in" target="_blank" rel="noopener"><img src="/assets/brand/tbbn-logo-white.svg" alt="The Big Brand Network" width="134" height="56" loading="lazy"></a>
     <span class="footer__text">© 2026 THE BINARY BRAIN NETWORK — A TBBN DIVISION</span>
     <div class="footer__links">
       <a href="/">TBN HOME</a><a href="/folio/">FOLIO</a><a href="/pass/">PASS</a>

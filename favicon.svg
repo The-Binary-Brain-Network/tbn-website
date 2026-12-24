@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" fill="#0E1015"/>
-  <rect x="3" y="3" width="26" height="26" fill="none" stroke="#E8A33D" stroke-width="1.5"/>
-  <text x="16" y="21" font-family="'Space Mono', monospace" font-size="10" font-weight="700" fill="#E8A33D" text-anchor="middle" letter-spacing="0.5">TBN</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#161313"/><polygon fill="#FF0000" transform="translate(-20.5 -45.9) scale(.94)" points="39.11 62.95 39.11 111.87 49.99 100.42 72.65 112.72 39.11 62.95"/></svg>

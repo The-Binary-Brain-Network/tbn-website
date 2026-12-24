@@ -23,6 +23,7 @@ STALE = [
     (r'[Ll]oyalty points are on (?:our|the) roadmap', 'Pass loyalty shipped in 1.1'),
     (r'Pass[^.<]{0,40}(?:key on WhatsApp|issue the trial key)', 'the Pass trial starts in the app'),
     (r'In Restaurant Trials|Pass · In trials', 'Pass is publicly available'),
+    (r'<td>Optional cloud sync|turn on cloud sync', 'Slate cloud sync is switched off in released builds'),
 ]
 
 sys.path.insert(0, os.path.join(ROOT, 'scripts'))

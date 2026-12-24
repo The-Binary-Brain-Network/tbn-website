@@ -97,18 +97,21 @@ def faq_html(faqs):
         for q, a in faqs) + '\n</div>'
 
 # WhatsApp and Facebook only show PNG or JPG share pictures, and want the size stated.
-OG_EXTRA = {'/og-pass.png': ''.join('\n<meta property="og:image:%s" content="%s">' % kv for kv in (
-    ('type', 'image/png'),
-    ('width', '1200'),
-    ('height', '630'),
-    ('alt', 'Pass, restaurant billing and management software for Windows, Linux and Android'),
-))}
+OG_ALT = {
+    '/og-tbn.png': 'The Binary Brain Network: hotel and restaurant software for India',
+    '/og-folio.png': 'Folio, room-service ordering and billing for hotels',
+    '/og-pass.png': 'Pass, restaurant billing and management software for Windows, Linux and Android',
+    '/og-slate.png': 'Slate, hotel management software for Windows, Linux and Android',
+}
+OG_EXTRA = {img: ''.join('\n<meta property="og:image:%s" content="%s">' % kv for kv in (
+    ('type', 'image/png'), ('width', '1200'), ('height', '630'), ('alt', alt))) for img, alt in OG_ALT.items()}
 
 # Pages about one product carry that product's icon in the browser tab.
-PAGE_ICONS = {'/pass/terms/': '/pass-icon.svg', '/restaurant-billing-software-free-download/': '/pass-icon.svg'}
+PAGE_ICONS = {'/pass/terms/': '/pass-icon.svg', '/restaurant-billing-software-free-download/': '/pass-icon.svg',
+              '/hotel-billing-software-free-download/': '/folio-icon.svg', '/hotel-management-software-free-download/': '/slate-icon.svg'}
 
 def page(*, path, title, description, body, crumbs, schema=(), section_label='',
-         og_image='/og-tbn.svg', og_type='website', wa_text=None, cta_label='WhatsApp',
+         og_image='/og-tbn.png', og_type='website', wa_text=None, cta_label='WhatsApp',
          extra_css=(), robots='index, follow, max-snippet:-1, max-image-preview:large',
          nav_links=None, final_cta=True):
     url = SITE + path
@@ -153,6 +156,7 @@ def page(*, path, title, description, body, crumbs, schema=(), section_label='',
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0E1015">
 <link rel="icon" type="image/svg+xml" href="{icon}">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="TBN Blog" href="/blog/feed.xml">
 {schema}
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -164,7 +168,7 @@ def page(*, path, title, description, body, crumbs, schema=(), section_label='',
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id={gtm_id}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="grid-texture"></div>
 <header class="nav"><div class="container nav__inner">
-  <a href="/" class="nav__brand"><span class="nav__brand-mark">TBN</span><span class="nav__brand-name">The Binary Brain Network <span>/ {label}</span></span></a>
+  <a href="/" class="nav__brand"><img class="nav__brand-logo" src="/assets/brand/tbbn-short-white.svg" alt="TBBN" width="72" height="26"><span class="nav__brand-name">The Binary Brain Network <span>/ {label}</span></span></a>
   <nav><ul class="nav__links">{nav}</ul></nav>
   <div class="nav__right"><a href="tel:{tel}" class="nav__phone">{phone}</a><a href="{wa}" target="_blank" rel="noopener" class="nav__cta">{wa_icon}{cta_label}</a></div>
 </div></header>
@@ -178,6 +182,7 @@ def page(*, path, title, description, body, crumbs, schema=(), section_label='',
 </div></div>
 {cta}
 <footer class="footer"><div class="container footer__inner">
+  <a class="footer__logo" href="https://tbbn.in" target="_blank" rel="noopener"><img src="/assets/brand/tbbn-logo-white.svg" alt="The Big Brand Network" width="134" height="56" loading="lazy"></a>
   <span class="footer__text">© 2026 THE BINARY BRAIN NETWORK — A TBBN DIVISION</span>
   <div class="footer__links">{footer}<a href="tel:{tel}">{phone}</a><a href="mailto:{email}">{email_up}</a></div>
 </div></footer>

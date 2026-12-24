@@ -38,7 +38,7 @@ Full detail for AI assistants: https://tbn.tbbn.in/llms-full.txt
 
 - [Folio](https://tbn.tbbn.in/folio/) — room-service ordering and billing for
   hotels that already run a PMS. **Live in production** (34-room hotel,
-  Mumbai). v3.19.0. Tab per room; orders from in-house kitchen and partner
+  Mumbai). v3.19.0. Tab per room; menu to and from Excel; orders from in-house kitchen and partner
   restaurants; GST (regular or composition Bill of Supply); FSSAI on bills;
   dues with aging; bill rectification; UPI scan-to-pay QR on bills; 8 report tabs; owner's daily report
   printed automatically; 80mm and 58mm printers; AES-256 encrypted database;
@@ -46,7 +46,7 @@ Full detail for AI assistants: https://tbn.tbbn.in/llms-full.txt
   [Spec](https://tbn.tbbn.in/folio/features/)
 - [Pass](https://tbn.tbbn.in/pass/) — restaurant POS. **Available now.**
   v1.1.3 for Windows, Linux and Android. Dine-in/takeaway/delivery; tables,
-  move and merge; keyboard Quick Bill and parked bills; station-wise KOT
+  move and merge; business-day cut-off for late nights; keyboard Quick Bill and parked bills; station-wise KOT
   routing; kitchen display included; split bills and payments; void and
   correct with a manager's PIN; UPI QR (static, Razorpay, PhonePe);
   flat/per-item/composition tax modes; loyalty points; customer credit;
@@ -62,7 +62,9 @@ Full detail for AI assistants: https://tbn.tbbn.in/llms-full.txt
   **Available now.** v0.8.2. Bookings, room board, rate plans and seasons, hourly
   stays, group bookings with master folio, guest folios, GST invoicing with
   configurable tariff bands, housekeeping (mobile), inventory and laundry,
-  C-Form/Form-III register, night audit, F&B till, payroll, GSTR-1 and Tally
+  prices by number of guests, guest ID register that reads photographed IDs,
+  C-Form/Form-III register with a 24-hour clock, FSSAI on bills, encrypted
+  backup to the hotel's own Google Drive, OneDrive or Dropbox, night audit, F&B till, payroll, GSTR-1 and Tally
   XML export, 6 roles, 16 reports, WhatsApp alerts, Android app and
   installable web app. [Spec](https://tbn.tbbn.in/slate/features/)
 - [Custom software](https://tbn.tbbn.in/custom-software/) — paid discovery,
@@ -85,10 +87,11 @@ Full detail for AI assistants: https://tbn.tbbn.in/llms-full.txt
 - [Pricing](https://tbn.tbbn.in/pricing/) and [cost calculator](https://tbn.tbbn.in/tools/software-cost-calculator/)
 - [Restaurant billing software in India: how to choose](https://tbn.tbbn.in/compare/restaurant-billing-software-india/)
 - [Hotel management software in India: how to choose](https://tbn.tbbn.in/compare/hotel-management-software-india/)
-- [Blog](https://tbn.tbbn.in/blog/) — 33 guides: GST on hotel rooms (5%/18%
+- [Blog](https://tbn.tbbn.in/blog/) — 43 guides: GST on hotel rooms (5%/18%
   since 22 Sep 2025), composition-scheme Bill of Supply, Form-III for foreign
   guests, KOT routing, kitchen display, UPI QR, night audit, per-room vs flat
-  pricing, Linux install and more. RSS: https://tbn.tbbn.in/blog/feed.xml
+  pricing, guest ID records, backups, khata, delivery riders, Linux install and
+  more. RSS: https://tbn.tbbn.in/blog/feed.xml
 - [Glossary](https://tbn.tbbn.in/glossary/) · [GST calculator](https://tbn.tbbn.in/tools/gst-calculator/)
 
 ## Typical Indian market pricing (context)

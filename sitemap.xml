@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tbn.tbbn.in/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -15,10 +15,10 @@
   </url>
   <url>
     <loc>https://tbn.tbbn.in/folio/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
-    <image:image><image:loc>https://tbn.tbbn.in/og-folio.svg</image:loc></image:image>
+    <image:image><image:loc>https://tbn.tbbn.in/og-folio.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://tbn.tbbn.in/hotel-billing-software-free-download/</loc>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://tbn.tbbn.in/pass/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image><image:loc>https://tbn.tbbn.in/og-pass.png</image:loc></image:image>
@@ -56,7 +56,7 @@
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
-    <image:image><image:loc>https://tbn.tbbn.in/og-slate.svg</image:loc></image:image>
+    <image:image><image:loc>https://tbn.tbbn.in/og-slate.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://tbn.tbbn.in/compare/</loc>
@@ -84,31 +84,37 @@
   </url>
   <url>
     <loc>https://tbn.tbbn.in/folio/features/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://tbn.tbbn.in/pass/features/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://tbn.tbbn.in/slate/features/</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://tbn.tbbn.in/blog/</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://tbn.tbbn.in/blog/58mm-vs-80mm-thermal-printer/</loc>
     <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://tbn.tbbn.in/blog/android-restaurant-billing-app-phone-bluetooth-printer/</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -149,6 +155,12 @@
     <priority>0.75</priority>
   </url>
   <url>
+    <loc>https://tbn.tbbn.in/blog/customer-credit-khata-restaurants/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
     <loc>https://tbn.tbbn.in/blog/day-close-cash-reconciliation-guide/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -163,6 +175,12 @@
   <url>
     <loc>https://tbn.tbbn.in/blog/ezee-hotelogix-alternatives-small-hotels/</loc>
     <lastmod>2026-10-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://tbn.tbbn.in/blog/fast-restaurant-billing-item-codes-keyboard/</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -197,14 +215,44 @@
     <priority>0.75</priority>
   </url>
   <url>
+    <loc>https://tbn.tbbn.in/blog/hotel-corporate-credit-bills-dues-ageing/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://tbn.tbbn.in/blog/hotel-guest-id-proof-collection-storage/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
     <loc>https://tbn.tbbn.in/blog/hotel-housekeeping-room-status-workflow/</loc>
     <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
+    <loc>https://tbn.tbbn.in/blog/hotel-room-rates-extra-person-child-charges/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
     <loc>https://tbn.tbbn.in/blog/hotel-room-service-billing-setup-guide/</loc>
     <lastmod>2026-06-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://tbn.tbbn.in/blog/hotel-software-data-backup-guide/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://tbn.tbbn.in/blog/hotel-without-kitchen-partner-restaurant-food/</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -234,7 +282,7 @@
   </url>
   <url>
     <loc>https://tbn.tbbn.in/blog/night-audit-explained-small-hotels/</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -271,6 +319,18 @@
   <url>
     <loc>https://tbn.tbbn.in/blog/restaurant-billing-software-cost-india/</loc>
     <lastmod>2026-10-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://tbn.tbbn.in/blog/restaurant-complimentary-nc-kot-discount-control/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://tbn.tbbn.in/blog/restaurant-own-delivery-riders-cash-on-delivery/</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>

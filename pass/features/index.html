@@ -19,6 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0E1015">
 <link rel="icon" type="image/svg+xml" href="/pass-icon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -117,7 +118,7 @@ a{color:inherit;text-decoration:none;}
  "name": "Pass — Complete Feature List & Technical Specification | TBN",
  "description": "Every feature in Pass, the restaurant management and billing system — orders, kitchen display, billing, multi-outlet, inventory, staff, reports — plus the full technical specification.",
  "inLanguage": "en-IN",
- "dateModified": "2026-12-23",
+ "dateModified": "2026-12-25",
  "isPartOf": {
   "@id": "https://tbn.tbbn.in/#website"
  },
@@ -157,7 +158,7 @@ a{color:inherit;text-decoration:none;}
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TFBHC2VR" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="grid-texture"></div>
 <header class="nav"><div class="container nav__inner">
-  <a href="/" class="nav__brand"><span class="nav__brand-mark">TBN</span><span class="nav__brand-name">The Binary Brain Network <span>/ Pass Spec</span></span></a>
+  <a href="/" class="nav__brand"><img class="nav__brand-logo" src="/assets/brand/tbbn-short-white.svg" alt="TBBN" width="72" height="26"><span class="nav__brand-name">The Binary Brain Network <span>/ Pass Spec</span></span></a>
   <nav><ul class="nav__links"><li><a href="/pass/">Pass</a></li><li><a href="/pass/#pricing">Pricing</a></li><li><a href="/folio/">Folio</a></li><li><a href="/slate/">Slate</a></li><li><a href="/about/">About</a></li></ul></nav>
   <div class="nav__right"><a href="tel:+918369446985" class="nav__phone">+91 8369446985</a><a href="https://wa.me/918369446985?text=Hi%2C%20I%27d%20like%20a%20Pass%20demo%20for%20my%20restaurant." target="_blank" rel="noopener" class="nav__cta"><svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Z"/></svg>Request Demo</a></div>
 </div></header>
@@ -188,12 +189,13 @@ a{color:inherit;text-decoration:none;}
       <table class="ftable"><tbody>
         <tr><td>Order types</td><td>Dine-in, takeaway and delivery, all from one screen with no mode-switching ceremony.</td></tr>
         <tr><td>Table floor plan</td><td>Visual layout with sections — AC Room, Garden, Rooftop — and colour-coded status: available, occupied, reserved, cleaning.</td></tr>
-        <tr><td>Quick Bill</td><td>Make a whole bill from the keyboard — search by item name or type an item code.</td></tr>
+        <tr><td>Quick Bill</td><td>Make a whole bill from the keyboard: waiter number, table, item code, quantity. The dish shows as you type its code, and Enter twice prints the bill.</td></tr>
         <tr><td>Park a bill</td><td>Hold a half-made bill, serve the next customer, then pick it up again.</td></tr>
         <tr><td>Waiter view</td><td>A simpler screen for waiters, with tables assigned to one or more of them.</td></tr>
+        <tr><td>Several waiters on one table</td><td>A table can have more than one waiter. Each bill counts for the waiter whose number is typed on it.</td></tr>
         <tr><td>Move or merge tables</td><td>Move a whole table or only chosen items, or combine several tables onto one bill.</td></tr>
         <tr><td>Table bookings</td><td>Take reservations and send the confirmation on WhatsApp. Optional — switch it on in Settings.</td></tr>
-        <tr><td>Own delivery</td><td>Assign your own riders and track cash on delivery. Optional — switch it on in Settings.</td></tr>
+        <tr><td>Own delivery</td><td>Type a caller's number to bring up their address and last orders, assign your own rider, and track cash on delivery until it is handed in. Optional — switch it on in Settings.</td></tr>
         <tr><td>Cancel with reason</td><td>Cancellations are recorded with a reason, not silently deleted.</td></tr>
         <tr><td>Order status</td><td>Placed → KOT sent → preparing → ready → served → billed.</td></tr>
         <tr><td>Order numbering</td><td>Auto-generated and dated, so every order is traceable.</td></tr>
@@ -228,10 +230,11 @@ a{color:inherit;text-decoration:none;}
         <tr><td>PhonePe QR</td><td>Dynamic QR with the payment status checked automatically.</td></tr>
         <tr><td>Cash change calculator</td><td>Colour-coded so the cashier reads it at a glance.</td></tr>
         <tr><td>Void and correct</td><td>Void a paid bill with a reason and a manager's PIN, or correct it with the original kept. Reprint any bill.</td></tr>
-        <tr><td>No-charge items</td><td>Mark complimentary dishes as NC so they reach the kitchen but not the total.</td></tr>
+        <tr><td>No-charge items</td><td>Mark a dish, or a whole order, as NC with a reason: staff meal, owner or guest, complaint, tasting. The kitchen sees it, the bill shows zero, and Day Close lists it with its value.</td></tr>
         <tr><td>Discounts</td><td>Flat or percentage. Set a limit per role; above it, Pass asks for a manager's PIN.</td></tr>
         <tr><td>Bill numbering</td><td>Year, month and a running serial that restarts each month (for example 26120001), with a separate series per outlet.</td></tr>
         <tr><td>Auto-print on payment</td><td>Optional — the bill prints itself the moment payment lands.</td></tr>
+        <tr><td>Print without asking</td><td>For a busy counter, bills can print straight away without asking cash, UPI or card.</td></tr>
         <tr><td>Bill design</td><td>Your logo, up to three phone numbers and adjustable margins.</td></tr>
       </tbody></table>
     </div>
@@ -247,6 +250,8 @@ a{color:inherit;text-decoration:none;}
         <tr><td>Per-item tax rate</td><td>0%, 5%, 12% or 18% set per item where the slabs differ.</td></tr>
         <tr><td>Specials and open prices</td><td>Mark today's special, or let the cashier type the price for items that vary.</td></tr>
         <tr><td>Availability toggle</td><td>Mark an item sold out in one tap. It returns to available the next day.</td></tr>
+        <tr><td>Item codes</td><td>Every dish and size can have a number for fast billing. Pass gives them out if your menu has none.</td></tr>
+        <tr><td>Delete in bulk</td><td>Delete several dishes or whole categories at once. Old bills keep their names.</td></tr>
         <tr><td>Excel import</td><td>Bulk-import your menu from a spreadsheet, with a downloadable template.</td></tr>
         <tr><td>Import from a photo</td><td>Read a photo of your printed menu (JPG, PNG, WebP) entirely on the machine — no internet, no API key, no per-use cost. Every item lands on a review screen to correct before anything is saved.</td></tr>
       </tbody></table>
@@ -283,7 +288,7 @@ a{color:inherit;text-decoration:none;}
       <div class="fgroup__head"><span class="fgroup__num">07</span><h3 class="fgroup__title">Staff &amp; Payroll</h3></div>
       <table class="ftable"><tbody>
         <tr><td>Roles</td><td>Owner, Manager, Cashier and Waiter. Choose what each role can see and do, including which actions need a manager's PIN.</td></tr>
-        <tr><td>PIN login</td><td>A short PIN, no passwords to forget. Waiters can share one button or each have their own PIN.</td></tr>
+        <tr><td>PIN login</td><td>Owner, Cashier, Manager and Waiter buttons, then a short PIN. Waiters can share one button or each have their own PIN.</td></tr>
         <tr><td>Attendance</td><td>Monthly grid with keyboard shortcuts for present, absent, half day and leave, plus check-in tracking.</td></tr>
         <tr><td>Salary sheets</td><td>Computed monthly from attendance, salary type and advances — gross, deductions, net. Exports to Excel.</td></tr>
         <tr><td>Salary advances</td><td>Recorded and deducted automatically at payroll.</td></tr>
@@ -318,6 +323,8 @@ a{color:inherit;text-decoration:none;}
         <tr><td>Daily email report</td><td>The day's summary sent from your own email account, so the owner sees it without opening the app.</td></tr>
         <tr><td>Outlet comparison</td><td>Outlets side by side once you run more than one.</td></tr>
         <tr><td>Day Close</td><td>Count the cash, compare it with the system, print the totals and lock the day. Only the owner or a manager can reopen it.</td></tr>
+        <tr><td>Business-day cut-off</td><td>Open past midnight? Bills made before the time you set count in the evening before, in reports, Day Close and the daily email.</td></tr>
+        <tr><td>Closing time</td><td>Press F10: Pass asks about the day close, prints it, and can shut the computer down.</td></tr>
         <tr><td>Sales per waiter</td><td>What each waiter sold over any period.</td></tr>
         <tr><td>Print</td><td>Every report prints from the app.</td></tr>
         <tr><td>Export</td><td>Sales, items, GST, P&amp;L, expenses and salary to Excel; sales, items, GST and P&amp;L to PDF.</td></tr>
@@ -333,8 +340,10 @@ a{color:inherit;text-decoration:none;}
         <tr><td>Database encryption</td><td>Desktop app. Off until the owner sets a recovery passphrase in Settings.</td></tr>
         <tr><td>Activity log</td><td>Voids, discounts, price changes and other sensitive actions, with who and when.</td></tr>
         <tr><td>Local backups</td><td>At startup and every hour, the last 48 kept. A damaged database is recovered from the newest good backup automatically. You can also back up on demand, choose the folder and restore from Settings.</td></tr>
+        <tr><td>Old months</td><td>The owner can download a month as one zip of reports, bills and a backup, then delete it from the computer.</td></tr>
         <tr><td>Payment secrets</td><td>Gateway keys and the email password stored encrypted, never displayed in the app.</td></tr>
         <tr><td>Auto-updates</td><td>Downloaded in the background, installed on quit — never mid-service. Store versions update through the store.</td></tr>
+        <tr><td>Starts with the computer</td><td>Pass can open full screen when the computer starts, on the screen you choose for that device.</td></tr>
         <tr><td>Licensing</td><td>Signed licence key bound to the computer, verified offline, with revocations checked when online.</td></tr>
         <tr><td>Themes</td><td>Dark and light, switched instantly.</td></tr>
         <tr><td>Guided tour</td><td>An in-app walkthrough on first run, plus a built-in FAQ.</td></tr>
@@ -413,7 +422,8 @@ a{color:inherit;text-decoration:none;}
   <div class="cta__contact"><a href="tel:+918369446985">+91 8369446985</a><a href="mailto:tech@tbbn.in">tech@tbbn.in</a></div>
 </div></section>
 <footer class="footer"><div class="container footer__inner">
-  <span class="footer__text">© 2026 THE BINARY BRAIN NETWORK — A TBBN DIVISION</span>
+  <a class="footer__logo" href="https://tbbn.in" target="_blank" rel="noopener"><img src="/assets/brand/tbbn-logo-white.svg" alt="The Big Brand Network" width="134" height="56" loading="lazy"></a>
+    <span class="footer__text">© 2026 THE BINARY BRAIN NETWORK — A TBBN DIVISION</span>
   <div class="footer__links">
     <a href="/">TBN HOME</a><a href="/folio/">FOLIO</a><a href="/pass/">PASS</a><a href="/slate/">SLATE</a><a href="/pricing/">PRICING</a><a href="/download/">DOWNLOAD</a>
     <a href="/custom-software/">CUSTOM</a><a href="/compare/">COMPARE</a><a href="/blog/">BLOG</a><a href="/glossary/">GLOSSARY</a><a href="/tools/">TOOLS</a><a href="/about/">ABOUT</a><a href="/privacy/">PRIVACY</a><a href="/terms/">TERMS</a>

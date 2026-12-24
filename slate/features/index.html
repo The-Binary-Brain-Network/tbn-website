@@ -11,10 +11,15 @@
 <meta property="og:title" content="Slate — Complete Feature List &amp; Technical Specification">
 <meta property="og:description" content="Every feature and the full technical spec for Slate hotel management.">
 <meta property="og:url" content="https://tbn.tbbn.in/slate/features/">
-<meta property="og:image" content="https://tbn.tbbn.in/og-slate.svg">
+<meta property="og:image" content="https://tbn.tbbn.in/og-slate.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Slate, hotel management software for Windows, Linux and Android">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0E1015">
 <link rel="icon" type="image/svg+xml" href="/slate-icon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -113,7 +118,7 @@ a{color:inherit;text-decoration:none;}
  "name": "Slate — Complete Feature List & Technical Specification | TBN",
  "description": "Every feature in Slate, the hotel management system — bookings, room board, rates, folios, GST invoicing, housekeeping, C-Form, GSTR-1 and Tally export, payroll, night audit and reports — plus the full technical specification.",
  "inLanguage": "en-IN",
- "dateModified": "2026-10-19",
+ "dateModified": "2026-12-25",
  "isPartOf": {
   "@id": "https://tbn.tbbn.in/#website"
  },
@@ -153,7 +158,7 @@ a{color:inherit;text-decoration:none;}
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TFBHC2VR" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="grid-texture"></div>
 <header class="nav"><div class="container nav__inner">
-  <a href="/" class="nav__brand"><span class="nav__brand-mark">TBN</span><span class="nav__brand-name">The Binary Brain Network <span>/ Slate Spec</span></span></a>
+  <a href="/" class="nav__brand"><img class="nav__brand-logo" src="/assets/brand/tbbn-short-white.svg" alt="TBBN" width="72" height="26"><span class="nav__brand-name">The Binary Brain Network <span>/ Slate Spec</span></span></a>
   <nav><ul class="nav__links"><li><a href="/slate/">Slate</a></li><li><a href="/slate/#pricing">Pricing</a></li><li><a href="/folio/">Folio</a></li><li><a href="/pass/">Pass</a></li><li><a href="/about/">About</a></li></ul></nav>
   <div class="nav__right"><a href="tel:+918369446985" class="nav__phone">+91 8369446985</a><a href="https://wa.me/918369446985?text=Hi%2C%20I%27d%20like%20a%20Slate%20demo%20for%20my%20hotel." target="_blank" rel="noopener" class="nav__cta"><svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Z"/></svg>Request Demo</a></div>
 </div></header>
@@ -204,6 +209,9 @@ a{color:inherit;text-decoration:none;}
         <tr><td>Seasons</td><td>Seasonal pricing that applies itself on the right dates.</td></tr>
         <tr><td>Rate calendar</td><td>Per-date rates, visible and editable across the month.</td></tr>
         <tr><td>Rate grid</td><td>Room types against dates in one view.</td></tr>
+        <tr><td>Price by number of guests</td><td>One price for the room's usual guests, less for a single guest, and more for each extra adult or child. Set per room type, or per rate plan.</td></tr>
+        <tr><td>Lowest and highest rate</td><td>A limit on each rate plan, so a mistyped price stands out on the rate grid.</td></tr>
+        <tr><td>Stay rules</td><td>Minimum and maximum stay, closed to arrival or departure, and a booking cut-off, per date.</td></tr>
         <tr><td>Preview before publishing</td><td>See what a rate change actually does before it goes live.</td></tr>
         <tr><td>Live quote</td><td>Instant quote for a room and date range at the desk.</td></tr>
         <tr><td>Occupancy forecast</td><td>Projected occupancy from confirmed bookings.</td></tr>
@@ -219,6 +227,7 @@ a{color:inherit;text-decoration:none;}
         <tr><td>Discounts with approval</td><td>Above a percentage you set, a discount needs a manager. Below it, the desk just gets on with it.</td></tr>
         <tr><td>Charge voids</td><td>Voided with a reason logged. Nothing disappears silently.</td></tr>
         <tr><td>GST invoicing</td><td>Configurable GST bands for room tariff, so your property's slabs are applied correctly.</td></tr>
+        <tr><td>FSSAI on bills</td><td>Your FSSAI licence number printed with your GSTIN. On by default, with a setting to control it.</td></tr>
         <tr><td>UPI QR on the bill</td><td>Printed on the invoice — guest scans and pays without going to the desk.</td></tr>
         <tr><td>Branded PDF invoices</td><td>Your logo, header note, footer note, terms, bank details, accent colour and title.</td></tr>
         <tr><td>Email the invoice</td><td>Sent from your own mailbox — connect your SMTP in Settings, with a test button. Optionally automatic at checkout.</td></tr>
@@ -235,7 +244,10 @@ a{color:inherit;text-decoration:none;}
         <tr><td>Blacklist</td><td>So a problem guest isn't quietly re-admitted by the night shift.</td></tr>
         <tr><td>Internal notes</td><td>Per guest, staff-only.</td></tr>
         <tr><td>ID &amp; photo capture</td><td>Camera, file upload, or a Windows flatbed scanner driven directly from the app.</td></tr>
+        <tr><td>IDs that fill themselves in</td><td>Photograph an Aadhaar card, passport, driving licence or voter ID. Slate crops and straightens the card and fills in the details for staff to check, on the hotel's own computer.</td></tr>
+        <tr><td>Returning guests</td><td>Slate says when a guest has stayed before, so the saved ID can be used again.</td></tr>
         <tr><td>Guest ID register</td><td>IDs kept by room and by group, found by name, phone, room, date or address, and saved as a PDF. Staff ask and the owner approves before a download. Also sold on its own as Slate Guest ID.</td></tr>
+        <tr><td>Print and hand over</td><td>One A4 page per person, a group on shared sheets, or every ID between two dates as a PDF or Excel register.</td></tr>
         <tr><td>Guest segments</td><td>Grouped for reporting and follow-up.</td></tr>
         <tr><td>Pre-arrival check-in</td><td>Send a secure link, the guest fills in their own details and documents, and your desk reviews and applies or rejects it. Links can be revoked.</td></tr>
       </tbody></table>
@@ -258,6 +270,8 @@ a{color:inherit;text-decoration:none;}
       <div class="fgroup__head"><span class="fgroup__num">06</span><h3 class="fgroup__title">Compliance</h3></div>
       <table class="ftable"><tbody>
         <tr><td>C-Form register</td><td>Full foreigner registration record, auto-populated from check-in data.</td></tr>
+        <tr><td>24-hour clock</td><td>Each foreign guest's C-Form turns amber 12 hours after arrival and red at 24, so none is forgotten.</td></tr>
+        <tr><td>C-Form from a saved passport</td><td>Start the form from a passport already in the guest ID register.</td></tr>
         <tr><td>Document attachments</td><td>Passport and visa scans attached to the C-Form entry.</td></tr>
         <tr><td>Guest photo on Form C</td><td>Printed on the form itself, as expected.</td></tr>
         <tr><td>Submission tracking</td><td>Mark entries submitted so you know what's outstanding.</td></tr>
@@ -287,10 +301,12 @@ a{color:inherit;text-decoration:none;}
     <div class="fgroup">
       <div class="fgroup__head"><span class="fgroup__num">08</span><h3 class="fgroup__title">F&amp;B / Room Service</h3></div>
       <table class="ftable"><tbody>
-        <tr><td>Menu management</td><td>Categories and items, with bulk import.</td></tr>
-        <tr><td>Orders</td><td>Taken against an occupied room, with a kitchen ticket.</td></tr>
+        <tr><td>Menu management</td><td>Categories and items. Save the whole menu to Excel, correct it, and bring it back in.</td></tr>
+        <tr><td>Orders</td><td>Taken against an occupied room, with a kitchen ticket. Search a dish or type its code: 12*3 is three of dish 12.</td></tr>
         <tr><td>Order status</td><td>Tracked through to delivery.</td></tr>
-        <tr><td>Settle to folio</td><td>The order lands on the guest's running account instead of a separate cash transaction.</td></tr>
+        <tr><td>Change or give free</td><td>Add or take off dishes after the order is placed, or give one free with its price kept on record.</td></tr>
+        <tr><td>Nothing missed at checkout</td><td>If food is still open when a guest checks out, Slate shows it and asks what to do before the bill is made.</td></tr>
+        <tr><td>Settle to folio</td><td>The order lands on the guest's running account instead of a separate cash transaction. A settlement made by mistake can be undone.</td></tr>
         <tr><td>Occupied-room lookup</td><td>See which rooms can be charged right now.</td></tr>
         <tr><td>F&amp;B sales summary</td><td>Food and beverage revenue reported separately from rooms.</td></tr>
         <tr><td>Optional module</td><td>Switch it off entirely if your property doesn't do F&amp;B.</td></tr>
@@ -305,7 +321,7 @@ a{color:inherit;text-decoration:none;}
         <tr><td>Flash report</td><td>A fast read on the day so far.</td></tr>
         <tr><td>Housekeeping productivity</td><td>Output per staff member.</td></tr>
         <tr><td>No-shows</td><td>Tracked and reported.</td></tr>
-        <tr><td>Night audit</td><td>Closes the business day — posts room rent for every occupied room, marks no-shows and snapshots the day. Catches up on up to 31 missed days.</td></tr>
+        <tr><td>Night audit</td><td>Closes the business day — posts room rent for every occupied room, marks no-shows and snapshots the day. A manager confirms it, or it can run by itself. Catches up on up to 31 missed days.</td></tr>
         <tr><td>Shift handover</td><td>With cash reconciliation between shifts.</td></tr>
       </tbody></table>
     </div>
@@ -343,10 +359,9 @@ a{color:inherit;text-decoration:none;}
         <tr><td>Daily automatic backups</td><td>30 retained, taken safely while the system is live so a backup is never a half-written file.</td></tr>
         <tr><td>Recoverable restore</td><td>Restoring stages the change and keeps the database it replaced, so even a bad restore can be undone.</td></tr>
         <tr><td>Download backups</td><td>Keep your own copy off the machine.</td></tr>
-        <tr><td>Guest IDs encrypted</td><td>ID photos and the register's ID numbers are encrypted on the desk PC, and are never part of cloud sync.</td></tr>
-        <tr><td>Cloud backup</td><td>Your choice: an encrypted copy, guest IDs included, in your hotel's own Google Drive, OneDrive or Dropbox.</td></tr>
-        <tr><td>Optional cloud sync</td><td>Bookings, bills and expenses only, and only if you switch it on.</td></tr>
-        <tr><td>Licensing</td><td>Signed licence key bound to your machine, verified offline.</td></tr>
+        <tr><td>Guest IDs encrypted</td><td>ID photos and the register's ID numbers are encrypted on the desk PC.</td></tr>
+        <tr><td>Cloud backup</td><td>Your choice: an encrypted copy, guest IDs included, in your hotel's own Google Drive, OneDrive or Dropbox folder. The database goes daily and ID photos hourly, and a recovery code opens it on a new computer.</td></tr>
+        <tr><td>Licensing</td><td>Signed licence key bound to your machine, verified offline. You can move it to a new computer from inside the app.</td></tr>
         <tr><td>Free trial</td><td>15 days, the complete product, no card. One trial per computer.</td></tr>
         <tr><td>Diagnostics</td><td>A built-in health screen showing version, modules, database and logs.</td></tr>
         <tr><td>Auto-updates</td><td>Applied on quit, never mid-shift, with progress shown in the app.</td></tr>
@@ -369,11 +384,7 @@ a{color:inherit;text-decoration:none;}
         </div>
         <div class="roadmap__item">
           <h3 class="roadmap__item-title">Owner dashboard</h3>
-          <p class="roadmap__item-desc">A read-only mobile dashboard for revenue, occupancy, expenses and staff, so an owner can watch the property without touching the front desk or exposing the guest database. Built and rolling out shortly.</p>
-        </div>
-        <div class="roadmap__item">
-          <h3 class="roadmap__item-title">FSSAI on bills</h3>
-          <p class="roadmap__item-desc">Your FSSAI licence number printed alongside your GSTIN, with a setting to control it.</p>
+          <p class="roadmap__item-desc">A read-only mobile dashboard for revenue, occupancy, expenses and staff, so an owner can watch the property without touching the front desk or exposing the guest database. In development.</p>
         </div>
         <div class="roadmap__item">
           <h3 class="roadmap__item-title">Off-site guest pre-arrival</h3>
@@ -392,7 +403,7 @@ a{color:inherit;text-decoration:none;}
     <table class="spec"><tbody>
       <tr><td>Version</td><td>0.8.2</td></tr>
       <tr><td>Platform</td><td>Windows or Linux for the front-desk machine, plus an Android app and an installable web app for every other device.</td></tr>
-      <tr><td>Linux build</td><td>Shipped as an AppImage — download it, mark it executable, and run. No package manager, no dependencies to resolve, no install step.</td></tr>
+      <tr><td>Linux build</td><td>A .deb for Ubuntu, Debian and Mint, or an AppImage that runs on most other distributions without installing.</td></tr>
       <tr><td>Hardware</td><td>Any reasonably modern Windows PC. No server to buy, no cloud subscription in the middle.</td></tr>
       <tr><td>Devices</td><td>Unlimited phones, tablets and PCs on the same network. No per-device licence.</td></tr>
       <tr><td>Android app</td><td>Install it from <a href="https://play.google.com/store/apps/details?id=in.tbbn.slate" target="_blank" rel="noopener">Google Play</a>, then pair it with your front desk by scanning the QR at reception.</td></tr>
@@ -426,7 +437,8 @@ a{color:inherit;text-decoration:none;}
   <div class="cta__contact"><a href="tel:+918369446985">+91 8369446985</a><a href="mailto:tech@tbbn.in">tech@tbbn.in</a></div>
 </div></section>
 <footer class="footer"><div class="container footer__inner">
-  <span class="footer__text">© 2026 THE BINARY BRAIN NETWORK — A TBBN DIVISION</span>
+  <a class="footer__logo" href="https://tbbn.in" target="_blank" rel="noopener"><img src="/assets/brand/tbbn-logo-white.svg" alt="The Big Brand Network" width="134" height="56" loading="lazy"></a>
+    <span class="footer__text">© 2026 THE BINARY BRAIN NETWORK — A TBBN DIVISION</span>
   <div class="footer__links">
     <a href="/">TBN HOME</a><a href="/folio/">FOLIO</a><a href="/pass/">PASS</a><a href="/slate/">SLATE</a><a href="/pricing/">PRICING</a><a href="/download/">DOWNLOAD</a>
     <a href="/custom-software/">CUSTOM</a><a href="/compare/">COMPARE</a><a href="/blog/">BLOG</a><a href="/glossary/">GLOSSARY</a><a href="/tools/">TOOLS</a><a href="/about/">ABOUT</a><a href="/privacy/">PRIVACY</a><a href="/terms/">TERMS</a>

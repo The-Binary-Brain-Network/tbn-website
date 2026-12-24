@@ -316,6 +316,8 @@ Feature List
 - Tab states: Open, due, settled, written off — each visually distinct on the board.
  
 - Duplicate protection: A room can't accidentally end up with two open tabs.
+ 
+- Closing check: Closing a tab with food not billed or money not received shows a warning with the amount first.
 
 02
 
@@ -323,7 +325,7 @@ Feature List
 
 - Consolidated bill: One bill across a date range with optional discount and notes. Preview before printing.
  
-- Two copies: Customer copy shows items and totals; hotel copy shows cost against selling price per source, so you see the margin. Either copy can be switched off.
+- Two copies: Customer copy shows items and totals; hotel copy shows cost against selling price per source, so you see the margin. Either copy can be switched off, or the customer copy printed twice so the hotel keeps one.
  
 - Print options: Print both copies, customer only, hotel only, or share to WhatsApp.
  
@@ -379,7 +381,11 @@ Feature List
  
 - Unit disambiguation: Two items with the same name are shown distinctly by unit, so staff never pick the wrong one.
  
-- CSV / TSV import: Import your menu from any spreadsheet, with column mapping and a preview. Unknown restaurant names are created for you.
+- Menu to Excel and back: Save the whole menu to Excel, correct prices there, and import it again. Items you already have are updated.
+ 
+- Move or swap many items: Move ticked items to another restaurant, or swap two whole groups, and correct past orders and reports with them.
+ 
+- Excel or CSV import: Import your menu from any spreadsheet. Folio shows what will change before anything is saved, and creates restaurant names it does not know.
  
 - Inventory items: Stock levels, minimum thresholds, cost per unit and category.
  
@@ -415,7 +421,7 @@ Feature List
 
 - Database encryption: AES-256-CBC with the key derived from the machine itself — copy the file to another PC and it's unreadable.
  
-- Manager PIN: 4–8 digits, stored as a salted PBKDF2-SHA256 hash (200,000 iterations), guarding day close and factory reset.
+- Manager PIN: 4–8 digits, stored as a salted PBKDF2-SHA256 hash (200,000 iterations), guarding refunds, write-offs, bill corrections, day close and factory reset.
  
 - Hourly backups: 48 retained — two full days of history — stored outside the install folder so updates never touch them.
  
@@ -518,17 +524,19 @@ Feature List
  
 - Table floor plan: Visual layout with sections — AC Room, Garden, Rooftop — and colour-coded status: available, occupied, reserved, cleaning.
  
-- Quick Bill: Make a whole bill from the keyboard — search by item name or type an item code.
+- Quick Bill: Make a whole bill from the keyboard: waiter number, table, item code, quantity. The dish shows as you type its code, and Enter twice prints the bill.
  
 - Park a bill: Hold a half-made bill, serve the next customer, then pick it up again.
  
 - Waiter view: A simpler screen for waiters, with tables assigned to one or more of them.
  
+- Several waiters on one table: A table can have more than one waiter. Each bill counts for the waiter whose number is typed on it.
+ 
 - Move or merge tables: Move a whole table or only chosen items, or combine several tables onto one bill.
  
 - Table bookings: Take reservations and send the confirmation on WhatsApp. Optional — switch it on in Settings.
  
-- Own delivery: Assign your own riders and track cash on delivery. Optional — switch it on in Settings.
+- Own delivery: Type a caller's number to bring up their address and last orders, assign your own rider, and track cash on delivery until it is handed in. Optional — switch it on in Settings.
  
 - Cancel with reason: Cancellations are recorded with a reason, not silently deleted.
  
@@ -582,13 +590,15 @@ Feature List
  
 - Void and correct: Void a paid bill with a reason and a manager's PIN, or correct it with the original kept. Reprint any bill.
  
-- No-charge items: Mark complimentary dishes as NC so they reach the kitchen but not the total.
+- No-charge items: Mark a dish, or a whole order, as NC with a reason: staff meal, owner or guest, complaint, tasting. The kitchen sees it, the bill shows zero, and Day Close lists it with its value.
  
 - Discounts: Flat or percentage. Set a limit per role; above it, Pass asks for a manager's PIN.
  
 - Bill numbering: Year, month and a running serial that restarts each month (for example 26120001), with a separate series per outlet.
  
 - Auto-print on payment: Optional — the bill prints itself the moment payment lands.
+ 
+- Print without asking: For a busy counter, bills can print straight away without asking cash, UPI or card.
  
 - Bill design: Your logo, up to three phone numbers and adjustable margins.
 
@@ -611,6 +621,10 @@ Feature List
 - Specials and open prices: Mark today's special, or let the cashier type the price for items that vary.
  
 - Availability toggle: Mark an item sold out in one tap. It returns to available the next day.
+ 
+- Item codes: Every dish and size can have a number for fast billing. Pass gives them out if your menu has none.
+ 
+- Delete in bulk: Delete several dishes or whole categories at once. Old bills keep their names.
  
 - Excel import: Bulk-import your menu from a spreadsheet, with a downloadable template.
  
@@ -660,7 +674,7 @@ Feature List
 
 - Roles: Owner, Manager, Cashier and Waiter. Choose what each role can see and do, including which actions need a manager's PIN.
  
-- PIN login: A short PIN, no passwords to forget. Waiters can share one button or each have their own PIN.
+- PIN login: Owner, Cashier, Manager and Waiter buttons, then a short PIN. Waiters can share one button or each have their own PIN.
  
 - Attendance: Monthly grid with keyboard shortcuts for present, absent, half day and leave, plus check-in tracking.
  
@@ -714,6 +728,10 @@ Feature List
  
 - Day Close: Count the cash, compare it with the system, print the totals and lock the day. Only the owner or a manager can reopen it.
  
+- Business-day cut-off: Open past midnight? Bills made before the time you set count in the evening before, in reports, Day Close and the daily email.
+ 
+- Closing time: Press F10: Pass asks about the day close, prints it, and can shut the computer down.
+ 
 - Sales per waiter: What each waiter sold over any period.
  
 - Print: Every report prints from the app.
@@ -736,9 +754,13 @@ Feature List
  
 - Local backups: At startup and every hour, the last 48 kept. A damaged database is recovered from the newest good backup automatically. You can also back up on demand, choose the folder and restore from Settings.
  
+- Old months: The owner can download a month as one zip of reports, bills and a backup, then delete it from the computer.
+ 
 - Payment secrets: Gateway keys and the email password stored encrypted, never displayed in the app.
  
 - Auto-updates: Downloaded in the background, installed on quit — never mid-service. Store versions update through the store.
+ 
+- Starts with the computer: Pass can open full screen when the computer starts, on the screen you choose for that device.
  
 - Licensing: Signed licence key bound to the computer, verified offline, with revocations checked when online.
  
@@ -866,6 +888,12 @@ Feature List
  
 - Rate grid: Room types against dates in one view.
  
+- Price by number of guests: One price for the room's usual guests, less for a single guest, and more for each extra adult or child. Set per room type, or per rate plan.
+ 
+- Lowest and highest rate: A limit on each rate plan, so a mistyped price stands out on the rate grid.
+ 
+- Stay rules: Minimum and maximum stay, closed to arrival or departure, and a booking cut-off, per date.
+ 
 - Preview before publishing: See what a rate change actually does before it goes live.
  
 - Live quote: Instant quote for a room and date range at the desk.
@@ -887,6 +915,8 @@ Feature List
 - Charge voids: Voided with a reason logged. Nothing disappears silently.
  
 - GST invoicing: Configurable GST bands for room tariff, so your property's slabs are applied correctly.
+ 
+- FSSAI on bills: Your FSSAI licence number printed with your GSTIN. On by default, with a setting to control it.
  
 - UPI QR on the bill: Printed on the invoice — guest scans and pays without going to the desk.
  
@@ -912,7 +942,13 @@ Feature List
  
 - ID & photo capture: Camera, file upload, or a Windows flatbed scanner driven directly from the app.
  
+- IDs that fill themselves in: Photograph an Aadhaar card, passport, driving licence or voter ID. Slate crops and straightens the card and fills in the details for staff to check, on the hotel's own computer.
+ 
+- Returning guests: Slate says when a guest has stayed before, so the saved ID can be used again.
+ 
 - Guest ID register: IDs kept by room and by group, found by name, phone, room, date or address, and saved as a PDF. Staff ask and the owner approves before a download. Also sold on its own as Slate Guest ID.
+ 
+- Print and hand over: One A4 page per person, a group on shared sheets, or every ID between two dates as a PDF or Excel register.
  
 - Guest segments: Grouped for reporting and follow-up.
  
@@ -941,6 +977,10 @@ Feature List
 ### Compliance
 
 - C-Form register: Full foreigner registration record, auto-populated from check-in data.
+ 
+- 24-hour clock: Each foreign guest's C-Form turns amber 12 hours after arrival and red at 24, so none is forgotten.
+ 
+- C-Form from a saved passport: Start the form from a passport already in the guest ID register.
  
 - Document attachments: Passport and visa scans attached to the C-Form entry.
  
@@ -984,13 +1024,17 @@ Feature List
 
 ### F&B / Room Service
 
-- Menu management: Categories and items, with bulk import.
+- Menu management: Categories and items. Save the whole menu to Excel, correct it, and bring it back in.
  
-- Orders: Taken against an occupied room, with a kitchen ticket.
+- Orders: Taken against an occupied room, with a kitchen ticket. Search a dish or type its code: 12*3 is three of dish 12.
  
 - Order status: Tracked through to delivery.
  
-- Settle to folio: The order lands on the guest's running account instead of a separate cash transaction.
+- Change or give free: Add or take off dishes after the order is placed, or give one free with its price kept on record.
+ 
+- Nothing missed at checkout: If food is still open when a guest checks out, Slate shows it and asks what to do before the bill is made.
+ 
+- Settle to folio: The order lands on the guest's running account instead of a separate cash transaction. A settlement made by mistake can be undone.
  
 - Occupied-room lookup: See which rooms can be charged right now.
  
@@ -1012,7 +1056,7 @@ Feature List
  
 - No-shows: Tracked and reported.
  
-- Night audit: Closes the business day — posts room rent for every occupied room, marks no-shows and snapshots the day. Catches up on up to 31 missed days.
+- Night audit: Closes the business day — posts room rent for every occupied room, marks no-shows and snapshots the day. A manager confirms it, or it can run by itself. Catches up on up to 31 missed days.
  
 - Shift handover: With cash reconciliation between shifts.
 
@@ -1072,13 +1116,11 @@ Feature List
  
 - Download backups: Keep your own copy off the machine.
  
-- Guest IDs encrypted: ID photos and the register's ID numbers are encrypted on the desk PC, and are never part of cloud sync.
+- Guest IDs encrypted: ID photos and the register's ID numbers are encrypted on the desk PC.
  
-- Cloud backup: Your choice: an encrypted copy, guest IDs included, in your hotel's own Google Drive, OneDrive or Dropbox.
+- Cloud backup: Your choice: an encrypted copy, guest IDs included, in your hotel's own Google Drive, OneDrive or Dropbox folder. The database goes daily and ID photos hourly, and a recovery code opens it on a new computer.
  
-- Optional cloud sync: Bookings, bills and expenses only, and only if you switch it on.
- 
-- Licensing: Signed licence key bound to your machine, verified offline.
+- Licensing: Signed licence key bound to your machine, verified offline. You can move it to a new computer from inside the app.
  
 - Free trial: 15 days, the complete product, no card. One trial per computer.
  
@@ -1098,11 +1140,7 @@ Built for major OTAs like Booking.com, MakeMyTrip, Goibibo, Agoda and Expedia. C
 
 ### Owner dashboard
  
-A read-only mobile dashboard for revenue, occupancy, expenses and staff, so an owner can watch the property without touching the front desk or exposing the guest database. Built and rolling out shortly.
-
-### FSSAI on bills
- 
-Your FSSAI licence number printed alongside your GSTIN, with a setting to control it.
+A read-only mobile dashboard for revenue, occupancy, expenses and staff, so an owner can watch the property without touching the front desk or exposing the guest database. In development.
 
 ### Off-site guest pre-arrival
  
@@ -1118,7 +1156,7 @@ Technical Specification
  
 - Platform: Windows or Linux for the front-desk machine, plus an Android app and an installable web app for every other device.
  
-- Linux build: Shipped as an AppImage — download it, mark it executable, and run. No package manager, no dependencies to resolve, no install step.
+- Linux build: A .deb for Ubuntu, Debian and Mint, or an AppImage that runs on most other distributions without installing.
  
 - Hardware: Any reasonably modern Windows PC. No server to buy, no cloud subscription in the middle.
  

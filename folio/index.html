@@ -19,15 +19,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta property="og:description" content="The room-service billing layer your hotel management software doesn't have. Offline-first, thermal-printer ready, GST-compliant. Built by The Binary Brain Network.">
 <meta property="og:url" content="https://tbn.tbbn.in/folio/">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://tbn.tbbn.in/og-folio.svg">
+<meta property="og:image" content="https://tbn.tbbn.in/og-folio.png">
+<meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Folio, room-service ordering and billing for hotels">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Folio — Room Service Billing System for Hotels">
 <meta name="twitter:description" content="Offline-first room-service billing that plugs alongside your existing hotel management software. Built by hoteliers, for hoteliers.">
-<meta name="twitter:image" content="https://tbn.tbbn.in/og-folio.svg">
+<meta name="twitter:image" content="https://tbn.tbbn.in/og-folio.png">
 <meta name="theme-color" content="#0E1015">
 <link rel="icon" type="image/svg+xml" href="/folio-icon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -55,7 +58,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "name": "The Binary Brain Network",
   "url": "https://tbn.tbbn.in/"
  },
- "dateModified": "2026-12-23"
+ "dateModified": "2026-12-25"
 }
 </script>
 <script type="application/ld+json">
@@ -120,7 +123,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    }
   }
  ],
- "dateModified": "2026-12-23"
+ "dateModified": "2026-12-25"
 }
 </script>
 <script type="application/ld+json">
@@ -443,7 +446,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <header class="nav">
   <div class="container nav__inner">
     <a href="/" class="nav__brand" aria-label="The Binary Brain Network home">
-      <span class="nav__brand-mark">TBN</span>
+      <img class="nav__brand-logo" src="/assets/brand/tbbn-short-white.svg" alt="TBBN" width="72" height="26">
       <span class="nav__brand-name">The Binary Brain Network <span>/ Folio</span></span>
     </a>
     <nav aria-label="Primary">
@@ -775,12 +778,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <li><strong>Order status tracking</strong> — received → preparing → ready → delivered</li>
             <li><strong>Split-source orders</strong> — one order drawing from your kitchen and a partner restaurant at once</li>
             <li><strong>Overdue flag</strong> — a tab unpaid past three days marks itself, so nothing quietly ages</li>
+            <li><strong>Closing check</strong> — a tab with food not billed or money not received warns you before it closes</li>
             <li><strong>80mm and 58mm thermal printers</strong> — common POS-80 and POS-58 models are detected and set up automatically; customer &amp; hotel copies printed together</li>
             <li><strong>WhatsApp bill share</strong> — one click, auto-fills guest phone</li>
             <li><strong>UPI QR on the bill</strong> — guests scan it to pay the balance due with any UPI app</li>
             <li><strong>Invoices page</strong> — search past bills and see each one beside the list as it prints</li>
             <li><strong>Bill reprint</strong> anytime, no time limit · <strong>bulk billing</strong> for group checkouts</li>
-            <li><strong>CSV import</strong> for your menu, with column mapping so any spreadsheet works</li>
+            <li><strong>Menu to and from Excel</strong> — import any spreadsheet, or save the menu, correct it and bring it back</li>
           </ul>
         </div>
 
@@ -816,7 +820,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="cap-card__head"><span class="cap-card__num">05</span><h3 class="cap-card__title">Trust &amp; Compliance</h3></div>
           <p class="cap-card__sub">The quiet layer that stops trouble before it starts.</p>
           <ul class="cap-list">
-            <li><strong>Manager PIN</strong> guarding day close and factory reset, stored as a salted PBKDF2 hash</li>
+            <li><strong>Manager PIN</strong> guarding refunds, write-offs, bill corrections, day close and factory reset, stored as a salted PBKDF2 hash</li>
             <li><strong>Composition-scheme ready</strong> — switch to Bill of Supply with the required declaration line, no tax collected</li>
             <li><strong>FSSAI number on every bill</strong>, with a renewal warning 45 days before your licence expires</li>
             <li><strong>Bill numbering your way</strong> — your own prefix, running on without a break or restarting each month, financial year or calendar year, within the 16-character GST limit</li>
@@ -1009,7 +1013,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <h2 class="section-title">Before you decide, read these.</h2>
         <p class="section-sub">Practical guides from the team that builds Folio — including where it is the wrong fit.</p>
       </div>
-      <div class="guide-links"><a href="/blog/room-service-billing-without-pms-module/"><span>Hotels</span>Room-Service Billing When Your Hotel PMS Has No F&amp;B Module</a><a href="/blog/hotel-room-service-billing-setup-guide/"><span>Hotels</span>Room-Service Billing for Small Hotels: A Practical Setup Guide</a><a href="/blog/58mm-vs-80mm-thermal-printer/"><span>Operations</span>58mm vs 80mm Thermal Printer: Which Should a Hotel or Restaurant Buy?</a><a href="/blog/guest-house-software-essentials/"><span>Hotels</span>Guest House and Homestay Software: What You Actually Need</a><a href="/blog/composition-scheme-bill-of-supply-restaurants/"><span>Restaurants</span>Composition Scheme for Restaurants: The Bill of Supply Explained</a><a href="/blog/day-close-cash-reconciliation-guide/"><span>Operations</span>Day Close and Cash Reconciliation for Restaurants and Hotels</a></div>
+      <div class="guide-links"><a href="/blog/hotel-without-kitchen-partner-restaurant-food/"><span>Hotels</span>No Kitchen in Your Hotel? How to Sell Room Service from Partner Restaurants</a><a href="/blog/hotel-corporate-credit-bills-dues-ageing/"><span>Hotels</span>Corporate Guests and Credit Bills: How Hotels Should Track Dues</a><a href="/blog/room-service-billing-without-pms-module/"><span>Hotels</span>Room-Service Billing When Your Hotel PMS Has No F&amp;B Module</a><a href="/blog/hotel-room-service-billing-setup-guide/"><span>Hotels</span>Room-Service Billing for Small Hotels: A Practical Setup Guide</a><a href="/blog/58mm-vs-80mm-thermal-printer/"><span>Operations</span>58mm vs 80mm Thermal Printer: Which Should a Hotel or Restaurant Buy?</a><a href="/blog/guest-house-software-essentials/"><span>Hotels</span>Guest House and Homestay Software: What You Actually Need</a><a href="/blog/composition-scheme-bill-of-supply-restaurants/"><span>Restaurants</span>Composition Scheme for Restaurants: The Bill of Supply Explained</a><a href="/blog/day-close-cash-reconciliation-guide/"><span>Operations</span>Day Close and Cash Reconciliation for Restaurants and Hotels</a></div>
     </div>
   </section>
 
@@ -1083,6 +1087,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <footer class="footer">
   <div class="container footer__inner">
+    <a class="footer__logo" href="https://tbbn.in" target="_blank" rel="noopener"><img src="/assets/brand/tbbn-logo-white.svg" alt="The Big Brand Network" width="134" height="56" loading="lazy"></a>
     <span class="footer__text">© 2026 THE BINARY BRAIN NETWORK — A TBBN DIVISION</span>
     <div class="footer__links">
       <a href="/">TBN HOME</a>
