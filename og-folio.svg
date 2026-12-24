@@ -13,8 +13,7 @@
 
   <!-- Left: content -->
   <g transform="translate(80,90)">
-    <rect x="0" y="0" width="52" height="52" fill="none" stroke="#E8A33D" stroke-width="2"/>
-    <text x="26" y="35" font-family="'Space Mono', monospace" font-size="18" font-weight="700" fill="#E8A33D" text-anchor="middle">TBN</text>
+    <svg x="0" y="0" width="52" height="52" viewBox="0 0 512 512"><defs><linearGradient id="folio-amber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC04A"/><stop offset="1" stop-color="#F08A1C"/></linearGradient></defs><rect width="512" height="512" rx="114" fill="url(#folio-amber)"/><g transform="translate(0 0) scale(1)"><circle cx="256" cy="110" r="27" fill="#1D1433"/><path d="M116 276a140 140 0 0 1 280 0a6 6 0 0 1-6 6H122a6 6 0 0 1-6-6Z" fill="#1D1433"/><rect x="84" y="302" width="344" height="48" rx="24" fill="#FFFDF7"/><rect x="84" y="374" width="220" height="48" rx="24" fill="#FFFDF7"/><circle cx="404" cy="398" r="24" fill="#1D1433"/></g></svg>
     <text x="72" y="24" font-family="'Space Mono', monospace" font-size="15" font-weight="700" fill="#F7F5F0">THE BINARY BRAIN NETWORK</text>
     <text x="72" y="46" font-family="'Space Mono', monospace" font-size="12" fill="#8A92A0">/ FOLIO</text>
   </g>
@@ -30,7 +29,7 @@
   <text x="80" y="400" font-family="Inter, sans-serif" font-size="70" font-weight="800" fill="#F7F5F0" letter-spacing="-1.8">your hotel software <tspan fill="#E8A33D" font-style="italic">forgot.</tspan></text>
 
   <text x="80" y="470" font-family="Inter, sans-serif" font-size="22" fill="#8A92A0">Offline-first billing, dues &amp; reporting.</text>
-  <text x="80" y="500" font-family="Inter, sans-serif" font-size="22" fill="#8A92A0">7-day free trial · Free setup &amp; training.</text>
+  <text x="80" y="500" font-family="Inter, sans-serif" font-size="22" fill="#8A92A0">15-day free trial · Free setup &amp; training.</text>
 
   <!-- Right: receipt-like decorative panel -->
   <g transform="translate(830,150) rotate(2)">
