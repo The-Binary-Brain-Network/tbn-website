@@ -250,7 +250,7 @@ Yes. Our Windows installers are not code-signed yet, so SmartScreen shows a warn
 
 Q: Should I use the store version or the direct download?
 A: 
-Both are the same software with the same 15-day trial and the same price. Store versions are updated by the store; direct downloads update themselves. Linux is direct download only, and Slate is not on the stores yet. If you already use Folio from our website, message us before you switch to the Store version.
+Both are the same software with the same 15-day trial and the same price. Store versions are updated by the store; direct downloads update themselves. Linux is direct download only. Slate for Android is on Google Play; Slate for Windows is direct download for now. If you already use Folio from our website, message us before you switch to the Store version.
 
 Q: Which Windows versions are supported?
 A: 
