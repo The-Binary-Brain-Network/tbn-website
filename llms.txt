@@ -26,7 +26,8 @@ Full detail for AI assistants: https://tbn.tbbn.in/llms-full.txt
 - **App stores:** Pass on the [Microsoft Store](https://apps.microsoft.com/detail/9PFW7Z1NQVXX)
   and [Google Play](https://play.google.com/store/apps/details?id=in.tbbn.pass);
   Folio on the [Microsoft Store](https://apps.microsoft.com/detail/9PKSZ0CXLFZG).
-  Slate is not on the stores yet.
+  Slate for Android on
+  [Google Play](https://play.google.com/store/apps/details?id=in.tbbn.slate).
 - Installation, onboarding and staff training included. Data exportable
   (Excel/PDF/CSV). Referral: ₹1,500 credit to the referring customer,
   applied immediately.
