@@ -38,7 +38,7 @@ Full detail for AI assistants: https://tbn.tbbn.in/llms-full.txt
 
 - [Folio](https://tbn.tbbn.in/folio/) — room-service ordering and billing for
   hotels that already run a PMS. **Live in production** (34-room hotel,
-  Mumbai). v3.19.0. Tab per room; menu to and from Excel; orders from in-house kitchen and partner
+  Mumbai). v3.20.0. Tab per room; menu to and from Excel; orders from in-house kitchen and partner
   restaurants; GST (regular or composition Bill of Supply); FSSAI on bills;
   dues with aging; bill rectification; UPI scan-to-pay QR on bills; 8 report tabs; owner's daily report
   printed automatically; 80mm and 58mm printers; AES-256 encrypted database;

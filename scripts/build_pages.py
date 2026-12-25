@@ -15,7 +15,7 @@ UPDATED = '2026-12-25'
 UPDATED_HUMAN = '25 December 2026'
 
 FACTS = {
-    'folio': dict(name='Folio', price='6,500', unit='per property per year', version='3.19.0',
+    'folio': dict(name='Folio', price='6,500', unit='per property per year', version='3.20.0',
                   status='Live in production', os='Windows 10/11 · Linux'),
     'pass':  dict(name='Pass', price='7,500', unit='per billing computer per year', version='1.1.3',
                   status='Available now', os='Windows 10/11 · Linux · Android'),

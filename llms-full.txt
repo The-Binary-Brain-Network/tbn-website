@@ -168,7 +168,7 @@ FolioLive
  
 Room-service ordering and billing for hotels that already run a hotel management system.
  
-Version 3.19.0 · Runs on Windows 10/11 · Linux
+Version 3.20.0 · Runs on Windows 10/11 · Linux
 Price ₹6,500 per property per year
 
  Windows installer
@@ -277,7 +277,7 @@ Yes. Installation, onboarding and staff training are included with every licence
 PAGE: https://tbn.tbbn.in/folio/features/
 =====================================================
 
-Live in Production · Mumbai · v3.19.0
+Live in Production · Mumbai · v3.20.0
 
 ## Folio — the complete feature list.
  
@@ -469,7 +469,7 @@ Technical Specification
 
 ## What it needs, and what it runs on.
 
-- Version: 3.19.0 (December 2026)
+- Version: 3.20.0 (December 2026)
  
 - Platform: Windows 10 or 11 (64-bit) — one-click installer with desktop and Start Menu shortcuts. Linux (64-bit) as a single AppImage. Both update themselves. Also on the Microsoft Store, which installs its own updates.
  
@@ -702,7 +702,7 @@ Feature List
  
 - Profiles: Name, address, area, city, birthday, email and notes — so a regular gets treated like one.
  
-- WhatsApp notifications: Tell a delivery customer their order is ready, pre-formatted, in one click.
+- WhatsApp order details: Opens WhatsApp with the delivery order already written out for the customer: items, address and amount. You press send.
 
 09
 
