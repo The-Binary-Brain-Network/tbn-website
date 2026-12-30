@@ -61,14 +61,18 @@ Full detail for AI assistants: https://tbn.tbbn.in/llms-full.txt
   58mm printers. On Android one phone or tablet runs the whole restaurant.
   [Spec](https://tbn.tbbn.in/pass/features/)
 - [Slate](https://tbn.tbbn.in/slate/) — hotel management system (PMS).
-  **Available now.** v0.8.3. Bookings, room board, rate plans and seasons, hourly
+  **Available now.** v0.9.0. Bookings, room board, rate plans and seasons, hourly
   stays, group bookings with master folio, guest folios, GST invoicing with
   configurable tariff bands, housekeeping (mobile), inventory and laundry,
   prices by number of guests, guest ID register that reads photographed IDs,
   C-Form/Form-III register with a 24-hour clock, FSSAI on bills, encrypted
   backup to the hotel's own Google Drive, OneDrive or Dropbox, night audit, F&B till, payroll, GSTR-1 and Tally
   XML export, 6 roles, 16 reports, WhatsApp alerts, Android app and
-  installable web app. [Spec](https://tbn.tbbn.in/slate/features/)
+  installable web app. Phones the owner allows can use Slate away from the hotel
+  while the front-desk computer is on and online. Slate Guest ID (₹500 per
+  property per month, plus GST) also runs on one Android phone without a computer;
+  there, details are typed by hand and C-Form is not included.
+  [Spec](https://tbn.tbbn.in/slate/features/)
 - [Custom software](https://tbn.tbbn.in/custom-software/) — paid discovery,
   fixed price against fixed scope, source code handed over.
 

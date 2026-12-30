@@ -83,7 +83,7 @@
 
   <section class="hero"><div class="container">
     <img src="/slate-icon.svg" alt="Slate logo" width="64" height="64" style="display:block;margin-bottom:18px;">
-<span class="hero__eyebrow">Available now · India · v0.8.3</span>
+<span class="hero__eyebrow">Available now · India · v0.9.0</span>
     <h1 class="hero__title">Slate — the complete feature list.</h1>
     <p class="hero__desc">Everything Slate does, grouped by where you'd use it, plus the full technical specification. Everything below except the channel manager comes with Slate PMS at ₹1,800 per property per month, plus GST. Slate Guest ID, at ₹500 per property per month plus GST, has the guest ID register and C-Form only.</p>
     <div class="hero__actions">
@@ -162,6 +162,7 @@
         <tr><td>IDs that fill themselves in</td><td>Photograph an Aadhaar card, passport, driving licence or voter ID. Slate crops and straightens the card and fills in the details for staff to check, on the hotel's own computer.</td></tr>
         <tr><td>Returning guests</td><td>Slate says when a guest has stayed before, so the saved ID can be used again.</td></tr>
         <tr><td>Guest ID register</td><td>IDs kept by room and by group, found by name, phone, room, date or address, and saved as a PDF. Staff ask and the owner approves before a download. Also sold on its own as Slate Guest ID.</td></tr>
+        <tr><td>Guest ID on a phone alone</td><td>Slate Guest ID can also run on one Android phone without a computer. The IDs stay encrypted on that phone, with an optional encrypted backup in the hotel's own Google Drive. If the hotel has a computer as well, both stay in step. On a phone alone, staff type the guest's details themselves, and C-Form needs the computer.</td></tr>
         <tr><td>Print and hand over</td><td>One A4 page per person, a group on shared sheets, or every ID between two dates as a PDF or Excel register.</td></tr>
         <tr><td>Guest segments</td><td>Grouped for reporting and follow-up.</td></tr>
         <tr><td>Pre-arrival check-in</td><td>Send a secure link, the guest fills in their own details and documents, and your desk reviews and applies or rejects it. Links can be revoked.</td></tr>
@@ -267,15 +268,17 @@
       <table class="ftable"><tbody>
         <tr><td>Runs on the front desk</td><td>The desk PC holds the data and serves every other device on your network.</td></tr>
         <tr><td>Android app</td><td>Scan a QR at reception and the phone pairs itself. Your data lives on the desk; if the owner allows it, a phone also keeps an encrypted copy of guest IDs.</td></tr>
+        <tr><td>Use away from the hotel</td><td>Away from the hotel, a phone can use Slate too: the owner allows that phone, it needs a screen lock, and the front-desk computer must be on and online. We set this up with you.</td></tr>
         <tr><td>Installable web app</td><td>Any phone, tablet or PC on the network can install Slate to its home screen.</td></tr>
         <tr><td>Zero-config discovery</td><td>Devices find the desk automatically. No IP addresses, no router settings.</td></tr>
         <tr><td>Secure connection for cameras</td><td>A secure local connection so ID and passport capture works properly on phones, including iPhones.</td></tr>
-        <tr><td>Firewall handled</td><td>The installer creates the network rule for you.</td></tr>
+        <tr><td>Firewall handled</td><td>The installer creates the network rule for you. If phones still get no answer on Windows, one button in Settings lets them through.</td></tr>
         <tr><td>Daily automatic backups</td><td>30 retained, taken safely while the system is live so a backup is never a half-written file.</td></tr>
         <tr><td>Recoverable restore</td><td>Restoring stages the change and keeps the database it replaced, so even a bad restore can be undone.</td></tr>
-        <tr><td>Download backups</td><td>Keep your own copy off the machine.</td></tr>
+        <tr><td>Download backups</td><td>Keep your own copy off the machine. Backups can be downloaded, restored or deleted only on the hotel's own computer.</td></tr>
+        <tr><td>Copy before every update</td><td>Slate copies your data before an update changes it.</td></tr>
         <tr><td>Guest IDs encrypted</td><td>ID photos and the register's ID numbers are encrypted on the desk PC.</td></tr>
-        <tr><td>Cloud backup</td><td>Your choice: an encrypted copy, guest IDs included, in your hotel's own Google Drive, OneDrive or Dropbox folder. The database goes daily and ID photos hourly, and a recovery code opens it on a new computer.</td></tr>
+        <tr><td>Cloud backup</td><td>Your choice: an encrypted copy, guest IDs included, in your hotel's own Google Drive, OneDrive or Dropbox folder. The database goes daily and ID photos hourly, and a recovery code opens it on a new computer, right from the first screen.</td></tr>
         <tr><td>Licensing</td><td>Signed licence key bound to your machine, verified offline. You can move it to a new computer from inside the app.</td></tr>
         <tr><td>Free trial</td><td>15 days, the complete product, no card. One trial per computer.</td></tr>
         <tr><td>Diagnostics</td><td>A built-in health screen showing version, modules, database and logs.</td></tr>
@@ -314,17 +317,17 @@
       <h2 class="section-title">What it needs, and what it runs on.</h2>
     </div>
     <table class="spec"><tbody>
-      <tr><td>Version</td><td>0.8.3</td></tr>
+      <tr><td>Version</td><td>0.9.0</td></tr>
       <tr><td>Platform</td><td>Windows or Linux for the front-desk machine, plus an Android app and an installable web app for every other device.</td></tr>
       <tr><td>Linux build</td><td>A .deb for Ubuntu, Debian and Mint, or an AppImage that runs on most other distributions without installing.</td></tr>
       <tr><td>Hardware</td><td>Any reasonably modern Windows PC. No server to buy, no cloud subscription in the middle.</td></tr>
       <tr><td>Devices</td><td>Unlimited phones, tablets and PCs on the same network. No per-device licence.</td></tr>
       <tr><td>Android app</td><td>Install it from <a href="https://play.google.com/store/apps/details?id=in.tbbn.slate" target="_blank" rel="noopener">Google Play</a>, then pair it with your front desk by scanning the QR at reception.</td></tr>
-      <tr><td>Internet</td><td>Not required. Bookings, check-in, folios, billing, housekeeping, reports and backups all run offline. Internet is used only for optional WhatsApp, invoice email and updates.</td></tr>
+      <tr><td>Internet</td><td>Not required. Bookings, check-in, folios, billing, housekeeping, reports and backups all run offline. Internet is used only for optional WhatsApp, invoice email, cloud backup, use away from the hotel, and updates.</td></tr>
       <tr><td>Database</td><td>Embedded local database on the front-desk machine.</td></tr>
       <tr><td>Backups</td><td>Daily and automatic, 30 retained, taken safely while live. Restore is staged and keeps the replaced database.</td></tr>
       <tr><td>Scanning</td><td>Windows flatbed scanners driven from the app, with camera and file upload as alternatives.</td></tr>
-      <tr><td>Security</td><td>PIN authentication with hashed storage, six server-enforced roles, brute-force lockout, and an audit log.</td></tr>
+      <tr><td>Security</td><td>PIN authentication with hashed storage, six server-enforced roles, brute-force lockout, and an audit log. A changed PIN or a staff member switched off ends old sign-ins at once. Saved passwords for email and other services are encrypted.</td></tr>
       <tr><td>Payments</td><td>Cash, UPI, card and bank transfer recorded with references, plus a UPI QR on the invoice. Card numbers are actively refused.</td></tr>
       <tr><td>Compliance</td><td>C-Form / FRRO register with CSV export, GST invoicing with configurable room bands, GSTR-1 export and Tally XML export.</td></tr>
       <tr><td>Property size</td><td>Designed for roughly 5 to 100 rooms.</td></tr>

@@ -120,7 +120,7 @@ def main():
                  '16 reports, 6 staff roles, daily automatic backups'],
         who='hotels, resorts, guest houses and lodges of roughly 5 to 100 rooms. Not yet a fit if you need a live OTA channel manager today (Slate\'s is in testing and partnership approval) or manage several properties from one system.',
         faqs=[('Is there free hotel management software in India?', 'Fully free hotel software rarely includes GST invoicing, Form-III or support. Slate is free for 15 days as the complete product, then ₹1,800 a month flat, plus GST (₹21,600 a year) — a 20-room hotel paying ₹100 per room per month for a cloud PMS spends ₹24,000 a year, and a 40-room hotel ₹48,000.'),
-              ('Does it work on mobile?', 'Yes. The front-desk PC runs Slate, and staff use the Android app or the installable web app (including on iPhone) over the hotel Wi-Fi.')],
+              ('Does it work on mobile?', 'Yes. The front-desk PC runs Slate, and staff use the Android app or the installable web app (including on iPhone) over the hotel Wi-Fi. Away from the hotel, a phone can use Slate too: the owner allows that phone, it needs a screen lock, and the front-desk computer must be on and online. We set this up with you.')],
         wa_text="Hi, I'd like to download Slate hotel management software. Can you help me set it up?",
         crumb='Hotel management software free download')
 

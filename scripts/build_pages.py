@@ -19,7 +19,7 @@ FACTS = {
                   status='Available now', os='Windows 10/11 · Linux · Android'),
     'pass':  dict(name='Pass', price='7,500', unit='per billing computer per year', version='1.1.4',
                   status='Available now', os='Windows 10/11 · Linux · Android'),
-    'slate': dict(name='Slate', price='1,800', unit='per property per month, plus GST', version='0.8.3',
+    'slate': dict(name='Slate', price='1,800', unit='per property per month, plus GST', version='0.9.0',
                   status='Available now', os='Windows 10/11 · Linux · Android'),
 }
 
@@ -79,7 +79,7 @@ def download_page():
       {s_apk}
     </div>
     {s_store}
-    <p class="dl__trial"><strong>Trial starts in the app.</strong> Install on the front-desk PC, choose the free trial on the first screen and enter your hotel's name and phone. Needs internet for that one step. Want only guest IDs? <a href="{s_wa}" target="_blank" rel="noopener">Ask for Slate Guest ID</a>. The Android app pairs with that PC over your Wi-Fi. <a href="/slate/">About Slate</a></p>
+    <p class="dl__trial"><strong>Trial starts in the app.</strong> Install on the front-desk PC, choose the free trial on the first screen and enter your hotel's name and phone. Needs internet for that one step. Want only guest IDs? <a href="{s_wa}" target="_blank" rel="noopener">Ask for Slate Guest ID</a>. It can also run on one Android phone without a computer, with a licence key. For the rest of Slate, the Android app pairs with that PC over your Wi-Fi. <a href="/slate/">About Slate</a></p>
   </div>
 </div>'''.format(
         fv=f['version'], fos=f['os'], fp=f['price'], fu=f['unit'],
@@ -192,7 +192,7 @@ def pricing_page():
     <div class="pcard__name"><img src="/slate-icon.svg" alt="" width="32" height="32">Slate PMS</div>
     <p class="pcard__for">Full hotel management system for 5 to 100 rooms.</p>
     <div class="pcard__price">₹{sp}</div><div class="pcard__unit">{su}</div>
-    <ul><li>Not per room and not per device — unlimited phones and tablets on your network</li><li>Bookings, room board, rates, hourly stays, groups, folios</li><li>GST invoicing, C-Form, GSTR-1 and Tally export, 16 reports</li><li>Housekeeping, F&amp;B till, inventory, laundry, payroll</li><li>Windows, Linux and Android</li><li><strong>Only need guest IDs?</strong> Slate Guest ID is ₹500 per property per month, plus GST: ID register and C-Form</li></ul>
+    <ul><li>Not per room and not per device — unlimited phones and tablets on your network</li><li>Bookings, room board, rates, hourly stays, groups, folios</li><li>GST invoicing, C-Form, GSTR-1 and Tally export, 16 reports</li><li>Housekeeping, F&amp;B till, inventory, laundry, payroll</li><li>Windows, Linux and Android</li><li><strong>Only need guest IDs?</strong> Slate Guest ID is ₹500 per property per month, plus GST: ID register and C-Form. The ID register also works on one Android phone without a computer</li></ul>
     <a href="/download/#slate" class="btn btn--primary">{dl} Start 15-day trial</a>
   </div>
 </div>'''.format(fp=f['price'], fu=f['unit'], pp=p['price'], pu=p['unit'], sp=s['price'], su=s['unit'], dl=DL_ICON)

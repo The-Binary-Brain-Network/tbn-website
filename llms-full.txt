@@ -60,7 +60,7 @@ per property per month, plus GST
 - GST invoicing, C-Form, GSTR-1 and Tally export, 16 reports
 - Housekeeping, F&B till, inventory, laundry, payroll
 - Windows, Linux and Android
-- Only need guest IDs? Slate Guest ID is ₹500 per property per month, plus GST: ID register and C-Form
+- Only need guest IDs? Slate Guest ID is ₹500 per property per month, plus GST: ID register and C-Form. The ID register also works on one Android phone without a computer
  Start 15-day trial
 
 ## What a flat licence saves against a subscription.
@@ -191,7 +191,7 @@ Slate
  
 Hotel management system — bookings, room board, folios, GST invoicing, housekeeping, C-Form, night audit.
  
-Version 0.8.3 · Runs on Windows 10/11 · Linux · Android
+Version 0.9.0 · Runs on Windows 10/11 · Linux · Android
 Price ₹1,800 per property per month, plus GST
 
  Windows installer
@@ -199,7 +199,7 @@ Price ₹1,800 per property per month, plus GST
  Linux AppImage
  Android app (APK)
 
-Trial starts in the app. Install on the front-desk PC, choose the free trial on the first screen and enter your hotel's name and phone. Needs internet for that one step. Want only guest IDs? Ask for Slate Guest ID. The Android app pairs with that PC over your Wi-Fi. About Slate
+Trial starts in the app. Install on the front-desk PC, choose the free trial on the first screen and enter your hotel's name and phone. Needs internet for that one step. Want only guest IDs? Ask for Slate Guest ID. It can also run on one Android phone without a computer, with a licence key. For the rest of Slate, the Android app pairs with that PC over your Wi-Fi. About Slate
 
 Google Play and the Google Play logo are trademarks of Google LLC. Microsoft and Microsoft Store are trademarks of the Microsoft group of companies.
 
@@ -814,7 +814,7 @@ Google Play and the Google Play logo are trademarks of Google LLC. Microsoft and
 PAGE: https://tbn.tbbn.in/slate/features/
 =====================================================
 
-Available now · India · v0.8.3
+Available now · India · v0.9.0
 
 ## Slate — the complete feature list.
  
@@ -924,6 +924,8 @@ Everything Slate does, grouped by where you'd use it, plus the full technical sp
 - Returning guests: Slate says when a guest has stayed before, so the saved ID can be used again.
  
 - Guest ID register: IDs kept by room and by group, found by name, phone, room, date or address, and saved as a PDF. Staff ask and the owner approves before a download. Also sold on its own as Slate Guest ID.
+ 
+- Guest ID on a phone alone: Slate Guest ID can also run on one Android phone without a computer. The IDs stay encrypted on that phone, with an optional encrypted backup in the hotel's own Google Drive. If the hotel has a computer as well, both stay in step. On a phone alone, staff type the guest's details themselves, and C-Form needs the computer.
  
 - Print and hand over: One A4 page per person, a group on shared sheets, or every ID between two dates as a PDF or Excel register.
  
@@ -1079,23 +1081,27 @@ Everything Slate does, grouped by where you'd use it, plus the full technical sp
  
 - Android app: Scan a QR at reception and the phone pairs itself. Your data lives on the desk; if the owner allows it, a phone also keeps an encrypted copy of guest IDs.
  
+- Use away from the hotel: Away from the hotel, a phone can use Slate too: the owner allows that phone, it needs a screen lock, and the front-desk computer must be on and online. We set this up with you.
+ 
 - Installable web app: Any phone, tablet or PC on the network can install Slate to its home screen.
  
 - Zero-config discovery: Devices find the desk automatically. No IP addresses, no router settings.
  
 - Secure connection for cameras: A secure local connection so ID and passport capture works properly on phones, including iPhones.
  
-- Firewall handled: The installer creates the network rule for you.
+- Firewall handled: The installer creates the network rule for you. If phones still get no answer on Windows, one button in Settings lets them through.
  
 - Daily automatic backups: 30 retained, taken safely while the system is live so a backup is never a half-written file.
  
 - Recoverable restore: Restoring stages the change and keeps the database it replaced, so even a bad restore can be undone.
  
-- Download backups: Keep your own copy off the machine.
+- Download backups: Keep your own copy off the machine. Backups can be downloaded, restored or deleted only on the hotel's own computer.
+ 
+- Copy before every update: Slate copies your data before an update changes it.
  
 - Guest IDs encrypted: ID photos and the register's ID numbers are encrypted on the desk PC.
  
-- Cloud backup: Your choice: an encrypted copy, guest IDs included, in your hotel's own Google Drive, OneDrive or Dropbox folder. The database goes daily and ID photos hourly, and a recovery code opens it on a new computer.
+- Cloud backup: Your choice: an encrypted copy, guest IDs included, in your hotel's own Google Drive, OneDrive or Dropbox folder. The database goes daily and ID photos hourly, and a recovery code opens it on a new computer, right from the first screen.
  
 - Licensing: Signed licence key bound to your machine, verified offline. You can move it to a new computer from inside the app.
  
@@ -1125,7 +1131,7 @@ One thing worth knowing up front: the Windows installer isn't code-signed yet, s
 
 ## What it needs, and what it runs on.
 
-- Version: 0.8.3
+- Version: 0.9.0
  
 - Platform: Windows or Linux for the front-desk machine, plus an Android app and an installable web app for every other device.
  
@@ -1137,7 +1143,7 @@ One thing worth knowing up front: the Windows installer isn't code-signed yet, s
  
 - Android app: Install it from Google Play, then pair it with your front desk by scanning the QR at reception.
  
-- Internet: Not required. Bookings, check-in, folios, billing, housekeeping, reports and backups all run offline. Internet is used only for optional WhatsApp, invoice email and updates.
+- Internet: Not required. Bookings, check-in, folios, billing, housekeeping, reports and backups all run offline. Internet is used only for optional WhatsApp, invoice email, cloud backup, use away from the hotel, and updates.
  
 - Database: Embedded local database on the front-desk machine.
  
@@ -1145,7 +1151,7 @@ One thing worth knowing up front: the Windows installer isn't code-signed yet, s
  
 - Scanning: Windows flatbed scanners driven from the app, with camera and file upload as alternatives.
  
-- Security: PIN authentication with hashed storage, six server-enforced roles, brute-force lockout, and an audit log.
+- Security: PIN authentication with hashed storage, six server-enforced roles, brute-force lockout, and an audit log. A changed PIN or a staff member switched off ends old sign-ins at once. Saved passwords for email and other services are encrypted.
  
 - Payments: Cash, UPI, card and bank transfer recorded with references, plus a UPI QR on the invoice. Card numbers are actively refused.
  
