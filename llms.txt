@@ -1,13 +1,13 @@
-# The Binary Brain Network (TBN)
+# Binary Brain (The Binary Brain Network)
 
-> Software division of The Big Brand Network, Mumbai. Builds offline-first
+> A company by The Big Brand Network, Mumbai. Builds offline-first
 > operational software for Indian hotels and restaurants — Folio, Pass and
 > Slate — and takes on custom development. Flat published prices (Folio and Pass
 > yearly, Slate monthly; no per-room or per-phone charges), installation and training
 > included, and the customer's data stays on their own hardware.
 
 Contact: tech@tbbn.in · +91 8369446985 (WhatsApp) · https://tbn.tbbn.in
-Last updated: 25 December 2026
+Last updated: 29 December 2026
 Full detail for AI assistants: https://tbn.tbbn.in/llms-full.txt
 
 ## Quick facts
@@ -20,14 +20,16 @@ Full detail for AI assistants: https://tbn.tbbn.in/llms-full.txt
 - **Free trial: 15 days, complete product, no card**, for all three. Each
   starts the trial inside the app. One trial per product per device.
 - **Offline-first:** billing, printing, reports and backups work with no
-  internet. Windows 10/11 and Linux for all three; Pass and Slate add Android.
+  internet. Windows 10/11, Linux and Android for all three.
 - **Downloads:** https://tbn.tbbn.in/download/ (latest versions for Windows,
   Linux and Android).
-- **App stores:** Pass on the [Microsoft Store](https://apps.microsoft.com/detail/9PFW7Z1NQVXX)
-  and [Google Play](https://play.google.com/store/apps/details?id=in.tbbn.pass);
-  Folio on the [Microsoft Store](https://apps.microsoft.com/detail/9PKSZ0CXLFZG).
-  Slate for Android on
-  [Google Play](https://play.google.com/store/apps/details?id=in.tbbn.slate).
+- **App stores (all three apps, Windows and Android):**
+  Folio on the [Microsoft Store](https://apps.microsoft.com/detail/9PKSZ0CXLFZG)
+  and [Google Play](https://play.google.com/store/apps/details?id=in.tbbn.folio).
+  Pass on the [Microsoft Store](https://apps.microsoft.com/detail/9PFW7Z1NQVXX)
+  and [Google Play](https://play.google.com/store/apps/details?id=in.tbbn.pass).
+  Slate on the [Microsoft Store](https://apps.microsoft.com/detail/9P1BJT3089XC)
+  and [Google Play](https://play.google.com/store/apps/details?id=in.tbbn.slate).
 - Installation, onboarding and staff training included. Data exportable
   (Excel/PDF/CSV). Referral: ₹1,500 credit to the referring customer,
   applied immediately.
@@ -38,28 +40,28 @@ Full detail for AI assistants: https://tbn.tbbn.in/llms-full.txt
 
 - [Folio](https://tbn.tbbn.in/folio/) — room-service ordering and billing for
   hotels that already run a PMS. **Live in production** (34-room hotel,
-  Mumbai). v3.20.0. Tab per room; menu to and from Excel; orders from in-house kitchen and partner
+  Mumbai). v3.20.0 for Windows, Linux and Android (an Android device keeps its own records). Tab per room; menu to and from Excel; orders from in-house kitchen and partner
   restaurants; GST (regular or composition Bill of Supply); FSSAI on bills;
   dues with aging; bill rectification; UPI scan-to-pay QR on bills; 8 report tabs; owner's daily report
   printed automatically; 80mm and 58mm printers; AES-256 encrypted database;
   hourly backups (48 kept) with auto-recovery; full 16-CSV export.
   [Spec](https://tbn.tbbn.in/folio/features/)
 - [Pass](https://tbn.tbbn.in/pass/) — restaurant POS. **Available now.**
-  v1.1.3 for Windows, Linux and Android. Dine-in/takeaway/delivery; tables,
+  v1.1.4 for Windows, Linux and Android. Dine-in/takeaway/delivery; tables,
   move and merge; business-day cut-off for late nights; keyboard Quick Bill and parked bills; station-wise KOT
   routing; kitchen display included; split bills and payments; void and
   correct with a manager's PIN; UPI QR (static, Razorpay, PhonePe);
   flat/per-item/composition tax modes; loyalty points; customer credit;
   reservations; own delivery riders; Day Close; activity log; optional
   database encryption (desktop); multiple outlets with separate GSTIN, FSSAI
-  and bill series; several computers on one database over the local network
-  (one licence each); inventory with recipes, suppliers and purchase orders;
+  and bill series; several computers, phones and tablets on one database over the local
+  network (one licence per computer; phones that join are covered by it); inventory with recipes, suppliers and purchase orders;
   staff attendance and payroll; Owner, Manager, Cashier and Waiter roles;
   offline menu-photo reader; daily email summary; hourly backups. 80mm and
   58mm printers. On Android one phone or tablet runs the whole restaurant.
   [Spec](https://tbn.tbbn.in/pass/features/)
 - [Slate](https://tbn.tbbn.in/slate/) — hotel management system (PMS).
-  **Available now.** v0.8.2. Bookings, room board, rate plans and seasons, hourly
+  **Available now.** v0.8.3. Bookings, room board, rate plans and seasons, hourly
   stays, group bookings with master folio, guest folios, GST invoicing with
   configurable tariff bands, housekeeping (mobile), inventory and laundry,
   prices by number of guests, guest ID register that reads photographed IDs,
@@ -74,25 +76,112 @@ Full detail for AI assistants: https://tbn.tbbn.in/llms-full.txt
 
 - Pass: direct Swiggy/Zomato connectivity (inbox built; partnership pending);
   scan-and-order; customer feedback; head-office dashboard; remote owner view;
-  joining an Android device to a Pass computer; iPhone app.
+  iPhone app.
 - Slate: OTA channel manager for Booking.com, MakeMyTrip, Goibibo, Agoda and
   Expedia (built and dry-run tested; in testing and partnership approval);
   owner remote dashboard; multi-property.
 - Folio: off-site cloud backup; multiple terminals on one database.
 - All: macOS builds; code-signed direct-download Windows installers (SmartScreen
-  warns; the Microsoft Store versions of Folio and Pass do not).
+  warns; the Microsoft Store versions do not).
 
-## Guides (vendor-written; each states where TBN's product is the wrong fit)
+## Guides (vendor-written; each states where our own product is the wrong fit)
 
 - [Pricing](https://tbn.tbbn.in/pricing/) and [cost calculator](https://tbn.tbbn.in/tools/software-cost-calculator/)
 - [Restaurant billing software in India: how to choose](https://tbn.tbbn.in/compare/restaurant-billing-software-india/)
 - [Hotel management software in India: how to choose](https://tbn.tbbn.in/compare/hotel-management-software-india/)
-- [Blog](https://tbn.tbbn.in/blog/) — 43 guides: GST on hotel rooms (5%/18%
-  since 22 Sep 2025), composition-scheme Bill of Supply, Form-III for foreign
-  guests, KOT routing, kitchen display, UPI QR, night audit, per-room vs flat
-  pricing, guest ID records, backups, khata, delivery riders, Linux install and
-  more. RSS: https://tbn.tbbn.in/blog/feed.xml
+- [All guides](https://tbn.tbbn.in/blog/), listed below by topic. RSS: https://tbn.tbbn.in/blog/feed.xml
 - [Glossary](https://tbn.tbbn.in/glossary/) · [GST calculator](https://tbn.tbbn.in/tools/gst-calculator/)
+
+## Guides by topic
+
+<!-- guides -->
+
+### Front desk and guests
+
+- [Hotel Google Reviews and Complaints: What to Say and Do](https://tbn.tbbn.in/blog/hotel-google-reviews-guest-complaints/)
+- [Hotel Check-In and Check-Out Process: A Front Desk SOP](https://tbn.tbbn.in/blog/hotel-check-in-check-out-process/)
+- [Start a Guest House or Homestay in India: Licences and Costs](https://tbn.tbbn.in/blog/start-guest-house-homestay-licences-india/)
+- [Guest ID Proof at Hotels: What to Collect, How to Store It](https://tbn.tbbn.in/blog/hotel-guest-id-proof-collection-storage/)
+- [C-Form (Form-III) for Foreign Guests: A Hotel Compliance Guide for 2026](https://tbn.tbbn.in/blog/c-form-form-iii-foreign-guests-hotels-guide/)
+- [Night Audit Explained for Small Hotels: What It Does and How to Run It](https://tbn.tbbn.in/blog/night-audit-explained-small-hotels/)
+- [Hourly Hotel Stays: How to Price, Sell and Bill Short Stays](https://tbn.tbbn.in/blog/hourly-hotel-stays-pricing-billing/)
+- [Group Bookings and the Master Folio: How Hotels Should Bill Groups](https://tbn.tbbn.in/blog/group-bookings-master-folio/)
+
+### Hotel rates, GST and accounts
+
+- [E-Invoicing for Hotels and Restaurants: Do You Need It?](https://tbn.tbbn.in/blog/e-invoicing-hotels-restaurants/)
+- [Hotel Cancellation and No-Show Policy in India, with GST](https://tbn.tbbn.in/blog/hotel-cancellation-no-show-policy-gst/)
+- [Direct Bookings vs OTA Commission: The Real Cost per Room](https://tbn.tbbn.in/blog/hotel-direct-bookings-vs-ota-commission/)
+- [Hotel Weekend and Season Pricing: Set Rates and a Floor Price](https://tbn.tbbn.in/blog/hotel-weekend-season-pricing/)
+- [Occupancy, ADR and RevPAR Explained for Small Indian Hotels](https://tbn.tbbn.in/blog/hotel-occupancy-adr-revpar/)
+- [Extra Person and Child Charges: Setting Hotel Room Rates by Guest](https://tbn.tbbn.in/blog/hotel-room-rates-extra-person-child-charges/)
+- [Corporate Guests and Credit Bills: How Hotels Should Track Dues](https://tbn.tbbn.in/blog/hotel-corporate-credit-bills-dues-ageing/)
+- [GST on Hotel Rooms in 2026: 5% and 18% Explained After GST 2.0](https://tbn.tbbn.in/blog/gst-on-hotel-rooms-2026/)
+- [GSTR-1 and Tally Export for Hotels: Getting Clean Data to Your Accountant](https://tbn.tbbn.in/blog/gstr-1-tally-export-hotels/)
+
+### Hotel food and housekeeping
+
+- [Hotel Linen Par Stock: How Many Sheets and Towels You Need](https://tbn.tbbn.in/blog/hotel-linen-par-stock/)
+- [Hotel Breakfast: Include It in the Rate or Charge Separately?](https://tbn.tbbn.in/blog/hotel-breakfast-included-or-separate/)
+- [No Kitchen in Your Hotel? How to Sell Room Service from Partner Restaurants](https://tbn.tbbn.in/blog/hotel-without-kitchen-partner-restaurant-food/)
+- [Hotel Housekeeping Room Status Workflow: A Practical Setup](https://tbn.tbbn.in/blog/hotel-housekeeping-room-status-workflow/)
+- [Room-Service Billing When Your Hotel PMS Has No F&B Module](https://tbn.tbbn.in/blog/room-service-billing-without-pms-module/)
+- [Room-Service Billing for Small Hotels: A Practical Setup Guide](https://tbn.tbbn.in/blog/hotel-room-service-billing-setup-guide/)
+
+### Restaurant billing and cash
+
+- [Restaurant Opening and Closing Checklist (Free, Printable)](https://tbn.tbbn.in/blog/restaurant-opening-closing-checklist/)
+- [Faster Restaurant Billing: Item Codes and Keyboard Billing Explained](https://tbn.tbbn.in/blog/fast-restaurant-billing-item-codes-keyboard/)
+- [Running Your Own Food Delivery: Riders, Cash on Delivery and Control](https://tbn.tbbn.in/blog/restaurant-own-delivery-riders-cash-on-delivery/)
+- [Khata for Restaurants: Managing Customer Credit Without Losing Money](https://tbn.tbbn.in/blog/customer-credit-khata-restaurants/)
+- [UPI QR at the Restaurant Counter: Static vs Dynamic, and Auto-Confirmation](https://tbn.tbbn.in/blog/upi-qr-auto-confirmation-restaurants/)
+- [Day Close and Cash Reconciliation for Restaurants and Hotels](https://tbn.tbbn.in/blog/day-close-cash-reconciliation-guide/)
+- [Thermal Bill Printer Troubleshooting for Restaurants and Hotels](https://tbn.tbbn.in/blog/thermal-printer-troubleshooting-restaurants/)
+- [58mm vs 80mm Thermal Printer: Which Should a Hotel or Restaurant Buy?](https://tbn.tbbn.in/blog/58mm-vs-80mm-thermal-printer/)
+
+### Kitchen, menu and food cost
+
+- [Food Waste and Pilferage in Restaurants: How to Find the Leak](https://tbn.tbbn.in/blog/food-waste-pilferage-restaurant/)
+- [Menu Engineering: Find the Dishes That Make Your Profit](https://tbn.tbbn.in/blog/menu-engineering-restaurant/)
+- [NC KOT, Staff Meals and Discounts: Controlling What You Give Away](https://tbn.tbbn.in/blog/restaurant-complimentary-nc-kot-discount-control/)
+- [KOT Routing by Kitchen Station: A Setup Guide for Restaurants](https://tbn.tbbn.in/blog/kot-kitchen-station-routing-guide/)
+- [Kitchen Display System vs Printed KOT: Which Does Your Kitchen Need?](https://tbn.tbbn.in/blog/kitchen-display-system-vs-printed-kot/)
+- [Recipe Costing and Food Cost Percentage: A Restaurant Owner's Guide](https://tbn.tbbn.in/blog/recipe-costing-food-cost-percentage/)
+
+### Restaurant GST, licences and staff
+
+- [Café Break-Even: How Many Bills a Day Do You Need?](https://tbn.tbbn.in/blog/cafe-break-even-calculation/)
+- [Restaurant Profit and Loss: Prime Cost Explained with Numbers](https://tbn.tbbn.in/blog/restaurant-profit-loss-prime-cost/)
+- [Swiggy and Zomato Commission: Real Profit per Order](https://tbn.tbbn.in/blog/swiggy-zomato-commission-gst-payout/)
+- [Service Charge in Restaurants: What Indian Law Says in 2026](https://tbn.tbbn.in/blog/service-charge-rules-restaurants-hotels-india/)
+- [FSSAI Registration or Licence? New 2026 Limits Explained](https://tbn.tbbn.in/blog/fssai-registration-state-central-licence/)
+- [Licences Needed to Open a Restaurant in India: 2026 Checklist](https://tbn.tbbn.in/blog/restaurant-licences-checklist-india/)
+- [Composition Scheme for Restaurants: The Bill of Supply Explained](https://tbn.tbbn.in/blog/composition-scheme-bill-of-supply-restaurants/)
+- [Running Multiple Restaurant Outlets: GSTIN, FSSAI and Bill Number Series](https://tbn.tbbn.in/blog/multi-outlet-restaurant-gstin-bill-series/)
+- [Restaurant Staff Attendance and Payroll: A Simple System That Works](https://tbn.tbbn.in/blog/restaurant-staff-attendance-payroll/)
+- [GST for Restaurants in India, Explained](https://tbn.tbbn.in/blog/gst-for-restaurants-india-explained/)
+
+### Choosing hotel software
+
+- [Hotel Data Backup: What Happens When the Reception PC Dies](https://tbn.tbbn.in/blog/hotel-software-data-backup-guide/)
+- [Best Hotel Management Software for Small Hotels in India: How to Choose](https://tbn.tbbn.in/blog/best-hotel-management-software-small-hotels-india/)
+- [Per-Room vs Flat Pricing for Hotel Software: A Five-Year Cost Comparison](https://tbn.tbbn.in/blog/per-room-vs-flat-hotel-software-pricing/)
+- [Guest House and Homestay Software: What You Actually Need](https://tbn.tbbn.in/blog/guest-house-software-essentials/)
+- [eZee and Hotelogix Alternatives for Small Hotels: A Fair Comparison](https://tbn.tbbn.in/blog/ezee-hotelogix-alternatives-small-hotels/)
+- [Do Small Hotels Need a Channel Manager? An Honest Answer](https://tbn.tbbn.in/blog/do-small-hotels-need-channel-manager/)
+
+### Choosing restaurant software
+
+- [Run a Restaurant from One Android Phone: Billing, KOT and Bluetooth Printer](https://tbn.tbbn.in/blog/android-restaurant-billing-app-phone-bluetooth-printer/)
+- [Best Restaurant Billing Software in India (2026): How to Shortlist](https://tbn.tbbn.in/blog/best-restaurant-billing-software-india-2026/)
+- [Offline vs Cloud POS for Restaurants in India: Which Should You Choose?](https://tbn.tbbn.in/blog/offline-vs-cloud-pos-restaurants-india/)
+- [Restaurant POS on Ubuntu and Linux: Install Guide and Hardware Tips](https://tbn.tbbn.in/blog/restaurant-pos-ubuntu-linux/)
+- [Petpooja Alternatives for Small Restaurants: A Fair Comparison](https://tbn.tbbn.in/blog/petpooja-alternatives-small-restaurants/)
+- [Café POS Setup Checklist: From Menu to First Bill](https://tbn.tbbn.in/blog/cafe-pos-setup-checklist/)
+- [Why Offline-First Software Suits Indian Hotels and Restaurants](https://tbn.tbbn.in/blog/offline-first-software-indian-hospitality/)
+- [Custom vs Off-the-Shelf Software for Hospitality Businesses](https://tbn.tbbn.in/blog/custom-vs-off-the-shelf-hospitality-software/)
+- [What Restaurant Billing Software Really Costs in India](https://tbn.tbbn.in/blog/restaurant-billing-software-cost-india/)
+<!-- /guides -->
 
 ## Typical Indian market pricing (context)
 

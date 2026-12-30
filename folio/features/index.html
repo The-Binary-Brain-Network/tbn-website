@@ -5,7 +5,7 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var c=null;try{c=localStorage.getItem("tbn-consent")}catch(e){}var g=c==="granted"?"granted":"denied";gtag("consent","default",{ad_storage:g,ad_user_data:g,ad_personalization:g,analytics_storage:g,functionality_storage:"granted",security_storage:"granted",wait_for_update:500});gtag("set","ads_data_redaction",true);gtag("set","url_passthrough",true);})();</script>
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-TFBHC2VR');</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Folio — Complete Feature List &amp; Technical Specification | TBN</title>
+<title>Folio — Complete Feature List &amp; Technical Specification | Binary Brain</title>
 <meta name="description" content="Every feature in Folio, the room-service billing system for hotels — tabs, orders, dues, billing, rectification, reports, security and backups — plus the full technical specification.">
 <link rel="canonical" href="https://tbn.tbbn.in/folio/features/">
 <meta property="og:title" content="Folio — Complete Feature List &amp; Technical Specification">
@@ -17,104 +17,16 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Folio, room-service ordering and billing for hotels">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0E1015">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="icon" type="image/svg+xml" href="/folio-icon.svg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{--ink:#0E1015;--ink2:#15181F;--paper:#F7F5F0;--paper-dim:#EDEAE2;--amber:#E8A33D;--amber-dim:#7A5A24;--slate:#5A6270;--slate-light:#8A92A0;--green:#3D7A5C;--line:rgba(247,245,240,0.1);--whatsapp:#25D366;--mono:'Space Mono',monospace;--sans:'Inter',sans-serif;}
-*{box-sizing:border-box;margin:0;padding:0;}html{scroll-behavior:smooth;}
-body{background:var(--ink);color:var(--paper);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
-a{color:inherit;text-decoration:none;}
-.container{max-width:1180px;margin:0 auto;padding:0 32px;}.container--narrow{max-width:900px;}
-@media(max-width:640px){.container{padding:0 20px;}}
-.grid-texture{position:fixed;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;opacity:0.4;pointer-events:none;z-index:0;}
-.nav{position:sticky;top:0;z-index:100;background:rgba(14,16,21,0.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
-.nav__inner{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px;}
-.nav__brand{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:14px;}
-.nav__brand-mark{width:28px;height:28px;border:1.5px solid var(--amber);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:var(--amber);}
-.nav__brand-name{font-weight:700;white-space:nowrap;}.nav__brand-name span{color:var(--slate-light);font-weight:400;}
-.nav__links{display:flex;gap:26px;list-style:none;align-items:center;}
-.nav__links a{font-size:13px;font-family:var(--mono);color:var(--slate-light);}
-.nav__links a:hover{color:var(--paper);}
-.nav__right{display:flex;align-items:center;gap:14px;}
-.nav__phone{font-family:var(--mono);font-size:12px;color:var(--slate-light);}
-.nav__cta{font-family:var(--mono);font-size:12px;font-weight:700;background:var(--whatsapp);color:#0B2E1A;padding:10px 18px;display:inline-flex;align-items:center;gap:8px;}
-.nav__cta svg{width:14px;height:14px;fill:currentColor;}
-@media(max-width:1000px){.nav__links,.nav__phone{display:none;}}
-.breadcrumb{font-family:var(--mono);font-size:12px;color:var(--slate-light);padding:24px 0 0;position:relative;z-index:1;}
-.breadcrumb a{color:var(--slate-light);}.breadcrumb a:hover{color:var(--amber);}.breadcrumb span{color:var(--paper);}
-.hero{position:relative;z-index:1;padding:48px 0 64px;border-bottom:1px solid var(--line);}
-.hero__eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#6FCB9A;background:rgba(61,122,92,0.15);padding:7px 14px;margin-bottom:22px;}
-.hero__eyebrow::before{content:'';width:7px;height:7px;background:var(--green);border-radius:50%;}
-.hero__title{font-size:clamp(32px,4.8vw,48px);font-weight:800;letter-spacing:-0.02em;line-height:1.08;margin-bottom:20px;max-width:820px;}
-.hero__desc{font-size:17px;color:var(--slate-light);max-width:660px;line-height:1.75;margin-bottom:26px;}
-.hero__actions{display:flex;gap:14px;flex-wrap:wrap;}
-.btn{font-family:var(--mono);font-size:13px;font-weight:700;padding:13px 24px;display:inline-flex;align-items:center;gap:10px;transition:all 0.15s;border:none;cursor:pointer;letter-spacing:0.02em;}
-.btn svg{width:15px;height:15px;fill:currentColor;flex-shrink:0;}
-.btn--whatsapp{background:var(--whatsapp);color:#0B2E1A;}.btn--whatsapp:hover{background:#2fe377;}
-.btn--primary{background:var(--amber);color:var(--ink);}.btn--primary:hover{background:#f4b65a;}
-.btn--ghost{border:1px solid var(--line);color:var(--paper);background:none;}.btn--ghost:hover{border-color:var(--paper);}
-.section{position:relative;z-index:1;padding:64px 0;border-bottom:1px solid var(--line);}
-.section-head{margin-bottom:36px;max-width:720px;}
-.section-tag{font-family:var(--mono);font-size:12px;color:var(--amber);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:14px;}
-.section-title{font-size:clamp(24px,3vw,32px);font-weight:800;letter-spacing:-0.01em;line-height:1.2;margin-bottom:12px;}
-.section-sub{color:var(--slate-light);font-size:15.5px;line-height:1.7;}
-.fgroup{margin-bottom:44px;}
-.fgroup:last-child{margin-bottom:0;}
-.fgroup__head{display:flex;align-items:baseline;gap:14px;padding-bottom:12px;border-bottom:1px solid var(--line);margin-bottom:20px;}
-.fgroup__num{font-family:var(--mono);font-size:12px;color:var(--amber);font-weight:700;}
-.fgroup__title{font-size:20px;font-weight:700;letter-spacing:-0.01em;}
-.ftable{width:100%;border-collapse:collapse;}
-.ftable tr{border-bottom:1px solid rgba(247,245,240,0.05);}
-.ftable tr:last-child{border-bottom:none;}
-.ftable td{padding:11px 0;vertical-align:top;font-size:14.5px;line-height:1.6;}
-.ftable td:first-child{width:34%;padding-right:24px;color:var(--paper);font-weight:600;}
-.ftable td:last-child{color:var(--slate-light);}
-@media(max-width:700px){.ftable td{display:block;padding:6px 0;}.ftable td:first-child{width:100%;padding-right:0;padding-top:14px;}.ftable td:last-child{padding-bottom:14px;}}
-.roadmap{border:1px dashed rgba(138,146,160,0.35);background:rgba(21,24,31,0.5);padding:36px 36px;}
-@media(max-width:640px){.roadmap{padding:26px 22px;}}
-.roadmap__label{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--slate-light);border:1px solid rgba(138,146,160,0.3);padding:6px 12px;margin-bottom:22px;}
-.roadmap__label::before{content:'';width:7px;height:7px;background:var(--slate);border-radius:50%;}
-.roadmap__list{display:grid;grid-template-columns:1fr 1fr;gap:26px;}
-@media(max-width:760px){.roadmap__list{grid-template-columns:1fr;}}
-.roadmap__item{border-left:2px solid rgba(138,146,160,0.25);padding-left:18px;}
-.roadmap__item-title{font-size:16px;font-weight:700;color:var(--paper-dim);margin-bottom:7px;}
-.roadmap__item-desc{font-size:13.5px;color:var(--slate-light);line-height:1.7;}
-.spec{width:100%;border-collapse:collapse;background:var(--ink2);border:1px solid var(--line);font-family:var(--mono);}
-.spec tr{border-bottom:1px solid var(--line);}
-.spec tr:last-child{border-bottom:none;}
-.spec td{padding:13px 18px;font-size:13px;vertical-align:top;}
-.spec td:first-child{width:32%;color:var(--amber);letter-spacing:0.04em;text-transform:uppercase;font-size:11px;font-weight:700;padding-right:20px;}
-.spec td:last-child{color:var(--paper-dim);line-height:1.65;}
-@media(max-width:640px){.spec td{display:block;}.spec td:first-child{padding-bottom:4px;}.spec td:last-child{padding-top:0;}}
-.parent-strip{background:var(--paper);color:var(--ink);position:relative;z-index:1;}
-.parent-strip__inner{display:flex;align-items:center;justify-content:space-between;padding:44px 0;flex-wrap:wrap;gap:24px;}
-.parent-strip__text{font-size:14px;color:var(--slate);max-width:520px;}.parent-strip__text strong{color:var(--ink);}
-.parent-strip__link{font-family:var(--mono);font-size:13px;font-weight:700;color:var(--ink);border-bottom:2px solid var(--ink);padding-bottom:2px;}
-.cta{position:relative;z-index:1;padding:80px 0;text-align:center;}
-.cta__title{font-size:clamp(26px,3.6vw,38px);font-weight:800;letter-spacing:-0.01em;margin-bottom:14px;}
-.cta__sub{color:var(--slate-light);font-size:15.5px;margin-bottom:30px;max-width:560px;margin-left:auto;margin-right:auto;}
-.cta__actions{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-bottom:22px;}
-.cta__contact{display:flex;justify-content:center;gap:32px;flex-wrap:wrap;font-family:var(--mono);font-size:13px;color:var(--slate-light);}
-.footer{position:relative;z-index:1;border-top:1px solid var(--line);padding:44px 0;}
-.footer__inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;}
-.footer__text{font-family:var(--mono);font-size:12px;color:var(--slate);}
-.footer__links{display:flex;gap:24px;flex-wrap:wrap;}
-.footer__links a{font-family:var(--mono);font-size:12px;color:var(--slate-light);}
-::selection{background:var(--amber);color:var(--ink);}
-:focus-visible{outline:2px solid var(--amber);outline-offset:2px;}
-</style>
-<link rel="stylesheet" href="/assets/tbn.css">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
  "@type": "WebPage",
  "@id": "https://tbn.tbbn.in/folio/features/#webpage",
  "url": "https://tbn.tbbn.in/folio/features/",
- "name": "Folio — Complete Feature List & Technical Specification | TBN",
+ "name": "Folio — Complete Feature List & Technical Specification | Binary Brain",
  "description": "Every feature in Folio, the room-service billing system for hotels — tabs, orders, dues, billing, rectification, reports, security and backups — plus the full technical specification.",
  "inLanguage": "en-IN",
  "dateModified": "2026-12-25",
@@ -152,21 +64,26 @@ a{color:inherit;text-decoration:none;}
  ]
 }
 </script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Poppins:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css?v=1a3352d1">
 </head>
-<body>
+<body class="p-folio">
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TFBHC2VR" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<div class="grid-texture"></div>
+<a class="skip" href="#main">Skip to content</a>
 <header class="nav"><div class="container nav__inner">
-  <a href="/" class="nav__brand"><img class="nav__brand-logo" src="/assets/brand/tbbn-short-white.svg" alt="TBBN" width="72" height="26"><span class="nav__brand-name">The Binary Brain Network <span>/ Folio Spec</span></span></a>
-  <nav><ul class="nav__links"><li><a href="/folio/">Folio</a></li><li><a href="/folio/#pricing">Pricing</a></li><li><a href="/slate/">Slate</a></li><li><a href="/pass/">Pass</a></li><li><a href="/about/">About</a></li></ul></nav>
-  <div class="nav__right"><a href="tel:+918369446985" class="nav__phone">+91 8369446985</a><a href="https://wa.me/918369446985?text=Hi%2C%20I%27d%20like%20a%20Folio%20demo%20for%20my%20hotel." target="_blank" rel="noopener" class="nav__cta"><svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Z"/></svg>Request Demo</a></div>
+  <a href="/" class="nav__brand" aria-label="Binary Brain, home"><img src="/assets/brand/bbn-lockup-color.svg" alt="Binary Brain" width="160" height="38"></a>
+  <nav aria-label="Main"><ul class="nav__links"><li><a href="/folio/" aria-current="page"><img src="/folio-icon.svg" alt="" width="20" height="20">Folio</a></li><li><a href="/pass/"><img src="/pass-icon.svg" alt="" width="20" height="20">Pass</a></li><li><a href="/slate/"><img src="/slate-icon.svg" alt="" width="20" height="20">Slate</a></li><li><a href="/pricing/">Pricing</a></li><li><a href="/blog/">Guides</a></li><li><a href="/download/">Download</a></li></ul></nav>
+  <div class="nav__right"><a href="tel:+918369446985" class="nav__phone">+91 8369446985</a><a href="https://wa.me/918369446985?text=Hi%2C%20I%27d%20like%20a%20Folio%20demo%20for%20my%20hotel." target="_blank" rel="noopener" class="nav__cta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Z"/></svg>WhatsApp us</a></div>
 </div></header>
-<div class="container"><nav class="breadcrumb"><a href="/">TBN</a> / <a href="/folio/">Folio</a> / <span>Features</span></nav></div>
-<main>
+<div class="container"><nav class="breadcrumb"><a href="/">Home</a> / <a href="/folio/">Folio</a> / <span>Features</span></nav></div>
+<main id="main">
 
   <section class="hero"><div class="container">
     <img src="/folio-icon.svg" alt="Folio logo" width="64" height="64" style="display:block;margin-bottom:18px;">
-    <span class="hero__eyebrow">Live in Production · Mumbai · v3.20.0</span>
+    <span class="hero__eyebrow">For Windows, Linux and Android · v3.20.0</span>
     <h1 class="hero__title">Folio — the complete feature list.</h1>
     <p class="hero__desc">Everything Folio does, grouped by where you'd use it, plus the full technical specification. Nothing here is an add-on or an upgrade tier — every feature below is in the flat ₹6,500 annual licence.</p>
     <div class="hero__actions">
@@ -174,16 +91,16 @@ a{color:inherit;text-decoration:none;}
       <a href="/folio/#linux" class="btn btn--ghost">Download for Linux</a>
       <a href="/folio/" class="btn btn--ghost">Back to Folio</a>
     </div>
+    <div class="store-badges"><a href="https://apps.microsoft.com/detail/9PKSZ0CXLFZG" target="_blank" rel="noopener"><img class="store-badges__ms" src="/assets/badges/microsoft-store.svg" width="161" height="44" alt="Download Folio from the Microsoft Store"></a><a href="https://play.google.com/store/apps/details?id=in.tbbn.folio" target="_blank" rel="noopener"><img class="store-badges__gp" src="/assets/badges/google-play.png" width="170" height="66" alt="Get Folio on Google Play"></a></div>
   </div></section>
 
   <section class="section"><div class="container container--narrow">
     <div class="section-head">
-      <div class="section-tag">Feature List</div>
       <h2 class="section-title">Every screen, every function.</h2>
     </div>
 
     <div class="fgroup">
-      <div class="fgroup__head"><span class="fgroup__num">01</span><h3 class="fgroup__title">Tabs &amp; Orders</h3></div>
+      <div class="fgroup__head"><span class="fgroup__num">01</span><h3 class="fgroup__title">Tabs &amp; orders</h3></div>
       <table class="ftable"><tbody>
         <tr><td>Room tabs</td><td>One open tab per room, opened at check-in with guest name, phone and check-in date. Running total always visible.</td></tr>
         <tr><td>Payment modes per tab</td><td>Settle on checkout, daily, or per order — set per tab to match how that guest is paying.</td></tr>
@@ -222,7 +139,7 @@ a{color:inherit;text-decoration:none;}
     </div>
 
     <div class="fgroup">
-      <div class="fgroup__head"><span class="fgroup__num">03</span><h3 class="fgroup__title">Dues &amp; Pay-Later</h3></div>
+      <div class="fgroup__head"><span class="fgroup__num">03</span><h3 class="fgroup__title">Dues &amp; pay-later</h3></div>
       <table class="ftable"><tbody>
         <tr><td>On-account bills</td><td>A corporate guest signs and leaves; the room frees up for the next guest while the bill stays tracked.</td></tr>
         <tr><td>Revenue recognition</td><td>Dues are not counted as revenue until actually collected, so your reports show cash reality.</td></tr>
@@ -235,7 +152,7 @@ a{color:inherit;text-decoration:none;}
     </div>
 
     <div class="fgroup">
-      <div class="fgroup__head"><span class="fgroup__num">04</span><h3 class="fgroup__title">Menu, Restaurants &amp; Inventory</h3></div>
+      <div class="fgroup__head"><span class="fgroup__num">04</span><h3 class="fgroup__title">Menu, restaurants &amp; inventory</h3></div>
       <table class="ftable"><tbody>
         <tr><td>Partner restaurants</td><td>Add the restaurants you source from, with address, phone and display order.</td></tr>
         <tr><td>Menu items</td><td>Source, cost price, selling price, unit (half, full, plate, pieces), category, GST rate and availability.</td></tr>
@@ -265,7 +182,7 @@ a{color:inherit;text-decoration:none;}
     </div>
 
     <div class="fgroup">
-      <div class="fgroup__head"><span class="fgroup__num">06</span><h3 class="fgroup__title">Security &amp; Data</h3></div>
+      <div class="fgroup__head"><span class="fgroup__num">06</span><h3 class="fgroup__title">Security &amp; data</h3></div>
       <table class="ftable"><tbody>
         <tr><td>Database encryption</td><td>AES-256-CBC with the key derived from the machine itself — copy the file to another PC and it's unreadable.</td></tr>
         <tr><td>Manager PIN</td><td>4–8 digits, stored as a salted PBKDF2-SHA256 hash (200,000 iterations), guarding refunds, write-offs, bill corrections, day close and factory reset.</td></tr>
@@ -296,11 +213,10 @@ a{color:inherit;text-decoration:none;}
 
   <section class="section"><div class="container container--narrow">
     <div class="section-head">
-      <div class="section-tag">On The Roadmap</div>
       <h2 class="section-title">Coming to Folio.</h2>
     </div>
     <div class="roadmap">
-      <div class="roadmap__label">Coming Soon</div>
+      <div class="roadmap__label">Coming soon</div>
       <div class="roadmap__list">
         <div class="roadmap__item">
           <h3 class="roadmap__item-title">Off-site cloud backup</h3>
@@ -312,13 +228,12 @@ a{color:inherit;text-decoration:none;}
 
   <section class="section"><div class="container container--narrow">
     <div class="section-head">
-      <div class="section-tag">Technical Specification</div>
       <h2 class="section-title">What it needs, and what it runs on.</h2>
     </div>
     <table class="spec"><tbody>
       <tr><td>Version</td><td>3.20.0 (December 2026)</td></tr>
-      <tr><td>Platform</td><td>Windows 10 or 11 (64-bit) — one-click installer with desktop and Start Menu shortcuts. Linux (64-bit) as a single AppImage. Both update themselves. Also on the <a href="https://apps.microsoft.com/detail/9PKSZ0CXLFZG" target="_blank" rel="noopener">Microsoft Store</a>, which installs its own updates.</td></tr>
-      <tr><td>Hardware</td><td>Any Windows 10/11 or Linux PC the property already owns. No server, no new hardware.</td></tr>
+      <tr><td>Platform</td><td>Windows 10 or 11 (64-bit) — one-click installer with desktop and Start Menu shortcuts. Linux (64-bit) as a single AppImage. Both update themselves. Android 7.0 or newer from <a href="https://play.google.com/store/apps/details?id=in.tbbn.folio" target="_blank" rel="noopener">Google Play</a>. Also on the <a href="https://apps.microsoft.com/detail/9PKSZ0CXLFZG" target="_blank" rel="noopener">Microsoft Store</a>. The stores install their own updates. Each device keeps its own records.</td></tr>
+      <tr><td>Hardware</td><td>Any Windows 10/11 or Linux PC, or Android phone or tablet, the property already owns. No server, no new hardware.</td></tr>
       <tr><td>Printing</td><td>80mm and 58mm thermal receipt printers, printed silently with no dialog, with automatic setup for common models. Works with any printer installed on the system. Includes a raw fallback for cheap printers that ignore the standard cut command.</td></tr>
       <tr><td>Internet</td><td>Not required. Every core operation works fully offline. Internet is used only for updates, crash reports and the WhatsApp share link.</td></tr>
       <tr><td>Database</td><td>Embedded local database (17 tables), AES-256-CBC encrypted, bound to the machine. Changes written to disk within half a second.</td></tr>
@@ -334,10 +249,6 @@ a{color:inherit;text-decoration:none;}
   </div></section>
 
 </main>
-<div class="parent-strip"><div class="container parent-strip__inner">
-  <p class="parent-strip__text">Folio is built by <strong>The Binary Brain Network</strong>, the software division of <strong>The Big Brand Network</strong>.</p>
-  <a href="https://tbbn.in" target="_blank" rel="noopener" class="parent-strip__link">Visit TBBN Agency</a>
-</div></div>
 <section class="cta"><div class="container container--narrow">
   <h2 class="cta__title">Want to see it on your own hotel's data?</h2>
   <p class="cta__sub">We'll install Folio, run onboarding and train your front desk — free for the first 15 days.</p>
@@ -347,15 +258,12 @@ a{color:inherit;text-decoration:none;}
   </div>
   <div class="cta__contact"><a href="tel:+918369446985">+91 8369446985</a><a href="mailto:tech@tbbn.in">tech@tbbn.in</a></div>
 </div></section>
-<footer class="footer"><div class="container footer__inner">
-  <a class="footer__logo" href="https://tbbn.in" target="_blank" rel="noopener"><img src="/assets/brand/tbbn-logo-white.svg" alt="The Big Brand Network" width="134" height="56" loading="lazy"></a>
-    <span class="footer__text">© 2026 THE BINARY BRAIN NETWORK — A TBBN DIVISION</span>
-  <div class="footer__links">
-    <a href="/">TBN HOME</a><a href="/folio/">FOLIO</a><a href="/pass/">PASS</a><a href="/slate/">SLATE</a><a href="/pricing/">PRICING</a><a href="/download/">DOWNLOAD</a>
-    <a href="/custom-software/">CUSTOM</a><a href="/compare/">COMPARE</a><a href="/blog/">BLOG</a><a href="/glossary/">GLOSSARY</a><a href="/tools/">TOOLS</a><a href="/about/">ABOUT</a><a href="/privacy/">PRIVACY</a><a href="/terms/">TERMS</a>
-    <a href="tel:+918369446985">+91 8369446985</a><a href="mailto:tech@tbbn.in">TECH@TBBN.IN</a>
-  </div>
+<footer class="footer"><div class="container">
+  <div class="footer__grid"><div class="footer__brand"><img src="/assets/brand/bbn-lockup-white.svg" alt="Binary Brain" width="190" height="45" loading="lazy"><p>Software that keeps work moving, for hotels and restaurants in India.</p></div><div><h2>Products</h2><ul><li><a href="/folio/">Folio, hotel food billing</a></li><li><a href="/pass/">Pass, restaurant billing</a></li><li><a href="/slate/">Slate, hotel management</a></li><li><a href="/custom-software/">Custom software</a></li><li><a href="/pricing/">Pricing</a></li><li><a href="/download/">Download</a></li></ul></div><div><h2>Learn</h2><ul><li><a href="/blog/">All guides</a></li><li><a href="/blog/#hotels">Running a hotel</a></li><li><a href="/blog/#restaurants">Running a restaurant</a></li><li><a href="/glossary/">Glossary</a></li><li><a href="/tools/">Free tools</a></li><li><a href="/compare/">Comparisons</a></li></ul></div><div><h2>Company</h2><ul><li><a href="/about/">About</a></li><li><a href="/careers/">Careers</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li><li><a href="https://tbbn.in" target="_blank" rel="noopener">The Big Brand Network</a></li></ul></div><div><h2>Get help</h2><ul><li><a href="tel:+918369446985">+91 8369446985</a></li><li><a href="mailto:tech@tbbn.in">tech@tbbn.in</a></li><li><a href="https://wa.me/918369446985?text=Hi%2C%20I%27d%20like%20to%20know%20more%20about%20your%20software." target="_blank" rel="noopener">WhatsApp</a></li><li>Every day, 10 am to 7 pm</li></ul></div></div>
+  <div class="footer__apps"><div class="footer__app"><b><img src="/folio-icon.svg" alt="" width="26" height="26" loading="lazy">Folio</b><a href="https://apps.microsoft.com/detail/9PKSZ0CXLFZG" target="_blank" rel="noopener">Microsoft Store<span hidden> folio</span></a><a href="https://play.google.com/store/apps/details?id=in.tbbn.folio" target="_blank" rel="noopener">Google Play<span hidden> folio</span></a></div><div class="footer__app"><b><img src="/pass-icon.svg" alt="" width="26" height="26" loading="lazy">Pass</b><a href="https://apps.microsoft.com/detail/9PFW7Z1NQVXX" target="_blank" rel="noopener">Microsoft Store<span hidden> pass</span></a><a href="https://play.google.com/store/apps/details?id=in.tbbn.pass" target="_blank" rel="noopener">Google Play<span hidden> pass</span></a></div><div class="footer__app"><b><img src="/slate-icon.svg" alt="" width="26" height="26" loading="lazy">Slate</b><a href="https://apps.microsoft.com/detail/9P1BJT3089XC" target="_blank" rel="noopener">Microsoft Store<span hidden> slate</span></a><a href="https://play.google.com/store/apps/details?id=in.tbbn.slate" target="_blank" rel="noopener">Google Play<span hidden> slate</span></a></div></div>
+  <div class="footer__base"><div class="footer__parent"><a href="https://tbbn.in" target="_blank" rel="noopener"><img src="/assets/brand/tbbn-logo-white.svg" alt="The Big Brand Network" width="120" height="50" loading="lazy"></a><span>A company by The Big Brand Network</span></div>
+  <span>© 2026 The Big Brand Network. Trade mark No. 5914203. Udyam UDYAM-MH-18-0252031.</span></div>
 </div></footer>
-<script src="/assets/tbn.js" defer></script>
+<script src="/assets/tbn.js?v=1cd3f73a" defer></script>
 </body>
 </html>

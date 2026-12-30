@@ -28,7 +28,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="twitter:title" content="Slate — Hotel Management Software for Indian Properties">
 <meta name="twitter:description" content="Front desk, bookings, folios, housekeeping, C-Form, payroll — offline-first PMS built for Indian hotels.">
 <meta name="twitter:image" content="https://tbn.tbbn.in/og-slate.png">
-<meta name="theme-color" content="#0E1015">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="icon" type="image/svg+xml" href="/slate-icon.svg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script type="application/ld+json">
@@ -38,9 +38,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
  "name": "Slate",
  "applicationCategory": "BusinessApplication",
  "operatingSystem": "Windows, Linux, Android",
- "softwareVersion": "0.8.2",
+ "softwareVersion": "0.8.3",
  "downloadUrl": "https://tbn.tbbn.in/download/",
- "installUrl": "https://play.google.com/store/apps/details?id=in.tbbn.slate",
+ "installUrl": ["https://apps.microsoft.com/detail/9P1BJT3089XC", "https://play.google.com/store/apps/details?id=in.tbbn.slate"],
  "description": "Offline-first hotel management software for Indian properties. Bookings, room board, guest folios, GST invoicing, housekeeping, C-Form for foreign guests, GSTR-1 and Tally export, staff payroll, night audit and 16 reports.",
  "offers": [
   {
@@ -171,379 +171,82 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   {"@type":"ListItem","position":2,"name":"Slate — Hotel Management System","item":"https://tbn.tbbn.in/slate/"}
 ]}
 </script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --ink:#0E1015;--ink2:#15181F;--paper:#F7F5F0;--paper-dim:#EDEAE2;
-    --amber:#E8A33D;--amber-dim:#7A5A24;--slate:#5A6270;--slate-light:#8A92A0;
-    --green:#3D7A5C;--green-glow:rgba(61,122,92,0.35);--line:rgba(247,245,240,0.1);
-    --whatsapp:#25D366;
-    --mono:'Space Mono',monospace;--sans:'Inter',sans-serif;
-  }
-  *{box-sizing:border-box;margin:0;padding:0;}
-  html{scroll-behavior:smooth;}
-  body{background:var(--ink);color:var(--paper);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
-  a{color:inherit;text-decoration:none;}
-  .container{max-width:1180px;margin:0 auto;padding:0 32px;}
-  @media(max-width:640px){.container{padding:0 20px;}}
-  .grid-texture{position:fixed;inset:0;background-image:linear-gradient(var(--line) 1px, transparent 1px),linear-gradient(90deg, var(--line) 1px, transparent 1px);background-size:64px 64px;opacity:0.4;pointer-events:none;z-index:0;}
-
-  .nav{position:sticky;top:0;z-index:100;background:rgba(14,16,21,0.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
-  .nav__inner{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px;}
-  .nav__brand{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:14px;flex-shrink:0;}
-  .nav__brand-mark{width:28px;height:28px;border:1.5px solid var(--amber);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:var(--amber);}
-  .nav__brand-name{font-weight:700;white-space:nowrap;}
-  .nav__brand-name span{color:var(--slate-light);font-weight:400;}
-  .nav__links{display:flex;gap:26px;list-style:none;align-items:center;}
-  .nav__links a{font-size:13px;font-family:var(--mono);color:var(--slate-light);transition:color 0.2s;}
-  .nav__links a:hover{color:var(--paper);}
-  .nav__right{display:flex;align-items:center;gap:14px;flex-shrink:0;}
-  .nav__phone{font-family:var(--mono);font-size:12px;color:var(--slate-light);white-space:nowrap;}
-  .nav__cta{font-family:var(--mono);font-size:12px;font-weight:700;background:var(--whatsapp);color:#0B2E1A;padding:10px 18px;letter-spacing:0.02em;transition:all 0.2s;display:inline-flex;align-items:center;gap:8px;}
-  .nav__cta:hover{background:#2fe377;}
-  .nav__cta svg{width:14px;height:14px;fill:currentColor;}
-  @media(max-width:1000px){.nav__links,.nav__phone{display:none;}}
-  @media(max-width:520px){.nav__brand-name{font-size:12px;}}
-
-  .breadcrumb{font-family:var(--mono);font-size:12px;color:var(--slate-light);padding:24px 0 0;position:relative;z-index:1;}
-  .breadcrumb a{color:var(--slate-light);}.breadcrumb a:hover{color:var(--amber);}
-  .breadcrumb span{color:var(--paper);}
-
-  .hero{position:relative;z-index:1;padding:48px 0 88px;border-bottom:1px solid var(--line);}
-  .hero__grid{display:grid;grid-template-columns:1.05fr 0.95fr;gap:64px;align-items:start;}
-  @media(max-width:900px){.hero__grid{grid-template-columns:1fr;gap:48px;}}
-  .hero__badge{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--amber);background:rgba(232,163,61,0.12);padding:7px 14px;margin-bottom:24px;}
-  .hero__badge::before{content:'';width:7px;height:7px;background:var(--amber);border-radius:50%;box-shadow:0 0 0 3px rgba(232,163,61,0.2);animation:pulse-glow 2.4s ease-in-out infinite;}
-  @keyframes pulse-glow{0%,100%{box-shadow:0 0 0 3px rgba(232,163,61,0.2);}50%{box-shadow:0 0 0 6px rgba(232,163,61,0.08);}}
-  .hero__title{font-size:clamp(34px,5.4vw,58px);font-weight:800;line-height:1.06;letter-spacing:-0.02em;margin-bottom:24px;}
-  .hero__title em{font-style:normal;color:var(--amber);}
-  .hero__desc{font-size:17px;color:var(--slate-light);line-height:1.75;margin-bottom:32px;max-width:520px;}
-  .hero__actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:16px;}
-  .btn{font-family:var(--mono);font-size:13px;font-weight:700;padding:14px 26px;letter-spacing:0.02em;display:inline-flex;align-items:center;gap:10px;transition:all 0.2s;border:none;cursor:pointer;}
-  .btn svg{width:15px;height:15px;fill:currentColor;flex-shrink:0;}
-  .btn--primary{background:var(--amber);color:var(--ink);}
-  .btn--primary:hover{background:#f4b65a;transform:translateY(-1px);}
-  .btn--whatsapp{background:var(--whatsapp);color:#0B2E1A;}
-  .btn--whatsapp:hover{background:#2fe377;transform:translateY(-1px);}
-  .btn--ghost{border:1px solid var(--line);color:var(--paper);background:none;}
-  .btn--ghost:hover{border-color:var(--paper);}
-  .hero__dl-note{font-family:var(--mono);font-size:11px;color:var(--slate);letter-spacing:0.02em;line-height:1.6;margin-bottom:32px;max-width:480px;}
-  .hero__meta{display:flex;gap:28px;flex-wrap:wrap;}
-  .hero__meta-item{display:flex;flex-direction:column;gap:4px;}
-  .hero__meta-label{font-family:var(--mono);font-size:10px;color:var(--slate-light);text-transform:uppercase;letter-spacing:0.08em;}
-  .hero__meta-value{font-family:var(--mono);font-size:14px;font-weight:700;color:var(--amber);}
-
-  /* Room board visual */
-  .board{background:var(--ink2);border:1px solid var(--line);padding:22px 22px;box-shadow:0 24px 60px rgba(0,0,0,0.4);animation:board-in 0.9s cubic-bezier(0.2,0.9,0.3,1.2) both;}
-  @keyframes board-in{from{opacity:0;transform:translateY(12px);}to{opacity:1;transform:translateY(0);}}
-  .board__head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px;}
-  .board__title{font-family:var(--mono);font-size:11px;color:var(--amber);letter-spacing:0.08em;text-transform:uppercase;}
-  .board__sub{font-family:var(--mono);font-size:10px;color:var(--slate-light);letter-spacing:0.04em;}
-  .board__grid{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;}
-  @media(max-width:520px){.board__grid{grid-template-columns:repeat(4,1fr);}}
-  .rb-room{background:var(--ink);border:1px solid var(--line);padding:10px 8px;position:relative;overflow:hidden;text-align:center;}
-  .rb-room__num{font-family:var(--mono);font-size:11px;font-weight:700;color:var(--paper);margin-bottom:3px;}
-  .rb-room__state{font-family:var(--mono);font-size:8px;letter-spacing:0.06em;text-transform:uppercase;}
-  .rb-room--occ{border-color:rgba(232,163,61,0.4);}
-  .rb-room--occ .rb-room__state{color:var(--amber);}
-  .rb-room--occ::before{content:'';position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--amber);}
-  .rb-room--vac{background:rgba(61,122,92,0.08);border-color:rgba(61,122,92,0.35);}
-  .rb-room--vac .rb-room__state{color:#6FCB9A;}
-  .rb-room--dirty{background:rgba(200,80,80,0.06);border-color:rgba(200,80,80,0.3);}
-  .rb-room--dirty .rb-room__state{color:#E88585;}
-  .rb-room--ci{background:rgba(232,163,61,0.1);border-color:var(--amber);}
-  .rb-room--ci .rb-room__state{color:var(--amber);}
-  .board__legend{display:flex;gap:14px;flex-wrap:wrap;font-family:var(--mono);font-size:10px;color:var(--slate-light);margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);}
-  .board__legend span{display:inline-flex;align-items:center;gap:6px;}
-  .board__legend span::before{content:'';width:8px;height:8px;background:var(--amber);}
-  .board__legend .lg-vac::before{background:#6FCB9A;}
-  .board__legend .lg-dirty::before{background:#E88585;}
-  .board__legend .lg-ci::before{background:var(--amber);}
-
-  /* LINUX INSTALL */
-  .linux-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:28px;}
-  @media(max-width:860px){.linux-grid{grid-template-columns:1fr;}}
-  .lcard{background:var(--ink2);border:1px solid var(--line);padding:30px 28px;}
-  .lcard--rec{border-color:var(--amber-dim);}
-  .lcard__tag{display:inline-flex;align-items:center;gap:7px;font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--slate-light);border:1px solid var(--line);padding:5px 10px;margin-bottom:16px;}
-  .lcard--rec .lcard__tag{color:var(--amber);border-color:var(--amber-dim);background:rgba(232,163,61,0.08);}
-  .lcard__title{font-size:19px;font-weight:700;letter-spacing:-0.01em;margin-bottom:8px;}
-  .lcard__for{font-family:var(--mono);font-size:11.5px;color:var(--slate-light);margin-bottom:18px;letter-spacing:0.02em;}
-  .lcard__step{font-size:13.5px;color:var(--paper-dim);line-height:1.6;margin:16px 0 6px;}
-  .lcard__step b{color:var(--amber);font-family:var(--mono);font-size:11px;letter-spacing:0.06em;margin-right:7px;}
-  .lnote{background:rgba(232,163,61,0.06);border-left:2px solid var(--amber-dim);padding:18px 22px;margin-top:8px;}
-  .lnote__title{font-family:var(--mono);font-size:11px;color:var(--amber);letter-spacing:0.07em;text-transform:uppercase;margin-bottom:8px;}
-  .lnote p{font-size:13.5px;color:var(--slate-light);line-height:1.75;margin:0 0 10px;}
-  .lnote p:last-child{margin-bottom:0;}
-  .lnote code{background:rgba(0,0,0,0.35);padding:2px 6px;font-family:var(--mono);font-size:12px;color:var(--paper-dim);}
-
-  .status-strip{position:relative;z-index:1;border-bottom:1px solid var(--line);background:var(--ink2);}
-  .status-strip__inner{display:flex;overflow-x:auto;scrollbar-width:none;}
-  .status-strip__inner::-webkit-scrollbar{display:none;}
-  .status-item{flex:1;min-width:200px;padding:20px 28px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:6px;}
-  .status-item:last-child{border-right:none;}
-  .status-item__label{font-family:var(--mono);font-size:11px;color:var(--slate-light);letter-spacing:0.06em;text-transform:uppercase;}
-  .status-item__value{font-family:var(--mono);font-size:13px;font-weight:700;color:var(--paper);}
-
-  .section{position:relative;z-index:1;padding:88px 0;}
-  .section--border{border-bottom:1px solid var(--line);}
-  .section-head{margin-bottom:52px;max-width:700px;}
-  .section-head--center{margin:0 auto 52px;text-align:center;}
-  .section-tag{font-family:var(--mono);font-size:12px;color:var(--amber);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:16px;}
-  .section-title{font-size:clamp(26px,3.4vw,38px);font-weight:800;letter-spacing:-0.01em;line-height:1.18;margin-bottom:14px;}
-  .section-sub{color:var(--slate-light);font-size:16px;line-height:1.7;}
-  .section-sub a{color:var(--amber);border-bottom:1px solid var(--amber-dim);}
-
-  .deploy-card{background:var(--ink2);border-left:3px solid var(--amber);padding:36px 40px;position:relative;overflow:hidden;}
-  .deploy-card::after{content:'';position:absolute;top:0;right:0;width:180px;height:100%;background:radial-gradient(circle at 100% 50%, rgba(232,163,61,0.15), transparent 70%);opacity:0.6;pointer-events:none;}
-  .deploy-card__tag{font-family:var(--mono);font-size:11px;color:var(--amber);letter-spacing:0.08em;text-transform:uppercase;margin-bottom:14px;position:relative;}
-  .deploy-card__text{font-size:16px;color:var(--paper);line-height:1.8;position:relative;}
-  .deploy-card__text strong{color:var(--amber);}
-
-  .cap-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
-  @media(max-width:860px){.cap-grid{grid-template-columns:1fr;}}
-  .cap-card{background:var(--ink2);border:1px solid var(--line);padding:32px 30px;transition:border-color 0.2s, transform 0.2s;}
-  .cap-card:hover{border-color:var(--amber-dim);transform:translateY(-2px);}
-  .cap-card__head{display:flex;align-items:baseline;gap:14px;margin-bottom:6px;}
-  .cap-card__num{font-family:var(--mono);font-size:12px;color:var(--amber);}
-  .cap-card__title{font-size:19px;font-weight:700;letter-spacing:-0.01em;}
-  .cap-card__sub{font-family:var(--mono);font-size:11px;color:var(--slate-light);letter-spacing:0.06em;text-transform:uppercase;margin-bottom:22px;}
-  .cap-list{list-style:none;display:flex;flex-direction:column;gap:12px;}
-  .cap-list li{font-size:14px;color:var(--paper-dim);line-height:1.55;padding-left:22px;position:relative;}
-  .cap-list li::before{content:'';position:absolute;left:0;top:9px;width:10px;height:1px;background:var(--amber);}
-  .cap-list li strong{color:var(--paper);font-weight:600;}
-
-  .features-link{margin-top:36px;text-align:center;}
-  .features-link a{font-family:var(--mono);font-size:13px;font-weight:700;color:var(--amber);letter-spacing:0.04em;border-bottom:1px solid var(--amber-dim);padding-bottom:3px;}
-
-  /* MULTI-DEVICE */
-  .device-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);}
-  @media(max-width:860px){.device-grid{grid-template-columns:1fr 1fr;}}
-  @media(max-width:520px){.device-grid{grid-template-columns:1fr;}}
-  .device{background:var(--ink);padding:28px 24px;}
-  .device__icon{width:22px;height:22px;color:var(--amber);margin-bottom:14px;stroke:currentColor;fill:none;stroke-width:1.6;}
-  .device__title{font-size:15px;font-weight:700;margin-bottom:8px;letter-spacing:-0.01em;}
-  .device__desc{font-size:13.5px;color:var(--slate-light);line-height:1.65;}
-
-  /* ROADMAP / COMING SOON */
-  .roadmap{border:1px dashed rgba(138,146,160,0.35);background:rgba(21,24,31,0.5);padding:40px 40px;}
-  @media(max-width:640px){.roadmap{padding:28px 24px;}}
-  .roadmap__label{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--slate-light);border:1px solid rgba(138,146,160,0.3);padding:6px 12px;margin-bottom:24px;}
-  .roadmap__label::before{content:'';width:7px;height:7px;background:var(--slate);border-radius:50%;}
-  .roadmap__list{display:grid;grid-template-columns:1fr 1fr;gap:28px;}
-  @media(max-width:760px){.roadmap__list{grid-template-columns:1fr;}}
-  .roadmap__item{border-left:2px solid rgba(138,146,160,0.25);padding-left:20px;}
-  .roadmap__item-title{font-size:17px;font-weight:700;color:var(--paper-dim);margin-bottom:8px;letter-spacing:-0.01em;}
-  .roadmap__item-desc{font-size:14px;color:var(--slate-light);line-height:1.7;}
-  .roadmap__foot{margin-top:28px;padding-top:20px;border-top:1px dashed rgba(138,146,160,0.25);font-family:var(--mono);font-size:11px;color:var(--slate);letter-spacing:0.02em;line-height:1.7;}
-
-  .flow-list{display:flex;flex-direction:column;border-top:1px solid var(--line);}
-  .flow-item{display:grid;grid-template-columns:60px 1fr;gap:28px;padding:32px 0;border-bottom:1px solid var(--line);}
-  .flow-item__num{font-family:var(--mono);font-size:20px;font-weight:700;color:var(--amber);}
-  .flow-item__title{font-size:18px;font-weight:700;margin-bottom:8px;}
-  .flow-item__desc{font-size:14.5px;color:var(--slate-light);line-height:1.7;max-width:640px;}
-
-  .trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);}
-  .trust-item{background:var(--ink);padding:28px 22px;text-align:center;}
-  .trust-item__val{font-family:var(--mono);font-size:20px;font-weight:700;color:var(--amber);margin-bottom:8px;letter-spacing:-0.01em;}
-  .trust-item__label{font-size:11px;color:var(--slate-light);font-family:var(--mono);letter-spacing:0.04em;line-height:1.5;}
-  @media(max-width:760px){.trust-grid{grid-template-columns:1fr 1fr;}}
-
-  .pricing-wrap{display:grid;grid-template-columns:1.15fr 0.85fr;gap:32px;align-items:stretch;}
-  @media(max-width:860px){.pricing-wrap{grid-template-columns:1fr;}}
-  .pricing-card{border:1px solid var(--amber);background:var(--ink2);padding:44px 40px;text-align:center;position:relative;overflow:hidden;}
-  .pricing-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg, transparent, var(--amber), transparent);}
-  .pricing-card__label{font-family:var(--mono);font-size:12px;color:var(--amber);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:14px;}
-  .pricing-card__price{font-size:52px;font-weight:800;letter-spacing:-0.02em;margin-bottom:6px;}
-  .pricing-card__price span{font-size:16px;color:var(--slate-light);font-weight:400;display:block;margin-top:6px;}
-  .pricing-card__sub{font-size:13px;color:var(--slate-light);margin-bottom:28px;}
-  .pricing-list{list-style:none;text-align:left;margin-bottom:28px;}
-  .pricing-list li{font-size:14px;color:var(--paper);padding:9px 0;border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:flex-start;}
-  .pricing-list li:last-child{border-bottom:none;}
-  .pricing-list li::before{content:'+';color:var(--green);font-weight:700;flex-shrink:0;font-family:var(--mono);}
-  .pricing-side{display:flex;flex-direction:column;gap:20px;}
-  .pricing-tile{border:1px solid var(--line);background:var(--ink2);padding:26px 26px;flex:1;display:flex;flex-direction:column;justify-content:center;transition:border-color 0.2s;}
-  .pricing-tile:hover{border-color:var(--amber-dim);}
-  .pricing-tile__label{font-family:var(--mono);font-size:11px;color:var(--amber);letter-spacing:0.08em;text-transform:uppercase;margin-bottom:10px;}
-  .pricing-tile__title{font-size:19px;font-weight:700;margin-bottom:8px;letter-spacing:-0.01em;}
-  .pricing-tile__desc{font-size:13px;color:var(--slate-light);line-height:1.65;margin-bottom:14px;}
-  .pricing-tile__desc a{color:var(--amber);}
-  .pricing-tile__fine{font-family:var(--mono);font-size:10px;color:var(--slate);letter-spacing:0.03em;line-height:1.5;}
-
-  .faq-list{display:flex;flex-direction:column;border-top:1px solid var(--line);}
-  .faq-item{border-bottom:1px solid var(--line);}
-  .faq-item summary{list-style:none;padding:22px 0;font-size:16px;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;color:var(--paper);transition:color 0.2s;}
-  .faq-item summary::-webkit-details-marker{display:none;}
-  .faq-item summary:hover{color:var(--amber);}
-  .faq-item summary::after{content:'+';font-family:var(--mono);font-size:20px;color:var(--amber);transition:transform 0.25s;flex-shrink:0;}
-  .faq-item[open] summary::after{transform:rotate(45deg);}
-  .faq-item__body{padding:0 0 22px;font-size:14.5px;color:var(--slate-light);line-height:1.75;max-width:760px;}
-  .faq-item__body a{color:var(--amber);border-bottom:1px solid var(--amber-dim);}
-
-  .parent-strip{background:var(--paper);color:var(--ink);position:relative;z-index:1;}
-  .parent-strip__inner{display:flex;align-items:center;justify-content:space-between;padding:44px 0;flex-wrap:wrap;gap:24px;}
-  .parent-strip__text{font-size:14px;color:var(--slate);max-width:520px;}
-  .parent-strip__text strong{color:var(--ink);}
-  .parent-strip__link{font-family:var(--mono);font-size:13px;font-weight:700;color:var(--ink);border-bottom:2px solid var(--ink);padding-bottom:2px;white-space:nowrap;}
-
-  .cta{position:relative;z-index:1;padding:96px 0;text-align:center;}
-  .cta__title{font-size:clamp(28px,4vw,42px);font-weight:800;letter-spacing:-0.01em;margin-bottom:16px;}
-  .cta__sub{color:var(--slate-light);font-size:16px;margin-bottom:36px;max-width:560px;margin-left:auto;margin-right:auto;}
-  .cta__actions{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-bottom:24px;}
-  .cta__contact{display:flex;justify-content:center;gap:36px;flex-wrap:wrap;font-family:var(--mono);font-size:13px;color:var(--slate-light);}
-  .cta__contact a{color:var(--slate-light);}
-
-  .footer{position:relative;z-index:1;border-top:1px solid var(--line);padding:44px 0;}
-  .footer__inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;}
-  .footer__text{font-family:var(--mono);font-size:12px;color:var(--slate);}
-  .footer__links{display:flex;gap:24px;flex-wrap:wrap;}
-  .footer__links a{font-family:var(--mono);font-size:12px;color:var(--slate-light);}
-  @media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:0.01ms !important;transition-duration:0.01ms !important;}}
-  ::selection{background:var(--amber);color:var(--ink);}
-  :focus-visible{outline:2px solid var(--amber);outline-offset:2px;}
-</style>
-<link rel="stylesheet" href="/assets/tbn.css">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Poppins:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css?v=1a3352d1">
 </head>
-<body>
+<body class="p-slate">
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TFBHC2VR" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
-<div class="grid-texture" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="container nav__inner">
+  <a href="/" class="nav__brand" aria-label="Binary Brain, home"><img src="/assets/brand/bbn-lockup-color.svg" alt="Binary Brain" width="160" height="38"></a>
+  <nav aria-label="Main"><ul class="nav__links"><li><a href="/folio/"><img src="/folio-icon.svg" alt="" width="20" height="20">Folio</a></li><li><a href="/pass/"><img src="/pass-icon.svg" alt="" width="20" height="20">Pass</a></li><li><a href="/slate/" aria-current="page"><img src="/slate-icon.svg" alt="" width="20" height="20">Slate</a></li><li><a href="/pricing/">Pricing</a></li><li><a href="/blog/">Guides</a></li><li><a href="/download/">Download</a></li></ul></nav>
+  <div class="nav__right"><a href="tel:+918369446985" class="nav__phone">+91 8369446985</a><a href="https://wa.me/918369446985?text=Hi%2C%20I%27d%20like%20a%20Slate%20demo%20for%20my%20hotel." target="_blank" rel="noopener" class="nav__cta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Z"/></svg>WhatsApp us</a></div>
+</div></header>
 
-<header class="nav">
-  <div class="container nav__inner">
-    <a href="/" class="nav__brand"><img class="nav__brand-logo" src="/assets/brand/tbbn-short-white.svg" alt="TBBN" width="72" height="26"><span class="nav__brand-name">The Binary Brain Network <span>/ Slate</span></span></a>
-    <nav aria-label="Primary"><ul class="nav__links">
-      <li><a href="#features">Features</a></li>
-      <li><a href="/slate/features/">Full Spec</a></li>
-      <li><a href="#linux">Linux</a></li>
-        <li><a href="#pricing">Pricing</a></li>
-      <li><a href="/folio/">Folio</a></li>
-      <li><a href="/pass/">Pass</a></li>
-      <li><a href="/about/">About</a></li>
-    </ul></nav>
-    <div class="nav__right">
-      <a href="tel:+918369446985" class="nav__phone">+91 8369446985</a>
-      <a href="https://wa.me/918369446985?text=Hi%2C%20I%27d%20like%20a%20Slate%20demo%20for%20my%20hotel." target="_blank" rel="noopener" class="nav__cta">
-        <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Z"/></svg>
-        Request Demo
-      </a>
-    </div>
-  </div>
-</header>
+<div class="container"><nav class="breadcrumb"><a href="/">Home</a> / <span>Slate</span></nav></div>
 
-<div class="container"><nav class="breadcrumb"><a href="/">TBN</a> / <span>Slate</span></nav></div>
-
-<main>
+<main id="main">
 
   <section class="hero">
     <div class="container hero__grid">
       <div>
-        <img src="/slate-icon.svg" alt="Slate logo" width="72" height="72" style="display:block;margin-bottom:20px;">
-        <div class="hero__badge">Available Now · Hotels Across India · v0.8.2</div>
-        <h1 class="hero__title">Hotel management, <br>the way <em>your desk</em> actually runs.</h1>
-        <p class="hero__desc">Slate runs your whole property from the front-desk PC — bookings, room board, guest folios, GST invoicing, housekeeping, C-Form, payroll and a manager's day sheet. Offline-first, multi-device over your own WiFi, and one flat monthly price with no per-room charge.</p>
+        <div class="lockup"><img src="/slate-icon.svg" alt="" width="56" height="56"><span>Slate<small>by Binary Brain</small></span></div>
+        <h1 class="hero__title">Your front desk, on your phone too.</h1>
+        <p class="hero__desc">Slate runs bookings, rooms, guest folios, GST bills, housekeeping and C-Form from the front-desk computer. Staff phones join over the hotel's own Wi-Fi, and it all keeps working when the internet does not.</p>
         <div class="hero__actions">
-          <a href="https://wa.me/918369446985?text=Hi%2C%20I%27d%20like%20a%20Slate%20demo%20for%20my%20hotel." target="_blank" rel="noopener" class="btn btn--whatsapp">
-            <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Z"/></svg>
-            Request Demo on WhatsApp
-          </a>
-          <a href="https://github.com/The-Binary-Brain-Network/slate-releases/releases/latest/download/Slate-Setup.exe" class="btn btn--primary">
-            <svg viewBox="0 0 24 24"><path d="M3 5.5 10 4v7H3zM11 3.8 21 2.5V11H11zM3 12h7v7L3 17.5zM11 12h10v8.5L11 19z"/></svg>
-            Download for Windows
-          </a>
-          <a href="#linux" class="btn btn--ghost">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5c-2 0-3 1.7-3 3.6 0 1.5.2 2.3-.6 3.4C7.2 11.3 6 13.4 6 15.6c0 2.3 1.4 3.6 2.7 4.2.6.3 1 .9 1.1 1.4h4.4c.1-.5.5-1.1 1.1-1.4 1.3-.6 2.7-1.9 2.7-4.2 0-2.2-1.2-4.3-2.4-6.1-.8-1.1-.6-1.9-.6-3.4 0-1.9-1-3.6-3-3.6z"/><path d="M10.4 6.6h.01M13.6 6.6h.01"/></svg>
-            Download for Linux
-          </a>
-          <a href="https://github.com/The-Binary-Brain-Network/slate-releases/releases/latest/download/slate.apk" class="btn btn--ghost">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg>
-            Android App
-          </a>
+          <a href="https://github.com/The-Binary-Brain-Network/slate-releases/releases/latest/download/Slate-Setup.exe" class="btn btn--primary"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5 10 4v7H3zM11 3.8 21 2.5V11H11zM3 12h7v7L3 17.5zM11 12h10v8.5L11 19z"/></svg> Download for Windows</a>
+          <a href="https://wa.me/918369446985?text=Hi%2C%20I%27d%20like%20a%20Slate%20demo%20for%20my%20hotel." target="_blank" rel="noopener" class="btn btn--whatsapp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Z"/></svg> Ask for a demo</a>
         </div>
-        <div class="store-badges"><a href="https://play.google.com/store/apps/details?id=in.tbbn.slate" target="_blank" rel="noopener"><img class="store-badges__gp" src="/assets/badges/google-play.png" width="170" height="66" alt="Get Slate on Google Play"></a></div>
-        <p class="hero__dl-note">Windows and Linux both run the full front-desk system — Linux ships as a <strong>.deb</strong> or an <strong>AppImage</strong>, with <a href="#linux">install commands here</a>. The Android app is a companion to the desk, pairing to your front-desk machine over your own WiFi by scanning a QR at reception.</p>
-        <div class="hero__meta">
-          <div class="hero__meta-item"><span class="hero__meta-label">Platform</span><span class="hero__meta-value">Windows · Linux · Android</span></div>
-          <div class="hero__meta-item"><span class="hero__meta-label">Free Trial</span><span class="hero__meta-value">15 Days</span></div>
-          <div class="hero__meta-item"><span class="hero__meta-label">Setup + Training</span><span class="hero__meta-value">Included</span></div>
-        </div>
+        <div class="store-badges"><a href="https://apps.microsoft.com/detail/9P1BJT3089XC" target="_blank" rel="noopener"><img class="store-badges__ms" src="/assets/badges/microsoft-store.svg" width="161" height="44" alt="Download Slate from the Microsoft Store"></a><a href="https://play.google.com/store/apps/details?id=in.tbbn.slate" target="_blank" rel="noopener"><img class="store-badges__gp" src="/assets/badges/google-play.png" width="170" height="66" alt="Get Slate on Google Play"></a></div>
+        <p class="hero__dl-note">Install Slate on the front-desk computer first. The Android app connects to that desk with a code or QR. On Linux, take the .deb or the AppImage: <a href="#linux">install steps</a>.</p>
       </div>
-      <div>
-        <div class="board">
-          <div class="board__head">
-            <span class="board__title">Room Board · Live</span>
-            <span class="board__sub">17-JUN-2026 · 34 Rooms</span>
-          </div>
-          <div class="board__grid">
-            <div class="rb-room rb-room--occ"><div class="rb-room__num">101</div><div class="rb-room__state">OCC</div></div>
-            <div class="rb-room rb-room--occ"><div class="rb-room__num">102</div><div class="rb-room__state">OCC</div></div>
-            <div class="rb-room rb-room--dirty"><div class="rb-room__num">103</div><div class="rb-room__state">DIRTY</div></div>
-            <div class="rb-room rb-room--vac"><div class="rb-room__num">104</div><div class="rb-room__state">VAC</div></div>
-            <div class="rb-room rb-room--ci"><div class="rb-room__num">105</div><div class="rb-room__state">CI</div></div>
-            <div class="rb-room rb-room--occ"><div class="rb-room__num">106</div><div class="rb-room__state">OCC</div></div>
-            <div class="rb-room rb-room--occ"><div class="rb-room__num">201</div><div class="rb-room__state">OCC</div></div>
-            <div class="rb-room rb-room--vac"><div class="rb-room__num">202</div><div class="rb-room__state">VAC</div></div>
-            <div class="rb-room rb-room--occ"><div class="rb-room__num">203</div><div class="rb-room__state">OCC</div></div>
-            <div class="rb-room rb-room--occ"><div class="rb-room__num">204</div><div class="rb-room__state">OCC</div></div>
-            <div class="rb-room rb-room--dirty"><div class="rb-room__num">205</div><div class="rb-room__state">DIRTY</div></div>
-            <div class="rb-room rb-room--vac"><div class="rb-room__num">206</div><div class="rb-room__state">VAC</div></div>
-            <div class="rb-room rb-room--occ"><div class="rb-room__num">301</div><div class="rb-room__state">OCC</div></div>
-            <div class="rb-room rb-room--ci"><div class="rb-room__num">302</div><div class="rb-room__state">CI</div></div>
-            <div class="rb-room rb-room--occ"><div class="rb-room__num">303</div><div class="rb-room__state">OCC</div></div>
-            <div class="rb-room rb-room--occ"><div class="rb-room__num">304</div><div class="rb-room__state">OCC</div></div>
-            <div class="rb-room rb-room--vac"><div class="rb-room__num">305</div><div class="rb-room__state">VAC</div></div>
-            <div class="rb-room rb-room--occ"><div class="rb-room__num">306</div><div class="rb-room__state">OCC</div></div>
-          </div>
-          <div class="board__legend">
-            <span>Occupied</span>
-            <span class="lg-vac">Vacant</span>
-            <span class="lg-dirty">Dirty</span>
-            <span class="lg-ci">Check-In Today</span>
-          </div>
-        </div>
-      </div>
+      <figure class="shot shot--phone"><img src="/assets/screens/slate-room-board.webp" srcset="/assets/screens/slate-room-board-800.webp 800w, /assets/screens/slate-room-board.webp 1600w" sizes="(max-width:960px) 92vw, 640px" width="1600" height="900" alt="Slate room board: ten rooms coloured by occupied, dirty, arriving and vacant" fetchpriority="high"><img class="shot__phone" src="/assets/screens/slate-phone-rooms.webp" width="540" height="960" alt="Slate on an Android phone: the same room board"><figcaption>Real screens from Slate, with an invented hotel and guests.</figcaption></figure>
     </div>
   </section>
 
-  <div class="status-strip">
-    <div class="container">
-      <div class="status-strip__inner">
-        <div class="status-item"><span class="status-item__label">Status</span><span class="status-item__value">Available Now</span></div>
-        <div class="status-item"><span class="status-item__label">Modules</span><span class="status-item__value">Front Desk to Night Audit</span></div>
-        <div class="status-item"><span class="status-item__label">Free Trial</span><span class="status-item__value">15 Days · No Card</span></div>
-        <div class="status-item"><span class="status-item__label">Works Offline</span><span class="status-item__value">100% of Core Features</span></div>
-      </div>
-    </div>
-  </div>
+  <div class="status-strip"><div class="container status-strip__inner">
+    <div class="status-item"><span class="status-item__label">Price</span><span class="status-item__value">₹1,800 per property per month, plus GST</span></div>
+    <div class="status-item"><span class="status-item__label">Free trial</span><span class="status-item__value">15 days, no card</span></div>
+    <div class="status-item"><span class="status-item__label">Works without internet</span><span class="status-item__value">Billing, printing and reports</span></div>
+    <div class="status-item"><span class="status-item__label">Installation and training</span><span class="status-item__value">Included</span></div>
+    <div class="status-item"><span class="status-item__label">Latest version</span><span class="status-item__value">0.8.3</span></div>
+  </div></div>
 
   <section class="section section--border">
     <div class="container">
       <div class="section-head">
-        <div class="section-tag">The Gap</div>
-        <h2 class="section-title">Enterprise PMS you'll never fully use. <br>Spreadsheets you shouldn't be using at all.</h2>
+        <h2 class="section-title">Enterprise PMS you'll never fully use. Spreadsheets you shouldn't be using at all.</h2>
         <p class="section-sub">Most Indian hotels are forced to pick between a heavy enterprise PMS priced for a 200-room chain, or a stack of Excel sheets, WhatsApp groups and Tally entries that falls apart at the first audit. Slate is built for the boutique-to-mid-range property caught in between.</p>
       </div>
       <div class="deploy-card">
-        <div class="deploy-card__tag">Available Now · Hotels India</div>
+        <div class="deploy-card__tag">Available now</div>
         <p class="deploy-card__text">Slate is available now for Windows and Linux, with the Android app on Google Play — bookings, check-ins, folios, C-Form, night audits and housekeeping schedules in one place. <strong>Everything runs on your machine. One flat monthly price. Your data is yours.</strong></p>
       </div>
+    </div>
+  </section>
+
+  <section class="section" id="inside">
+    <div class="container">
+      <div class="section-head"><h2 class="section-title">The arrival, the stay, the bill.</h2><p class="section-sub">These are the real screens your desk will use, filled with an invented hotel.</p></div>
+      <div class="gallery"><figure class="shot"><img src="/assets/screens/slate-bookings.webp" srcset="/assets/screens/slate-bookings-800.webp 800w, /assets/screens/slate-bookings.webp 1600w" sizes="(max-width:960px) 92vw, 640px" width="1600" height="900" alt="Slate booking calendar with stays drawn across dates for each room" loading="lazy"><figcaption><strong>Bookings by room and date</strong>See the whole fortnight, and which room is free on which night.</figcaption></figure><figure class="shot"><img src="/assets/screens/slate-guest-folio.webp" srcset="/assets/screens/slate-guest-folio-800.webp 800w, /assets/screens/slate-guest-folio.webp 1600w" sizes="(max-width:960px) 92vw, 640px" width="1600" height="900" alt="Slate guest folio with laundry, room nights and dinner" loading="lazy"><figcaption><strong>Everything the guest owes</strong>Room nights, food, laundry and payments on one guest folio.</figcaption></figure><figure class="shot"><img src="/assets/screens/slate-bill.webp" srcset="/assets/screens/slate-bill-800.webp 800w, /assets/screens/slate-bill.webp 1600w" sizes="(max-width:960px) 92vw, 640px" width="1600" height="900" alt="Slate GST tax invoice for a two-night stay" loading="lazy"><figcaption><strong>A proper GST invoice</strong>CGST and SGST worked out, ready to print or share on WhatsApp.</figcaption></figure><figure class="shot"><img src="/assets/screens/slate-housekeeping.webp" srcset="/assets/screens/slate-housekeeping-800.webp 800w, /assets/screens/slate-housekeeping.webp 1600w" sizes="(max-width:960px) 92vw, 640px" width="1600" height="900" alt="Slate housekeeping board with pending and in-progress rooms" loading="lazy"><figcaption><strong>Rooms to clean, without asking</strong>Checkout makes the cleaning task. Staff mark it done on a phone.</figcaption></figure></div>
     </div>
   </section>
 
   <section class="section section--border" id="features">
     <div class="container">
       <div class="section-head">
-        <div class="section-tag">What It Does</div>
         <h2 class="section-title">Thirty modules. One front desk.</h2>
         <p class="section-sub">Slate covers the full lifecycle of a hotel — the arrival, the stay, the bill, the compliance paperwork and the manager's morning read. All in Slate PMS, at one flat monthly price.</p>
       </div>
       <div class="cap-grid">
 
         <div class="cap-card">
-          <div class="cap-card__head"><span class="cap-card__num">01</span><h3 class="cap-card__title">Front Desk</h3></div>
+          <div class="cap-card__head"><span class="cap-card__num">01</span><h3 class="cap-card__title">Front desk</h3></div>
           <p class="cap-card__sub">Every arrival, departure and room on one screen.</p>
           <ul class="cap-list">
             <li><strong>Live room board</strong> — colour-coded by occupied, vacant, dirty, arriving today and out-of-order</li>
@@ -557,7 +260,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </div>
 
         <div class="cap-card">
-          <div class="cap-card__head"><span class="cap-card__num">02</span><h3 class="cap-card__title">Rates &amp; Revenue</h3></div>
+          <div class="cap-card__head"><span class="cap-card__num">02</span><h3 class="cap-card__title">Rates &amp; revenue</h3></div>
           <p class="cap-card__sub">Price the room right, on the right day.</p>
           <ul class="cap-list">
             <li><strong>Rate plans</strong> and <strong>seasons</strong> — set once, applied automatically</li>
@@ -572,7 +275,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </div>
 
         <div class="cap-card">
-          <div class="cap-card__head"><span class="cap-card__num">03</span><h3 class="cap-card__title">Billing &amp; Folios</h3></div>
+          <div class="cap-card__head"><span class="cap-card__num">03</span><h3 class="cap-card__title">Billing &amp; folios</h3></div>
           <p class="cap-card__sub">Invoices the auditor accepts and the guest doesn't argue with.</p>
           <ul class="cap-list">
             <li><strong>Guest folio</strong> per stay — room charges, F&amp;B, laundry and incidentals, all itemised</li>
@@ -603,7 +306,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </div>
 
         <div class="cap-card">
-          <div class="cap-card__head"><span class="cap-card__num">05</span><h3 class="cap-card__title">Housekeeping &amp; Maintenance</h3></div>
+          <div class="cap-card__head"><span class="cap-card__num">05</span><h3 class="cap-card__title">Housekeeping &amp; maintenance</h3></div>
           <p class="cap-card__sub">The floor knows what to clean before the desk has to ask.</p>
           <ul class="cap-list">
             <li><strong>Room status tracking</strong> — clean, dirty, in progress, inspected, out of order</li>
@@ -632,7 +335,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </div>
 
         <div class="cap-card">
-          <div class="cap-card__head"><span class="cap-card__num">07</span><h3 class="cap-card__title">Staff, Payroll &amp; F&amp;B</h3></div>
+          <div class="cap-card__head"><span class="cap-card__num">07</span><h3 class="cap-card__title">Staff, payroll &amp; F&amp;B</h3></div>
           <p class="cap-card__sub">Team management on the same machine as the front desk.</p>
           <ul class="cap-list">
             <li><strong>Six roles</strong> — owner, manager, receptionist, housekeeping, F&amp;B, accounts — enforced on the server, not just hidden in the menu</li>
@@ -649,7 +352,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </div>
 
         <div class="cap-card">
-          <div class="cap-card__head"><span class="cap-card__num">08</span><h3 class="cap-card__title">The Manager's Desk</h3></div>
+          <div class="cap-card__head"><span class="cap-card__num">08</span><h3 class="cap-card__title">The manager's desk</h3></div>
           <p class="cap-card__sub">The numbers a GM actually opens in the morning.</p>
           <ul class="cap-list">
             <li><strong>Day sheet</strong> — the whole day on one screen</li>
@@ -670,7 +373,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <section class="section section--border">
     <div class="container">
       <div class="section-head">
-        <div class="section-tag">One Property, Many Screens</div>
         <h2 class="section-title">The desk serves the whole hotel.</h2>
         <p class="section-sub">Slate runs on the front-desk PC and serves every other device on your own WiFi. No cloud subscription in the middle, no monthly per-device fee.</p>
       </div>
@@ -702,15 +404,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <section class="section section--border">
     <div class="container">
       <div class="section-head">
-        <div class="section-tag">Built To Not Fail You</div>
         <h2 class="section-title">Hotel operations don't pause for software problems.</h2>
         <p class="section-sub">Slate is engineered around a working front desk — power cuts, patchy internet, a new receptionist on the night shift, and guests who don't wait while the system thinks about it.</p>
       </div>
       <div class="trust-grid">
-        <div class="trust-item"><div class="trust-item__val">100%</div><div class="trust-item__label">CORE FEATURES<br>WORK OFFLINE</div></div>
-        <div class="trust-item"><div class="trust-item__val">DAILY</div><div class="trust-item__label">AUTOMATIC BACKUPS<br>30 RETAINED</div></div>
-        <div class="trust-item"><div class="trust-item__val">STAGED</div><div class="trust-item__label">RESTORE KEEPS THE<br>REPLACED DATABASE</div></div>
-        <div class="trust-item"><div class="trust-item__val">ON-SITE</div><div class="trust-item__label">GUEST IDS ENCRYPTED<br>ON YOUR OWN PC</div></div>
+        <div class="trust-item"><div class="trust-item__val">100%</div><div class="trust-item__label">Core features work offline</div></div>
+        <div class="trust-item"><div class="trust-item__val">Daily</div><div class="trust-item__label">Automatic backups 30 retained</div></div>
+        <div class="trust-item"><div class="trust-item__val">Staged</div><div class="trust-item__label">Restore keeps the replaced database</div></div>
+        <div class="trust-item"><div class="trust-item__val">On-site</div><div class="trust-item__label">Guest IDs encrypted on your own PC</div></div>
       </div>
     </div>
   </section>
@@ -719,7 +420,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <section class="section section--border" id="linux">
     <div class="container">
       <div class="section-head">
-        <div class="section-tag">Install on Linux</div>
         <h2 class="section-title">Two ways to run Slate on Linux.</h2>
         <p class="section-sub">This is the front-desk machine — install it once on the PC that will hold your property's data. On Ubuntu, Debian or Mint, use the <strong>.deb</strong>. On anything else, use the <strong>AppImage</strong>. Phones and tablets don't need either; they connect to this machine over your own WiFi.</p>
       </div>
@@ -740,7 +440,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <p class="lcard__step"><b>03</b>Start it — from your applications menu, or here.</p>
           <div class="cmd">slate</div>
 
-          <p class="lcard__step" style="margin-top:22px;color:var(--slate-light);font-size:12.5px;">To remove it later: <code style="background:rgba(0,0,0,.35);padding:2px 6px;font-family:var(--mono);font-size:12px;">sudo apt remove slate</code></p>
+          <p class="lcard__step" style="margin-top:22px;font-size:12.5px;">To remove it later: <code>sudo apt remove slate</code></p>
         </div>
 
         <div class="lcard">
@@ -757,7 +457,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <p class="lcard__step"><b>03</b>Run it. One file, nothing installed.</p>
           <div class="cmd">./Slate-Linux.AppImage</div>
 
-          <p class="lcard__step" style="margin-top:22px;color:var(--slate-light);font-size:12.5px;">To remove it later: delete the file.</p>
+          <p class="lcard__step" style="margin-top:22px;font-size:12.5px;">To remove it later: delete the file.</p>
         </div>
 
       </div>
@@ -770,12 +470,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       </div>
 
       <div class="lnote" style="margin-top:20px;">
-        <div class="lnote__title">If the AppImage won't start</div>
+        <div class="lnote__title">If the appimage won't start</div>
         <p>On Ubuntu 22.04 and newer you may see an error mentioning <code>libfuse.so.2</code> — those releases stopped shipping FUSE 2, which AppImages rely on. Either:</p>
         <div class="cmd">./Slate-Linux.AppImage --appimage-extract-and-run</div>
         <p>Or install the library once and run it normally afterwards:</p>
         <div class="cmd">sudo apt install libfuse2</div>
-        <p style="margin-top:12px;">On a Debian-family system the simpler answer is the <strong style="color:var(--paper-dim);">.deb</strong>, which has no such dependency. Not sure which Linux you're on? Run <code>cat /etc/os-release | head -2</code>.</p>
+        <p style="margin-top:12px;">On a Debian-family system the simpler answer is the <strong>.deb</strong>, which has no such dependency. Not sure which Linux you're on? Run <code>cat /etc/os-release | head -2</code>.</p>
       </div>
     </div>
   </section>
@@ -784,12 +484,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <section class="section section--border" id="roadmap">
     <div class="container">
       <div class="section-head">
-        <div class="section-tag">On The Roadmap</div>
         <h2 class="section-title">What's coming next.</h2>
         <p class="section-sub">We'd rather tell you what's coming than let you find out it isn't here. None of these is part of Slate today.</p>
       </div>
       <div class="roadmap">
-        <div class="roadmap__label">Coming Soon</div>
+        <div class="roadmap__label">Coming soon</div>
         <div class="roadmap__list">
           <div class="roadmap__item">
             <h3 class="roadmap__item-title">Channel manager</h3>
@@ -808,8 +507,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <section class="section section--border" id="how-it-works">
     <div class="container">
       <div class="section-head">
-        <div class="section-tag">Getting Started</div>
-        <h2 class="section-title">Install, onboard, take your first booking — <br>in an evening.</h2>
+        <h2 class="section-title">Install, onboard, take your first booking — in an evening.</h2>
         <p class="section-sub">No IT department. No cloud contract. No integration project. Slate installs on the front-desk machine and stays out of your way after.</p>
       </div>
       <div class="flow-list">
@@ -848,14 +546,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <section class="section section--border" id="pricing">
     <div class="container">
       <div class="section-head section-head--center">
-        <div class="section-tag">Pricing</div>
         <h2 class="section-title">Two plans. Nothing hidden.</h2>
         <p class="section-sub">One flat price per property, per month. Not per room. Not per terminal. Move up from Guest ID to the full system whenever you like, and everything saved stays. Try it free for 15 days first — you only pay if it earns its place at your front desk.</p>
       </div>
       <div class="pricing-wrap">
 
         <div class="pricing-card">
-          <div class="pricing-card__label">Slate PMS · The Full System</div>
+          <div class="pricing-card__label">Slate PMS · the full system</div>
           <div class="pricing-card__price">₹1,800<span>per property per month · plus GST</span></div>
           <div class="pricing-card__sub">Includes installation, onboarding and staff training at no extra cost.</div>
           <ul class="pricing-list">
@@ -875,21 +572,21 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </div>
 
         <div class="pricing-side">
-          <div class="pricing-tile" style="border-color:var(--amber-dim);">
-            <div class="pricing-tile__label">Slate Guest ID · Guest IDs Only</div>
-            <h3 class="pricing-tile__title" style="font-size:32px;">₹500 <span style="font-size:14px;font-weight:400;color:var(--slate-light);">per property per month · plus GST</span></h3>
+          <div class="pricing-tile" style="border-">
+            <div class="pricing-tile__label">Slate guest ID · guest IDs only</div>
+            <h3 class="pricing-tile__title" style="font-size:32px;">₹500 <span style="font-size:14px;font-weight:400;">per property per month · plus GST</span></h3>
             <p class="pricing-tile__desc">For hotels that only need guest IDs in order. Photograph Aadhaar, passport, driving licence or voter ID, keep them by room and by group, find any guest by name, phone, room or date, and print or save a PDF for the police or your records. C-Form for foreign guests is included. The owner approves before an ID is downloaded.</p>
             <p class="pricing-tile__desc" style="margin-bottom:0;"><a href="https://wa.me/918369446985?text=Hi%2C%20I%27d%20like%20to%20try%20Slate%20Guest%20ID%20for%20my%20hotel." target="_blank" rel="noopener">Ask for Slate Guest ID on WhatsApp →</a></p>
           </div>
           <div class="pricing-tile">
-            <div class="pricing-tile__label">Refer &amp; Save</div>
+            <div class="pricing-tile__label">Refer &amp; save</div>
             <h3 class="pricing-tile__title">₹1,500 off for every hotel you refer</h3>
             <p class="pricing-tile__desc">Refer another hotel that signs up for Slate and you get a flat ₹1,500 off — credited immediately, not held until renewal. Stackable across multiple referrals.</p>
             <p class="pricing-tile__fine">T&amp;C — Discount applies to the referring hotel, credited on the referred hotel's paid sign-up. The referred hotel pays the standard price and can then refer their own hotels on the same terms.</p>
           </div>
           <div class="pricing-tile">
-            <div class="pricing-tile__label">Runs Alongside Folio</div>
-            <h3 class="pricing-tile__title">The full TBN hotel stack</h3>
+            <div class="pricing-tile__label">Runs alongside Folio</div>
+            <h3 class="pricing-tile__title">The full Binary Brain hotel stack</h3>
             <p class="pricing-tile__desc">Already running <a href="/folio/">Folio</a> for room-service billing? Slate runs beside it as a separate app — Folio keeps the room-service tabs, Slate takes the front desk. One team, one support line. (Slate also has its own F&amp;B till, so a new property may not need both.)</p>
           </div>
         </div>
@@ -902,7 +599,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <section class="section section--border reveal" id="guides">
     <div class="container">
       <div class="section-head">
-        <div class="section-tag">Guides</div>
         <h2 class="section-title">Before you decide, read these.</h2>
         <p class="section-sub">Practical guides from the team that builds Slate — including where it is the wrong fit.</p>
       </div>
@@ -913,7 +609,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <section class="section section--border" id="faq">
     <div class="container">
       <div class="section-head">
-        <div class="section-tag">Answers</div>
         <h2 class="section-title">Questions hotels ask before signing.</h2>
       </div>
       <div class="faq-list">
@@ -960,16 +655,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div class="container"><p class="store-legal">Google Play and the Google Play logo are trademarks of Google LLC.</p></div>
 </main>
 
-<div class="parent-strip">
-  <div class="container parent-strip__inner">
-    <p class="parent-strip__text">Slate is built by <strong>The Binary Brain Network</strong>, the software division of <strong>The Big Brand Network</strong> — a full-service brand ecosystem based in Mumbai.</p>
-    <a href="https://tbbn.in" target="_blank" rel="noopener" class="parent-strip__link">Visit TBBN Agency</a>
-  </div>
-</div>
-
 <section class="cta">
   <div class="container">
-    <h2 class="cta__title">Your front desk deserves better <br>than an enterprise licence you'll never use.</h2>
+    <h2 class="cta__title">Your front desk deserves better than an enterprise licence you'll never use.</h2>
     <p class="cta__sub">Message us and we'll have Slate installed, onboarded and running at your hotel — free for the first 15 days.</p>
     <div class="cta__actions">
       <a href="https://wa.me/918369446985?text=Hi%2C%20I%27d%20like%20a%20Slate%20demo%20for%20my%20hotel." target="_blank" rel="noopener" class="btn btn--whatsapp">
@@ -993,27 +681,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <a href="tel:+918369446985">+91 8369446985</a>
       <a href="mailto:tech@tbbn.in">tech@tbbn.in</a>
       <a href="/slate/features/">Full Feature List</a>
-      <a href="/">All TBN Products</a>
+      <a href="/">All Binary Brain Products</a>
     </div>
   </div>
 </section>
 
-<footer class="footer">
-  <div class="container footer__inner">
-    <a class="footer__logo" href="https://tbbn.in" target="_blank" rel="noopener"><img src="/assets/brand/tbbn-logo-white.svg" alt="The Big Brand Network" width="134" height="56" loading="lazy"></a>
-    <span class="footer__text">© 2026 THE BINARY BRAIN NETWORK — A TBBN DIVISION</span>
-    <div class="footer__links">
-      <a href="/">TBN HOME</a><a href="/folio/">FOLIO</a><a href="/pass/">PASS</a>
-      <a href="/slate/features/">SLATE SPEC</a>
-      <a href="/pricing/">PRICING</a><a href="/download/">DOWNLOAD</a><a href="/custom-software/">CUSTOM</a><a href="/compare/">COMPARE</a><a href="/blog/">BLOG</a><a href="/glossary/">GLOSSARY</a><a href="/tools/">TOOLS</a>
-      <a href="/about/">ABOUT</a><a href="/careers/">CAREERS</a>
-      <a href="https://tbbn.in" target="_blank" rel="noopener">TBBN.IN</a><a href="/privacy/">PRIVACY</a><a href="/terms/">TERMS</a>
-      <a href="tel:+918369446985">+91 8369446985</a>
-      <a href="mailto:tech@tbbn.in">TECH@TBBN.IN</a>
-    </div>
-  </div>
-</footer>
-
-<script src="/assets/tbn.js" defer></script>
+<footer class="footer"><div class="container">
+  <div class="footer__grid"><div class="footer__brand"><img src="/assets/brand/bbn-lockup-white.svg" alt="Binary Brain" width="190" height="45" loading="lazy"><p>Software that keeps work moving, for hotels and restaurants in India.</p></div><div><h2>Products</h2><ul><li><a href="/folio/">Folio, hotel food billing</a></li><li><a href="/pass/">Pass, restaurant billing</a></li><li><a href="/slate/">Slate, hotel management</a></li><li><a href="/custom-software/">Custom software</a></li><li><a href="/pricing/">Pricing</a></li><li><a href="/download/">Download</a></li></ul></div><div><h2>Learn</h2><ul><li><a href="/blog/">All guides</a></li><li><a href="/blog/#hotels">Running a hotel</a></li><li><a href="/blog/#restaurants">Running a restaurant</a></li><li><a href="/glossary/">Glossary</a></li><li><a href="/tools/">Free tools</a></li><li><a href="/compare/">Comparisons</a></li></ul></div><div><h2>Company</h2><ul><li><a href="/about/">About</a></li><li><a href="/careers/">Careers</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li><li><a href="https://tbbn.in" target="_blank" rel="noopener">The Big Brand Network</a></li></ul></div><div><h2>Get help</h2><ul><li><a href="tel:+918369446985">+91 8369446985</a></li><li><a href="mailto:tech@tbbn.in">tech@tbbn.in</a></li><li><a href="https://wa.me/918369446985?text=Hi%2C%20I%27d%20like%20to%20know%20more%20about%20your%20software." target="_blank" rel="noopener">WhatsApp</a></li><li>Every day, 10 am to 7 pm</li></ul></div></div>
+  <div class="footer__apps"><div class="footer__app"><b><img src="/folio-icon.svg" alt="" width="26" height="26" loading="lazy">Folio</b><a href="https://apps.microsoft.com/detail/9PKSZ0CXLFZG" target="_blank" rel="noopener">Microsoft Store<span hidden> folio</span></a><a href="https://play.google.com/store/apps/details?id=in.tbbn.folio" target="_blank" rel="noopener">Google Play<span hidden> folio</span></a></div><div class="footer__app"><b><img src="/pass-icon.svg" alt="" width="26" height="26" loading="lazy">Pass</b><a href="https://apps.microsoft.com/detail/9PFW7Z1NQVXX" target="_blank" rel="noopener">Microsoft Store<span hidden> pass</span></a><a href="https://play.google.com/store/apps/details?id=in.tbbn.pass" target="_blank" rel="noopener">Google Play<span hidden> pass</span></a></div><div class="footer__app"><b><img src="/slate-icon.svg" alt="" width="26" height="26" loading="lazy">Slate</b><a href="https://apps.microsoft.com/detail/9P1BJT3089XC" target="_blank" rel="noopener">Microsoft Store<span hidden> slate</span></a><a href="https://play.google.com/store/apps/details?id=in.tbbn.slate" target="_blank" rel="noopener">Google Play<span hidden> slate</span></a></div></div>
+  <div class="footer__base"><div class="footer__parent"><a href="https://tbbn.in" target="_blank" rel="noopener"><img src="/assets/brand/tbbn-logo-white.svg" alt="The Big Brand Network" width="120" height="50" loading="lazy"></a><span>A company by The Big Brand Network</span></div>
+  <span>© 2026 The Big Brand Network. Trade mark No. 5914203. Udyam UDYAM-MH-18-0252031.</span></div>
+</div></footer>
+<script src="/assets/tbn.js?v=1cd3f73a" defer></script>
 </body>
 </html>

@@ -18,7 +18,7 @@ COMMON_FAQ = [
     ('Will someone help me set it up?', 'Yes. Message us on WhatsApp at +91 8369446985 and we will install it with you over a call. Installation and staff training are included when you buy.'),
 ]
 
-FOLIO_NOTE = '''<p class="store-note">New to Folio? Either version is fine. Already using Folio from our website? Keep that copy, and <a href="https://wa.me/918369446985?text=Hi%2C%20I%20use%20Folio%20and%20want%20to%20move%20to%20the%20Microsoft%20Store%20version.">message us</a> before you switch to the Store version, so your bills move across safely.</p>'''
+FOLIO_NOTE = '''<p class="store-note">New to Folio? On a Windows PC, either version is fine. Already using Folio from our website? Keep that copy, and <a href="https://wa.me/918369446985?text=Hi%2C%20I%20use%20Folio%20and%20want%20to%20move%20to%20the%20Microsoft%20Store%20version.">message us</a> before you switch to the Store version, so your bills move across safely.</p><p class="store-note">On Android, Folio runs on one phone or tablet and keeps its own records. It does not share them with Folio on a computer. If you want to print on a receipt printer from Android, <a href="https://wa.me/918369446985?text=Hi%2C%20I%20want%20to%20print%20from%20Folio%20on%20Android.%20Will%20my%20printer%20work%3F">ask us first</a>.</p>'''
 
 def landing(*, path, title, description, eyebrow, h1, lede, answer, product, buttons, trial_note, bullets, who, faqs, wa_text, crumb):
     f = FACTS[product]
@@ -36,11 +36,11 @@ def landing(*, path, title, description, eyebrow, h1, lede, answer, product, but
 <section class="section"><div class="container container--narrow">
   <div class="answer"><div class="answer__label">Short answer</div><p>{answer}</p></div>
   <div class="note">{trial_note}</div>{fnote}
-  <div class="section-head"><div class="section-tag">What you get in the free trial</div><h2 class="section-title">The complete software, not a demo.</h2></div>
+  <div class="section-head"><h2 class="section-title">The complete software, not a demo.</h2></div>
   <div class="prose"><ul>{li}</ul></div>
 </div></section>
 <section class="section"><div class="container container--narrow">
-  <div class="section-head"><div class="section-tag">Install in 3 steps</div><h2 class="section-title">From download to first bill.</h2></div>
+  <div class="section-head"><h2 class="section-title">From download to first bill.</h2></div>
   <ol class="steps">
     <li><strong>Download</strong> the installer above (Windows) or the Linux file.</li>
     <li><strong>Open it.</strong> If Windows shows "Windows protected your PC", click <strong>More info</strong> → <strong>Run anyway</strong>.</li>
@@ -49,7 +49,7 @@ def landing(*, path, title, description, eyebrow, h1, lede, answer, product, but
   <p class="section-sub" style="margin-top:18px">Who it's for: {who} Not sure it fits? See <a href="/{product}/">the full {name} page</a>, <a href="/pricing/">pricing</a> or <a href="/download/">all downloads</a>.</p>
 </div></section>
 <section class="section"><div class="container container--narrow">
-  <div class="section-head"><div class="section-tag">Questions</div><h2 class="section-title">Before you download.</h2></div>
+  <div class="section-head"><h2 class="section-title">Before you download.</h2></div>
   {faq}
   {legal}
 </div></section>'''.format(badges=store_badges(product), legal=STORE_LEGAL if product + '_ms' in STORE or product + '_gp' in STORE else '', fnote=FOLIO_NOTE if product == 'folio' else '', eyebrow=eyebrow, h1=h1, lede=lede, buttons=buttons, wa=wa_link(wa_text), wa_icon=WA_ICON,

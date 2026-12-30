@@ -106,7 +106,7 @@
     });
     /* Resizing to desktop while open would otherwise strand a locked body. */
     window.addEventListener('resize', function () {
-      if (window.innerWidth > 1000 && drawer.classList.contains('is-open')) setOpen(false);
+      if (window.innerWidth > 1020 && drawer.classList.contains('is-open')) setOpen(false);
     });
   }
 
@@ -224,36 +224,6 @@
       if (!ticking) { ticking = true; window.requestAnimationFrame(update); }
     }, { passive: true });
     update();
-  }
-
-  /* ---------- Scroll reveals ---------------------------------
-     Only applied where IntersectionObserver exists and motion is
-     welcome. Elements are never hidden unless we can guarantee
-     they'll be shown again. */
-  function buildReveals() {
-    if (reduced || !('IntersectionObserver' in window)) return;
-
-    var targets = document.querySelectorAll(
-      '.cap-card, .pain, .fgroup, .milestone, .trust-item, .flow-item, .post-card, .term, .tool'
-    );
-    if (!targets.length) return;
-
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-in');
-          io.unobserve(entry.target);
-        }
-      });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.06 });
-
-    Array.prototype.forEach.call(targets, function (el, i) {
-      var box = el.getBoundingClientRect();
-      if (box.top < window.innerHeight) return;   // already on screen — leave alone
-      el.classList.add('tbn-reveal');
-      el.style.transitionDelay = (Math.min(i % 4, 3) * 55) + 'ms';
-      io.observe(el);
-    });
   }
 
   /* ---------- Measurement --------------------------------------
@@ -446,7 +416,6 @@
     try { buildFab(); } catch (e) {}
     try { buildCopyButtons(); } catch (e) {}
     try { buildProgress(); } catch (e) {}
-    try { buildReveals(); } catch (e) {}
     try { tagWhatsAppLinks(); } catch (e) {}
     try { bindTracking(); } catch (e) {}
     try { buildConsent(); } catch (e) {}

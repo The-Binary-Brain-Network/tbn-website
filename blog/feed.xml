@@ -1,11 +1,163 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-  <title>The Binary Brain Network — Blog</title>
+  <title>Binary Brain guides</title>
   <link>https://tbn.tbbn.in/blog/</link>
   <atom:link href="https://tbn.tbbn.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Guides for Indian hotels and restaurants: GST, billing, kitchen operations, compliance and software costs.</description>
   <language>en-in</language>
+  <item>
+    <title>Hotel Google Reviews and Complaints: What to Say and Do</title>
+    <link>https://tbn.tbbn.in/blog/hotel-google-reviews-guest-complaints/</link>
+    <guid isPermaLink="true">https://tbn.tbbn.in/blog/hotel-google-reviews-guest-complaints/</guid>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 +0530</pubDate>
+    <category>Hotels</category>
+    <description>How a small hotel can handle complaints before they become bad reviews, ask for honest Google reviews, and reply to good and bad ones. With reply examples to adapt.</description>
+  </item>
+  <item>
+    <title>E-Invoicing for Hotels and Restaurants: Do You Need It?</title>
+    <link>https://tbn.tbbn.in/blog/e-invoicing-hotels-restaurants/</link>
+    <guid isPermaLink="true">https://tbn.tbbn.in/blog/e-invoicing-hotels-restaurants/</guid>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 +0530</pubDate>
+    <category>Hotels</category>
+    <description>When a hotel or restaurant in India must make GST e-invoices: the ₹5 crore limit, B2B bills only, the 30-day rule, what an IRN is, and what to do below the limit.</description>
+  </item>
+  <item>
+    <title>Hotel Linen Par Stock: How Many Sheets and Towels You Need</title>
+    <link>https://tbn.tbbn.in/blog/hotel-linen-par-stock/</link>
+    <guid isPermaLink="true">https://tbn.tbbn.in/blog/hotel-linen-par-stock/</guid>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 +0530</pubDate>
+    <category>Hotels</category>
+    <description>How to work out linen par stock for a small hotel, with a quantity table for 20 rooms, laundry counts, life of sheets and towels, and how to stop linen going missing.</description>
+  </item>
+  <item>
+    <title>Hotel Breakfast: Include It in the Rate or Charge Separately?</title>
+    <link>https://tbn.tbbn.in/blog/hotel-breakfast-included-or-separate/</link>
+    <guid isPermaLink="true">https://tbn.tbbn.in/blog/hotel-breakfast-included-or-separate/</guid>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 +0530</pubDate>
+    <category>Hotels</category>
+    <description>Should a small hotel include breakfast in the room rate? Compare the real cost per plate, the effect on guests and booking sites, how GST applies, and a simple way to decide.</description>
+  </item>
+  <item>
+    <title>Hotel Check-In and Check-Out Process: A Front Desk SOP</title>
+    <link>https://tbn.tbbn.in/blog/hotel-check-in-check-out-process/</link>
+    <guid isPermaLink="true">https://tbn.tbbn.in/blog/hotel-check-in-check-out-process/</guid>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 +0530</pubDate>
+    <category>Hotels</category>
+    <description>A ready front desk procedure for small Indian hotels: check-in in five minutes, ID and advance, check-out without surprises, early arrivals, late check-outs and shift handover.</description>
+  </item>
+  <item>
+    <title>Start a Guest House or Homestay in India: Licences and Costs</title>
+    <link>https://tbn.tbbn.in/blog/start-guest-house-homestay-licences-india/</link>
+    <guid isPermaLink="true">https://tbn.tbbn.in/blog/start-guest-house-homestay-licences-india/</guid>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 +0530</pubDate>
+    <category>Hotels</category>
+    <description>What you need to open a guest house, lodge or homestay in India: licences, GST, foreign guest reporting, room set-up, and a simple check of whether the numbers work.</description>
+  </item>
+  <item>
+    <title>Hotel Cancellation and No-Show Policy in India, with GST</title>
+    <link>https://tbn.tbbn.in/blog/hotel-cancellation-no-show-policy-gst/</link>
+    <guid isPermaLink="true">https://tbn.tbbn.in/blog/hotel-cancellation-no-show-policy-gst/</guid>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 +0530</pubDate>
+    <category>Hotels</category>
+    <description>How to write a hotel cancellation and no-show policy, sample wording you can copy, how much advance to take, and how GST applies to advances and cancellation charges.</description>
+  </item>
+  <item>
+    <title>Direct Bookings vs OTA Commission: The Real Cost per Room</title>
+    <link>https://tbn.tbbn.in/blog/hotel-direct-bookings-vs-ota-commission/</link>
+    <guid isPermaLink="true">https://tbn.tbbn.in/blog/hotel-direct-bookings-vs-ota-commission/</guid>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 +0530</pubDate>
+    <category>Hotels</category>
+    <description>What a booking site really costs an Indian hotel once commission, GST and tax deductions are counted, and practical ways to win more direct bookings without a big budget.</description>
+  </item>
+  <item>
+    <title>Hotel Weekend and Season Pricing: Set Rates and a Floor Price</title>
+    <link>https://tbn.tbbn.in/blog/hotel-weekend-season-pricing/</link>
+    <guid isPermaLink="true">https://tbn.tbbn.in/blog/hotel-weekend-season-pricing/</guid>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 +0530</pubDate>
+    <category>Hotels</category>
+    <description>How a small Indian hotel can set weekday, weekend and season rates, work out the lowest price worth accepting, and avoid common GST and discount mistakes.</description>
+  </item>
+  <item>
+    <title>Occupancy, ADR and RevPAR Explained for Small Indian Hotels</title>
+    <link>https://tbn.tbbn.in/blog/hotel-occupancy-adr-revpar/</link>
+    <guid isPermaLink="true">https://tbn.tbbn.in/blog/hotel-occupancy-adr-revpar/</guid>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 +0530</pubDate>
+    <category>Hotels</category>
+    <description>What occupancy, ADR and RevPAR mean, how to calculate them for a small hotel, common mistakes with complimentary and closed rooms, and how to use them to set rates.</description>
+  </item>
+  <item>
+    <title>Café Break-Even: How Many Bills a Day Do You Need?</title>
+    <link>https://tbn.tbbn.in/blog/cafe-break-even-calculation/</link>
+    <guid isPermaLink="true">https://tbn.tbbn.in/blog/cafe-break-even-calculation/</guid>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 +0530</pubDate>
+    <category>Restaurants</category>
+    <description>Work out how many bills a day your café or restaurant needs to cover its costs. A simple formula, a worked example in rupees, and what to change if the number is too high.</description>
+  </item>
+  <item>
+    <title>Restaurant Opening and Closing Checklist (Free, Printable)</title>
+    <link>https://tbn.tbbn.in/blog/restaurant-opening-closing-checklist/</link>
+    <guid isPermaLink="true">https://tbn.tbbn.in/blog/restaurant-opening-closing-checklist/</guid>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 +0530</pubDate>
+    <category>Restaurants</category>
+    <description>A practical daily checklist for Indian restaurants and cafés: what to do before opening, during the shift change, and at closing, with who does it and why it matters.</description>
+  </item>
+  <item>
+    <title>Food Waste and Pilferage in Restaurants: How to Find the Leak</title>
+    <link>https://tbn.tbbn.in/blog/food-waste-pilferage-restaurant/</link>
+    <guid isPermaLink="true">https://tbn.tbbn.in/blog/food-waste-pilferage-restaurant/</guid>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 +0530</pubDate>
+    <category>Restaurants</category>
+    <description>How to find the gap between what your recipes say and what your kitchen uses, how to tell waste from theft, and the daily controls that stop both. With a rupee example.</description>
+  </item>
+  <item>
+    <title>Menu Engineering: Find the Dishes That Make Your Profit</title>
+    <link>https://tbn.tbbn.in/blog/menu-engineering-restaurant/</link>
+    <guid isPermaLink="true">https://tbn.tbbn.in/blog/menu-engineering-restaurant/</guid>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 +0530</pubDate>
+    <category>Restaurants</category>
+    <description>Sort your restaurant menu by how well each dish sells and how much money it makes. A worked example in rupees, what to do with each group, and how to change prices.</description>
+  </item>
+  <item>
+    <title>Restaurant Profit and Loss: Prime Cost Explained with Numbers</title>
+    <link>https://tbn.tbbn.in/blog/restaurant-profit-loss-prime-cost/</link>
+    <guid isPermaLink="true">https://tbn.tbbn.in/blog/restaurant-profit-loss-prime-cost/</guid>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 +0530</pubDate>
+    <category>Restaurants</category>
+    <description>How to make a simple restaurant profit and loss statement, work out prime cost, and find where the money goes. A full worked example in rupees for an Indian restaurant.</description>
+  </item>
+  <item>
+    <title>Swiggy and Zomato Commission: Real Profit per Order</title>
+    <link>https://tbn.tbbn.in/blog/swiggy-zomato-commission-gst-payout/</link>
+    <guid isPermaLink="true">https://tbn.tbbn.in/blog/swiggy-zomato-commission-gst-payout/</guid>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 +0530</pubDate>
+    <category>Restaurants</category>
+    <description>How to work out profit on a Swiggy or Zomato order: commission, GST on commission, discounts, packing and food cost, who pays the 5% GST, and how to check payouts.</description>
+  </item>
+  <item>
+    <title>Service Charge in Restaurants: What Indian Law Says in 2026</title>
+    <link>https://tbn.tbbn.in/blog/service-charge-rules-restaurants-hotels-india/</link>
+    <guid isPermaLink="true">https://tbn.tbbn.in/blog/service-charge-rules-restaurants-hotels-india/</guid>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 +0530</pubDate>
+    <category>Restaurants</category>
+    <description>Can a restaurant or hotel add service charge in India? The CCPA guidelines, the Delhi High Court rulings of March 2025 and November 2026, and what to do instead.</description>
+  </item>
+  <item>
+    <title>FSSAI Registration or Licence? New 2026 Limits Explained</title>
+    <link>https://tbn.tbbn.in/blog/fssai-registration-state-central-licence/</link>
+    <guid isPermaLink="true">https://tbn.tbbn.in/blog/fssai-registration-state-central-licence/</guid>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 +0530</pubDate>
+    <category>Restaurants</category>
+    <description>From 1 April 2026 FSSAI registration covers turnover up to ₹1.5 crore. What changed for restaurants, cafés, hotels and caterers, and what to do with an old licence.</description>
+  </item>
+  <item>
+    <title>Licences Needed to Open a Restaurant in India: 2026 Checklist</title>
+    <link>https://tbn.tbbn.in/blog/restaurant-licences-checklist-india/</link>
+    <guid isPermaLink="true">https://tbn.tbbn.in/blog/restaurant-licences-checklist-india/</guid>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 +0530</pubDate>
+    <category>Restaurants</category>
+    <description>A plain checklist of the licences a restaurant or café needs in India: FSSAI, GST, trade or health licence, fire NOC, shop registration, police, liquor and music.</description>
+  </item>
   <item>
     <title>Guest ID Proof at Hotels: What to Collect, How to Store It</title>
     <link>https://tbn.tbbn.in/blog/hotel-guest-id-proof-collection-storage/</link>
