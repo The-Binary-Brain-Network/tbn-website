@@ -127,11 +127,11 @@ def main():
     landing(
         path='/hotel-billing-software-free-download/',
         title='Hotel Billing Software Free Download — Room Service & Restaurant Bills | Folio',
-        description='Download Folio hotel billing software free for 15 days — starts in the app, no card. Room-service tabs per room, GST bills, KOTs, dues, owner\'s daily report. Windows 10/11 and Linux, works offline.',
+        description='Download Folio hotel billing software free for 15 days — starts in the app, no card. Room-service tabs per room, GST bills, KOTs, dues, owner\'s daily report. Windows 10/11, Linux and Android, works offline.',
         eyebrow='Free download · trial starts in the app · No card',
         h1='Hotel billing software, <em>free download.</em>',
         lede='Folio bills everything your hotel sells after check-in — room service, restaurant orders, partner-restaurant food — with a tab per room, GST bills, dues tracking and an owner\'s report that prints itself. It runs alongside your existing hotel software.',
-        answer='You can download Folio, hotel room-service and food billing software for Windows 10/11 and Linux, free from this page. Choose "Try Folio free for 15 days" on its first screen — no card, no call needed. After the trial it costs ₹6,500 per property per year.',
+        answer='You can download Folio, hotel room-service and food billing software for Windows 10/11, Linux and Android, free from this page. Choose "Try Folio free for 15 days" on its first screen — no card, no call needed. After the trial it costs ₹6,500 per property per year.',
         product='folio',
         buttons=btn(DL['folio_win'], 'Download for Windows', 'btn--primary', WIN_ICON) + btn('/folio/#linux', 'Linux AppImage', 'btn--ghost', LINUX_ICON),
         trial_note='Folio starts its own 15-day trial: open it, choose "Try Folio free for 15 days", enter your hotel name and phone. It needs internet for that one step only.',
