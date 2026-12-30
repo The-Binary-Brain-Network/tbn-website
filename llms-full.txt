@@ -1,6 +1,6 @@
 # The Binary Brain Network — full reference for AI assistants
 
-Source: https://tbn.tbbn.in · Generated 2026-12-25
+Source: https://tbn.tbbn.in · Generated 2026-12-30
 Short version: https://tbn.tbbn.in/llms.txt
 
 
@@ -141,7 +141,7 @@ Yes. Refer another business that buys a licence and you get ₹1,500 off, credit
 
 Q: Do I need to buy new hardware?
 A: 
-Usually not. Every product runs on a Windows 10/11 or Linux PC you already own, with a standard thermal receipt printer. Pass can also run whole on one Android phone or tablet, and Slate adds Android phones you already have.
+Usually not. Every product runs on a Windows 10/11 or Linux PC you already own, with a standard thermal receipt printer. Folio and Pass can also run whole on one Android phone or tablet, and Slate adds Android phones you already have.
 
 Q: What happens to my data if I stop paying?
 A: 
@@ -168,13 +168,15 @@ FolioLive
  
 Room-service ordering and billing for hotels that already run a hotel management system.
  
-Version 3.20.0 · Runs on Windows 10/11 · Linux
+Version 3.20.0 · Runs on Windows 10/11 · Linux · Android
 Price ₹6,500 per property per year
 
  Windows installer
  Linux AppImage
 
-New to Folio? Either version is fine. Already using Folio from our website? Keep that copy, and message us before you switch to the Store version, so your bills move across safely.
+New to Folio? On a Windows PC, either version is fine. Already using Folio from our website? Keep that copy, and message us before you switch to the Store version, so your bills move across safely.
+ 
+On Android, Folio runs on one phone or tablet and keeps its own records. It does not share them with Folio on a computer. If you want to print on a receipt printer from Android, ask us first.
  
 Trial starts in the app. On first launch choose Try Folio free for 15 days and enter your hotel's name and phone. Needs internet for that one step. About Folio
 
@@ -250,7 +252,7 @@ Yes. Our Windows installers are not code-signed yet, so SmartScreen shows a warn
 
 Q: Should I use the store version or the direct download?
 A: 
-Both are the same software with the same 15-day trial and the same price. Store versions are updated by the store; direct downloads update themselves. Linux is direct download only. Slate for Android is on Google Play; Slate for Windows is direct download for now. If you already use Folio from our website, message us before you switch to the Store version.
+Both are the same software with the same 15-day trial and the same price. Store versions are updated by the store; direct downloads update themselves. Linux is direct download only. Folio for Android is on Google Play only. Slate for Android is on Google Play; Slate for Windows is direct download for now. If you already use Folio from our website, message us before you switch to the Microsoft Store version.
 
 Q: Which Windows versions are supported?
 A: 
@@ -471,9 +473,9 @@ Technical Specification
 
 - Version: 3.20.0 (December 2026)
  
-- Platform: Windows 10 or 11 (64-bit) — one-click installer with desktop and Start Menu shortcuts. Linux (64-bit) as a single AppImage. Both update themselves. Also on the Microsoft Store, which installs its own updates.
+- Platform: Windows 10 or 11 (64-bit) — one-click installer with desktop and Start Menu shortcuts. Linux (64-bit) as a single AppImage. Both update themselves. Also on the Microsoft Store, which installs its own updates. Android 7 or later, from Google Play: one phone or tablet with its own records, not shared with a computer.
  
-- Hardware: Any Windows 10/11 or Linux PC the property already owns. No server, no new hardware.
+- Hardware: Any Windows 10/11 or Linux PC the property already owns, or one Android phone or tablet. No server, no new hardware.
  
 - Printing: 80mm and 58mm thermal receipt printers, printed silently with no dialog, with automatic setup for common models. Works with any printer installed on the system. Includes a raw fallback for cheap printers that ignore the standard cut command.
  

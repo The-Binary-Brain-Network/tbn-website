@@ -18,7 +18,7 @@ COMMON_FAQ = [
     ('Will someone help me set it up?', 'Yes. Message us on WhatsApp at +91 8369446985 and we will install it with you over a call. Installation and staff training are included when you buy.'),
 ]
 
-FOLIO_NOTE = '''<p class="store-note">New to Folio? Either version is fine. Already using Folio from our website? Keep that copy, and <a href="https://wa.me/918369446985?text=Hi%2C%20I%20use%20Folio%20and%20want%20to%20move%20to%20the%20Microsoft%20Store%20version.">message us</a> before you switch to the Store version, so your bills move across safely.</p>'''
+FOLIO_NOTE = '''<p class="store-note">New to Folio? On a Windows PC, either version is fine. Already using Folio from our website? Keep that copy, and <a href="https://wa.me/918369446985?text=Hi%2C%20I%20use%20Folio%20and%20want%20to%20move%20to%20the%20Microsoft%20Store%20version.">message us</a> before you switch to the Store version, so your bills move across safely.</p><p class="store-note">On Android, Folio runs on one phone or tablet and keeps its own records. It does not share them with Folio on a computer. If you want to print on a receipt printer from Android, <a href="https://wa.me/918369446985?text=Hi%2C%20I%20want%20to%20print%20from%20Folio%20on%20Android.%20Will%20my%20printer%20work%3F">ask us first</a>.</p>'''
 
 def landing(*, path, title, description, eyebrow, h1, lede, answer, product, buttons, trial_note, bullets, who, faqs, wa_text, crumb):
     f = FACTS[product]
@@ -127,11 +127,11 @@ def main():
     landing(
         path='/hotel-billing-software-free-download/',
         title='Hotel Billing Software Free Download — Room Service & Restaurant Bills | Folio',
-        description='Download Folio hotel billing software free for 15 days — starts in the app, no card. Room-service tabs per room, GST bills, KOTs, dues, owner\'s daily report. Windows 10/11 and Linux, works offline.',
+        description='Download Folio hotel billing software free for 15 days — starts in the app, no card. Room-service tabs per room, GST bills, KOTs, dues, owner\'s daily report. Windows 10/11, Linux and Android, works offline.',
         eyebrow='Free download · trial starts in the app · No card',
         h1='Hotel billing software, <em>free download.</em>',
         lede='Folio bills everything your hotel sells after check-in — room service, restaurant orders, partner-restaurant food — with a tab per room, GST bills, dues tracking and an owner\'s report that prints itself. It runs alongside your existing hotel software.',
-        answer='You can download Folio, hotel room-service and food billing software for Windows 10/11 and Linux, free from this page. Choose "Try Folio free for 15 days" on its first screen — no card, no call needed. After the trial it costs ₹6,500 per property per year.',
+        answer='You can download Folio, hotel room-service and food billing software for Windows 10/11, Linux and Android, free from this page. Choose "Try Folio free for 15 days" on its first screen — no card, no call needed. After the trial it costs ₹6,500 per property per year.',
         product='folio',
         buttons=btn(DL['folio_win'], 'Download for Windows', 'btn--primary', WIN_ICON) + btn('/folio/#linux', 'Linux AppImage', 'btn--ghost', LINUX_ICON),
         trial_note='Folio starts its own 15-day trial: open it, choose "Try Folio free for 15 days", enter your hotel name and phone. It needs internet for that one step only.',

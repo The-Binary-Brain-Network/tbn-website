@@ -30,6 +30,7 @@ STORE = {
     'pass_ms':  'https://apps.microsoft.com/detail/9PFW7Z1NQVXX',
     'pass_gp':  'https://play.google.com/store/apps/details?id=in.tbbn.pass',
     'folio_ms': 'https://apps.microsoft.com/detail/9PKSZ0CXLFZG',
+    'folio_gp': 'https://play.google.com/store/apps/details?id=in.tbbn.folio',
     'slate_gp': 'https://play.google.com/store/apps/details?id=in.tbbn.slate',
 }
 

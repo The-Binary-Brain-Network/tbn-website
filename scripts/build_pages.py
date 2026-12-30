@@ -16,7 +16,7 @@ UPDATED_HUMAN = '25 December 2026'
 
 FACTS = {
     'folio': dict(name='Folio', price='6,500', unit='per property per year', version='3.20.0',
-                  status='Live in production', os='Windows 10/11 · Linux'),
+                  status='Live in production', os='Windows 10/11 · Linux · Android'),
     'pass':  dict(name='Pass', price='7,500', unit='per billing computer per year', version='1.1.3',
                   status='Available now', os='Windows 10/11 · Linux · Android'),
     'slate': dict(name='Slate', price='1,800', unit='per property per month, plus GST', version='0.8.2',
@@ -115,7 +115,8 @@ def download_page():
       {f_lin}
     </div>
     {f_store}
-    <p class="store-note">New to Folio? Either version is fine. Already using Folio from our website? Keep that copy, and <a href="https://wa.me/918369446985?text=Hi%2C%20I%20use%20Folio%20and%20want%20to%20move%20to%20the%20Microsoft%20Store%20version.">message us</a> before you switch to the Store version, so your bills move across safely.</p>
+    <p class="store-note">New to Folio? On a Windows PC, either version is fine. Already using Folio from our website? Keep that copy, and <a href="https://wa.me/918369446985?text=Hi%2C%20I%20use%20Folio%20and%20want%20to%20move%20to%20the%20Microsoft%20Store%20version.">message us</a> before you switch to the Store version, so your bills move across safely.</p>
+    <p class="store-note">On Android, Folio runs on one phone or tablet and keeps its own records. It does not share them with Folio on a computer. If you want to print on a receipt printer from Android, <a href="https://wa.me/918369446985?text=Hi%2C%20I%20want%20to%20print%20from%20Folio%20on%20Android.%20Will%20my%20printer%20work%3F">ask us first</a>.</p>
     <p class="dl__trial"><strong>Trial starts in the app.</strong> On first launch choose <em>Try Folio free for 15 days</em> and enter your hotel's name and phone. Needs internet for that one step. <a href="/folio/">About Folio</a></p>
   </div>
   <div class="dl" id="pass">
@@ -166,7 +167,7 @@ def download_page():
         ('Is the trial really free?', 'Yes. Every TBN product runs as the complete software for 15 days with no card taken and no feature switched off. If you do nothing at the end of the trial, nothing is charged — the software simply asks for a licence key.'),
         ('What happens when the 15 days end?', 'The app stops at its licence screen until a paid key is entered. Your data stays on your computer; nothing is deleted. Enter the paid key and you carry on exactly where you left off.'),
         ('Windows says "Windows protected your PC". Is it safe?', 'Yes. Our Windows installers are not code-signed yet, so SmartScreen shows a warning for any publisher it has not seen before. Click <strong>More info</strong>, then <strong>Run anyway</strong>. The files come straight from our official GitHub release pages, and we are arranging a signing certificate. Folio and Pass are also on the Microsoft Store, where this warning does not appear.'),
-        ('Should I use the store version or the direct download?', 'Both are the same software with the same 15-day trial and the same price. Store versions are updated by the store; direct downloads update themselves. Linux is direct download only. Slate for Android is on Google Play; Slate for Windows is direct download for now. If you already use Folio from our website, message us before you switch to the Store version.'),
+        ('Should I use the store version or the direct download?', 'Both are the same software with the same 15-day trial and the same price. Store versions are updated by the store; direct downloads update themselves. Linux is direct download only. Folio for Android is on Google Play only. Slate for Android is on Google Play; Slate for Windows is direct download for now. If you already use Folio from our website, message us before you switch to the Microsoft Store version.'),
         ('Which Windows versions are supported?', 'Windows 10 and Windows 11, 64-bit. Windows 7 and 8 are not supported.'),
         ('Which Linux file should I take?', 'On Ubuntu, Debian, Linux Mint, Pop!_OS or elementary, take the <strong>.deb</strong> where one is offered. Anything else, take the <strong>AppImage</strong>. If an AppImage complains about <code>libfuse.so.2</code>, run <code>sudo apt install libfuse2</code> once. Full commands are on each product page.'),
         ('Can I trial on more than one computer?', 'Each computer gets one trial per product, and trying Folio does not use up a Pass or Slate trial. If you need a second machine for testing, message us.'),
@@ -207,7 +208,7 @@ def download_page():
 
     apps = []
     for key, cat, osys, durls, extra in [
-        ('folio', 'BusinessApplication', 'Windows 10, Windows 11, Linux', [DL['folio_win'], DL['folio_linux']], 'Hotel room-service ordering and billing software.'),
+        ('folio', 'BusinessApplication', 'Windows 10, Windows 11, Linux, Android', [DL['folio_win'], DL['folio_linux']], 'Hotel room-service ordering and billing software.'),
         ('pass', 'BusinessApplication', 'Windows 10, Windows 11, Linux, Android', [DL['pass_win'], DL['pass_deb'], DL['pass_appimg'], DL['pass_apk']], 'Restaurant POS and management software.'),
         ('slate', 'BusinessApplication', 'Windows 10, Windows 11, Linux, Android', [DL['slate_win'], DL['slate_deb'], DL['slate_appimg'], DL['slate_apk']], 'Hotel management system (PMS).'),
     ]:
@@ -276,7 +277,7 @@ def pricing_page():
         ('What is included in the price?', 'The complete product, installation, onboarding, staff training, updates for as long as the licence runs and a direct WhatsApp support line. Slate Guest ID covers the guest ID register and C-Form only; the rest of Slate comes with Slate PMS. The Slate channel manager is not live yet and will be a separate add-on.'),
         ('Why does Pass charge per computer?', 'Each Pass installation is its own billing station, and the licence is bound to that computer, including computers that join a main one. Everything you run from it — any number of outlets, each with its own GSTIN and bill series — is included.'),
         ('Is there a discount for referrals?', 'Yes. Refer another business that buys a licence and you get ₹1,500 off, credited immediately rather than held for renewal. It stacks across referrals. The business you refer pays the standard price.'),
-        ('Do I need to buy new hardware?', 'Usually not. Every product runs on a Windows 10/11 or Linux PC you already own, with a standard thermal receipt printer. Pass can also run whole on one Android phone or tablet, and Slate adds Android phones you already have.'),
+        ('Do I need to buy new hardware?', 'Usually not. Every product runs on a Windows 10/11 or Linux PC you already own, with a standard thermal receipt printer. Folio and Pass can also run whole on one Android phone or tablet, and Slate adds Android phones you already have.'),
         ('What happens to my data if I stop paying?', 'It stays on your computer. Every product exports your data — Folio as 16 CSV files, Pass and Slate to Excel and PDF — so leaving never means losing your records.'),
     ]
     offers = [{'@type': 'Offer', 'name': FACTS[k]['name'], 'price': FACTS[k]['price'].replace(',', ''),
