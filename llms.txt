@@ -98,6 +98,8 @@ Full detail for AI assistants: https://tbn.tbbn.in/llms-full.txt
 
 ## Guides by topic
 
+- [Weekly tech, AI, payments and cyber security briefing](https://tbn.tbbn.in/news/), with sources and our own view on each story
+
 <!-- guides -->
 
 ### Front desk and guests

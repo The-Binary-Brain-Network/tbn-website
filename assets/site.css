@@ -526,3 +526,13 @@ main>.terms{display:block;padding-bottom:var(--section,96px);}
 .article-meta{margin-bottom:14px;}
 .callout p:last-child{margin-bottom:0;}
 .status-card .btn,.callout .btn{margin-top:14px;}
+
+/* ---------- Weekly news briefing ---------- */
+.news-item{border-top:1px solid var(--line-2);padding-top:32px;margin-top:44px;}
+.toc+.news-item{border-top:0;padding-top:0;margin-top:0;}
+.news-item h2{margin:4px 0 14px;}
+.news-item h3{font-size:19px;margin:24px 0 8px;}
+.news-item__topic{font-size:15px;color:var(--ink-3);}
+.news-view{background:var(--tint);border-radius:var(--r2);padding:20px 24px;margin:24px 0;}
+.news-view h3{margin-top:0;}.news-view p:last-child{margin-bottom:0;}
+.news-item__src{font-size:15px;color:var(--ink-2);}

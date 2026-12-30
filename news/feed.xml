@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Binary Brain weekly briefing</title>
+  <link>https://tbn.tbbn.in/news/</link>
+  <atom:link href="https://tbn.tbbn.in/news/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Weekly tech, AI, payments and cyber security news for business owners in India.</description>
+  <language>en-in</language>
+  <item><title>Hotel booking data leaks, and new RBI fraud rules from 1 January</title><link>https://tbn.tbbn.in/news/2026-12-31-hotel-booking-data-leaks/</link><guid isPermaLink="true">https://tbn.tbbn.in/news/2026-12-31-hotel-booking-data-leaks/</guid><pubDate>Thu, 31 Dec 2026 09:00:00 +0530</pubDate><description>Booking details stolen from hotels are used for WhatsApp payment scams, RBI&#x27;s fraud rules start on 1 January, and Apple devices need an update.</description></item>
+</channel>
+</rss>

@@ -88,7 +88,7 @@ def product_of(path):
     return first if first in PRODUCTS else LANDING_PRODUCT.get(path, '')
 
 NAV = [('/folio/', 'Folio', '/folio-icon.svg'), ('/pass/', 'Pass', '/pass-icon.svg'), ('/slate/', 'Slate', '/slate-icon.svg'),
-       ('/pricing/', 'Pricing', ''), ('/blog/', 'Guides', ''), ('/download/', 'Download', '')]
+       ('/pricing/', 'Pricing', ''), ('/blog/', 'Guides', ''), ('/news/', 'News', ''), ('/download/', 'Download', '')]
 
 def header_html(path, wa):
     links = ''
@@ -106,7 +106,7 @@ def header_html(path, wa):
 FOOTER_COLS = [
     ('Products', [('/folio/', 'Folio, hotel food billing'), ('/pass/', 'Pass, restaurant billing'), ('/slate/', 'Slate, hotel management'),
                   ('/custom-software/', 'Custom software'), ('/pricing/', 'Pricing'), ('/download/', 'Download')]),
-    ('Learn', [('/blog/', 'All guides'), ('/blog/#hotels', 'Running a hotel'), ('/blog/#restaurants', 'Running a restaurant'),
+    ('Learn', [('/news/', 'Weekly tech and security news'), ('/blog/', 'All guides'), ('/blog/#hotels', 'Running a hotel'), ('/blog/#restaurants', 'Running a restaurant'),
                ('/glossary/', 'Glossary'), ('/tools/', 'Free tools'), ('/compare/', 'Comparisons')]),
     ('Company', [('/about/', 'About'), ('/careers/', 'Careers'), ('/privacy/', 'Privacy'), ('/terms/', 'Terms'),
                  ('https://tbbn.in', 'The Big Brand Network')]),
@@ -220,6 +220,7 @@ def page(*, path, title, description, body, crumbs, schema=(), section_label='',
 <link rel="icon" type="image/svg+xml" href="{icon}">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Binary Brain guides" href="/blog/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Binary Brain weekly briefing" href="/news/feed.xml">
 {schema}
 {links}
 </head>
